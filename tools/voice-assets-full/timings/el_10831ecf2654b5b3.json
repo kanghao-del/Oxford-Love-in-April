@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_10831ecf2654b5b3",
+  "fingerprint": "10831ecf2654b5b37a9d0857c1c216e5b6a9d21ca7620e0f5cfd3cb6cba9a476",
+  "text": "Raised sockets, removable doors, community WhatsApp groups. Adaptation is often ingenious and unfairly expensive.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 9498,
+  "words": [
+    {
+      "text": "Raised",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "sockets",
+      "startMs": 526,
+      "endMs": 1042,
+      "durationMs": 516
+    },
+    {
+      "text": "removable",
+      "startMs": 1382,
+      "endMs": 2061,
+      "durationMs": 679
+    },
+    {
+      "text": "doors",
+      "startMs": 2061,
+      "endMs": 2455,
+      "durationMs": 394
+    },
+    {
+      "text": "community",
+      "startMs": 2699,
+      "endMs": 3446,
+      "durationMs": 747
+    },
+    {
+      "text": "WhatsApp",
+      "startMs": 3501,
+      "endMs": 3990,
+      "durationMs": 489
+    },
+    {
+      "text": "groups",
+      "startMs": 4058,
+      "endMs": 4425,
+      "durationMs": 367
+    },
+    {
+      "text": "Adaptation",
+      "startMs": 5571,
+      "endMs": 6400,
+      "durationMs": 829
+    },
+    {
+      "text": "is",
+      "startMs": 6522,
+      "endMs": 6726,
+      "durationMs": 204
+    },
+    {
+      "text": "often",
+      "startMs": 6726,
+      "endMs": 7120,
+      "durationMs": 394
+    },
+    {
+      "text": "ingenious",
+      "startMs": 7133,
+      "endMs": 7744,
+      "durationMs": 611
+    },
+    {
+      "text": "and",
+      "startMs": 7812,
+      "endMs": 8070,
+      "durationMs": 258
+    },
+    {
+      "text": "unfairly",
+      "startMs": 8111,
+      "endMs": 8763,
+      "durationMs": 652
+    },
+    {
+      "text": "expensive",
+      "startMs": 8832,
+      "endMs": 9498,
+      "durationMs": 666
+    }
+  ],
+  "audioDurationMs": 10560
+}

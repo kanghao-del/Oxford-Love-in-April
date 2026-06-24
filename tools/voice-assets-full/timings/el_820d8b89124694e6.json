@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_820d8b89124694e6",
+  "fingerprint": "820d8b89124694e68b010dd1c67c9132f952d0a06b620d31b83b689764a91fe1",
+  "text": "And the correction is buried on page nine beneath a rowing result.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4207,
+  "words": [
+    {
+      "text": "And",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 254,
+      "endMs": 376,
+      "durationMs": 122
+    },
+    {
+      "text": "correction",
+      "startMs": 376,
+      "endMs": 987,
+      "durationMs": 611
+    },
+    {
+      "text": "is",
+      "startMs": 1151,
+      "endMs": 1423,
+      "durationMs": 272
+    },
+    {
+      "text": "buried",
+      "startMs": 1422,
+      "endMs": 1830,
+      "durationMs": 408
+    },
+    {
+      "text": "on",
+      "startMs": 1871,
+      "endMs": 1993,
+      "durationMs": 122
+    },
+    {
+      "text": "page",
+      "startMs": 2047,
+      "endMs": 2373,
+      "durationMs": 326
+    },
+    {
+      "text": "nine",
+      "startMs": 2441,
+      "endMs": 2781,
+      "durationMs": 340
+    },
+    {
+      "text": "beneath",
+      "startMs": 2849,
+      "endMs": 3229,
+      "durationMs": 380
+    },
+    {
+      "text": "a",
+      "startMs": 3297,
+      "endMs": 3365,
+      "durationMs": 68
+    },
+    {
+      "text": "rowing",
+      "startMs": 3392,
+      "endMs": 3704,
+      "durationMs": 312
+    },
+    {
+      "text": "result",
+      "startMs": 3759,
+      "endMs": 4207,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 5352
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6842f5ca1f46de27",
+  "fingerprint": "6842f5ca1f46de275938f5644910db630e17ccef4c9721b433c98a041b6477d0",
+  "text": "I don’t want to turn seven days into a promise neither of us can keep.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4166,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "don’t",
+      "startMs": 254,
+      "endMs": 485,
+      "durationMs": 231
+    },
+    {
+      "text": "want",
+      "startMs": 512,
+      "endMs": 743,
+      "durationMs": 231
+    },
+    {
+      "text": "to",
+      "startMs": 743,
+      "endMs": 892,
+      "durationMs": 149
+    },
+    {
+      "text": "turn",
+      "startMs": 892,
+      "endMs": 1191,
+      "durationMs": 299
+    },
+    {
+      "text": "seven",
+      "startMs": 1300,
+      "endMs": 1640,
+      "durationMs": 340
+    },
+    {
+      "text": "days",
+      "startMs": 1667,
+      "endMs": 1993,
+      "durationMs": 326
+    },
+    {
+      "text": "into",
+      "startMs": 2034,
+      "endMs": 2414,
+      "durationMs": 380
+    },
+    {
+      "text": "a",
+      "startMs": 2468,
+      "endMs": 2482,
+      "durationMs": 14
+    },
+    {
+      "text": "promise",
+      "startMs": 2496,
+      "endMs": 2890,
+      "durationMs": 394
+    },
+    {
+      "text": "neither",
+      "startMs": 2958,
+      "endMs": 3325,
+      "durationMs": 367
+    },
+    {
+      "text": "of",
+      "startMs": 3365,
+      "endMs": 3406,
+      "durationMs": 41
+    },
+    {
+      "text": "us",
+      "startMs": 3460,
+      "endMs": 3596,
+      "durationMs": 136
+    },
+    {
+      "text": "can",
+      "startMs": 3637,
+      "endMs": 3786,
+      "durationMs": 149
+    },
+    {
+      "text": "keep",
+      "startMs": 3854,
+      "endMs": 4166,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 5256
+}

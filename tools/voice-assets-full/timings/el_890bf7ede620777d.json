@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_890bf7ede620777d",
+  "fingerprint": "890bf7ede620777d40b58d2185b21239789a102d6f9a78b671949e3de09fa136",
+  "text": "Ignore Jamie. He has monetised emotional damage with alarming efficiency.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5788,
+  "words": [
+    {
+      "text": "Ignore",
+      "startMs": 104,
+      "endMs": 512,
+      "durationMs": 408
+    },
+    {
+      "text": "Jamie",
+      "startMs": 539,
+      "endMs": 1001,
+      "durationMs": 462
+    },
+    {
+      "text": "He",
+      "startMs": 2160,
+      "endMs": 2255,
+      "durationMs": 95
+    },
+    {
+      "text": "has",
+      "startMs": 2323,
+      "endMs": 2459,
+      "durationMs": 136
+    },
+    {
+      "text": "monetised",
+      "startMs": 2486,
+      "endMs": 3179,
+      "durationMs": 693
+    },
+    {
+      "text": "emotional",
+      "startMs": 3234,
+      "endMs": 3859,
+      "durationMs": 625
+    },
+    {
+      "text": "damage",
+      "startMs": 3859,
+      "endMs": 4280,
+      "durationMs": 421
+    },
+    {
+      "text": "with",
+      "startMs": 4429,
+      "endMs": 4592,
+      "durationMs": 163
+    },
+    {
+      "text": "alarming",
+      "startMs": 4633,
+      "endMs": 5109,
+      "durationMs": 476
+    },
+    {
+      "text": "efficiency",
+      "startMs": 5163,
+      "endMs": 5788,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 6816
+}

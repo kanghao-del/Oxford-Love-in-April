@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8c564ab6a5d6dfc3",
+  "fingerprint": "8c564ab6a5d6dfc343d5e5fca9709f449c25331ab1b7b2a51a1c531ee9919dd1",
+  "text": "a firm decision or willingness to give time and effort",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3528,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "firm",
+      "startMs": 213,
+      "endMs": 539,
+      "durationMs": 326
+    },
+    {
+      "text": "decision",
+      "startMs": 593,
+      "endMs": 1096,
+      "durationMs": 503
+    },
+    {
+      "text": "or",
+      "startMs": 1246,
+      "endMs": 1463,
+      "durationMs": 217
+    },
+    {
+      "text": "willingness",
+      "startMs": 1504,
+      "endMs": 2047,
+      "durationMs": 543
+    },
+    {
+      "text": "to",
+      "startMs": 2115,
+      "endMs": 2264,
+      "durationMs": 149
+    },
+    {
+      "text": "give",
+      "startMs": 2265,
+      "endMs": 2455,
+      "durationMs": 190
+    },
+    {
+      "text": "time",
+      "startMs": 2496,
+      "endMs": 2863,
+      "durationMs": 367
+    },
+    {
+      "text": "and",
+      "startMs": 2958,
+      "endMs": 3080,
+      "durationMs": 122
+    },
+    {
+      "text": "effort",
+      "startMs": 3134,
+      "endMs": 3528,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 4704
+}

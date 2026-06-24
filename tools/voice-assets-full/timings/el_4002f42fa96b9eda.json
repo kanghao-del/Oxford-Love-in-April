@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4002f42fa96b9eda",
+  "fingerprint": "4002f42fa96b9edaf46ad1fbf56f70b1b226d0e8db114e74eca9b31daf4b80b0",
+  "text": "Jamie is playing at the college garden party tonight. We could attend as two people with no documents to verify.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8193,
+  "words": [
+    {
+      "text": "Jamie",
+      "startMs": 104,
+      "endMs": 512,
+      "durationMs": 408
+    },
+    {
+      "text": "is",
+      "startMs": 607,
+      "endMs": 702,
+      "durationMs": 95
+    },
+    {
+      "text": "playing",
+      "startMs": 716,
+      "endMs": 1137,
+      "durationMs": 421
+    },
+    {
+      "text": "at",
+      "startMs": 1218,
+      "endMs": 1313,
+      "durationMs": 95
+    },
+    {
+      "text": "the",
+      "startMs": 1314,
+      "endMs": 1423,
+      "durationMs": 109
+    },
+    {
+      "text": "college",
+      "startMs": 1436,
+      "endMs": 1857,
+      "durationMs": 421
+    },
+    {
+      "text": "garden",
+      "startMs": 1939,
+      "endMs": 2306,
+      "durationMs": 367
+    },
+    {
+      "text": "party",
+      "startMs": 2360,
+      "endMs": 2822,
+      "durationMs": 462
+    },
+    {
+      "text": "tonight",
+      "startMs": 2890,
+      "endMs": 3338,
+      "durationMs": 448
+    },
+    {
+      "text": "We",
+      "startMs": 4497,
+      "endMs": 4646,
+      "durationMs": 149
+    },
+    {
+      "text": "could",
+      "startMs": 4715,
+      "endMs": 4851,
+      "durationMs": 136
+    },
+    {
+      "text": "attend",
+      "startMs": 4864,
+      "endMs": 5380,
+      "durationMs": 516
+    },
+    {
+      "text": "as",
+      "startMs": 5421,
+      "endMs": 5516,
+      "durationMs": 95
+    },
+    {
+      "text": "two",
+      "startMs": 5557,
+      "endMs": 5788,
+      "durationMs": 231
+    },
+    {
+      "text": "people",
+      "startMs": 5856,
+      "endMs": 6332,
+      "durationMs": 476
+    },
+    {
+      "text": "with",
+      "startMs": 6372,
+      "endMs": 6576,
+      "durationMs": 204
+    },
+    {
+      "text": "no",
+      "startMs": 6603,
+      "endMs": 6807,
+      "durationMs": 204
+    },
+    {
+      "text": "documents",
+      "startMs": 6875,
+      "endMs": 7473,
+      "durationMs": 598
+    },
+    {
+      "text": "to",
+      "startMs": 7541,
+      "endMs": 7677,
+      "durationMs": 136
+    },
+    {
+      "text": "verify",
+      "startMs": 7677,
+      "endMs": 8193,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 9360
+}

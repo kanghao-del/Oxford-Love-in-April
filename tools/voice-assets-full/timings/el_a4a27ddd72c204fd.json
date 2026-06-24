@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a4a27ddd72c204fd",
+  "fingerprint": "a4a27ddd72c204fd65a4c387be4c77f7b11b8cc30d0d050c7503e18be1525146",
+  "text": "to restore a relationship or make differing facts compatible",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4044,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 213,
+      "durationMs": 109
+    },
+    {
+      "text": "restore",
+      "startMs": 227,
+      "endMs": 689,
+      "durationMs": 462
+    },
+    {
+      "text": "a",
+      "startMs": 757,
+      "endMs": 811,
+      "durationMs": 54
+    },
+    {
+      "text": "relationship",
+      "startMs": 838,
+      "endMs": 1585,
+      "durationMs": 747
+    },
+    {
+      "text": "or",
+      "startMs": 1776,
+      "endMs": 2075,
+      "durationMs": 299
+    },
+    {
+      "text": "make",
+      "startMs": 2115,
+      "endMs": 2414,
+      "durationMs": 299
+    },
+    {
+      "text": "differing",
+      "startMs": 2428,
+      "endMs": 2822,
+      "durationMs": 394
+    },
+    {
+      "text": "facts",
+      "startMs": 2876,
+      "endMs": 3229,
+      "durationMs": 353
+    },
+    {
+      "text": "compatible",
+      "startMs": 3297,
+      "endMs": 4044,
+      "durationMs": 747
+    }
+  ],
+  "audioDurationMs": 5064
+}

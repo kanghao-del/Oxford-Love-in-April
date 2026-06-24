@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_148e2a0399460865",
+  "fingerprint": "148e2a03994608654143211105dfb2c5eee48110fb148e5e42a98ebe36705a40",
+  "text": "to formally withdraw a statement",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2061,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "formally",
+      "startMs": 213,
+      "endMs": 702,
+      "durationMs": 489
+    },
+    {
+      "text": "withdraw",
+      "startMs": 784,
+      "endMs": 1300,
+      "durationMs": 516
+    },
+    {
+      "text": "a",
+      "startMs": 1354,
+      "endMs": 1395,
+      "durationMs": 41
+    },
+    {
+      "text": "statement",
+      "startMs": 1436,
+      "endMs": 2061,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 3192
+}

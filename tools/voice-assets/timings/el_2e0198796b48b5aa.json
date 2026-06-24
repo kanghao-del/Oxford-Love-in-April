@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2e0198796b48b5aa",
+  "fingerprint": "2e0198796b48b5aabc318db5cffa4deff94d5381e64641421a7dda2cbd6dd223",
+  "text": "Careful.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 620,
+  "words": [
+    {
+      "text": "Careful",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 1752
+}

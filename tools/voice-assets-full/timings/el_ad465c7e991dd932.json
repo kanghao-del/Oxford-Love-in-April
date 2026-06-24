@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ad465c7e991dd932",
+  "fingerprint": "ad465c7e991dd9326236c402cbcc79b0cc5c329fb755de6cf45330cba28ad63e",
+  "text": "Yes. Before it becomes evidence, I need one minute for it to be my mother’s voice.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6290,
+  "words": [
+    {
+      "text": "Yes",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "Before",
+      "startMs": 1603,
+      "endMs": 1956,
+      "durationMs": 353
+    },
+    {
+      "text": "it",
+      "startMs": 2011,
+      "endMs": 2093,
+      "durationMs": 82
+    },
+    {
+      "text": "becomes",
+      "startMs": 2120,
+      "endMs": 2514,
+      "durationMs": 394
+    },
+    {
+      "text": "evidence",
+      "startMs": 2527,
+      "endMs": 3111,
+      "durationMs": 584
+    },
+    {
+      "text": "I",
+      "startMs": 3560,
+      "endMs": 3805,
+      "durationMs": 245
+    },
+    {
+      "text": "need",
+      "startMs": 3913,
+      "endMs": 4117,
+      "durationMs": 204
+    },
+    {
+      "text": "one",
+      "startMs": 4158,
+      "endMs": 4403,
+      "durationMs": 245
+    },
+    {
+      "text": "minute",
+      "startMs": 4443,
+      "endMs": 4742,
+      "durationMs": 299
+    },
+    {
+      "text": "for",
+      "startMs": 4823,
+      "endMs": 4945,
+      "durationMs": 122
+    },
+    {
+      "text": "it",
+      "startMs": 4973,
+      "endMs": 5055,
+      "durationMs": 82
+    },
+    {
+      "text": "to",
+      "startMs": 5054,
+      "endMs": 5190,
+      "durationMs": 136
+    },
+    {
+      "text": "be",
+      "startMs": 5190,
+      "endMs": 5326,
+      "durationMs": 136
+    },
+    {
+      "text": "my",
+      "startMs": 5367,
+      "endMs": 5476,
+      "durationMs": 109
+    },
+    {
+      "text": "mother’s",
+      "startMs": 5557,
+      "endMs": 5869,
+      "durationMs": 312
+    },
+    {
+      "text": "voice",
+      "startMs": 5910,
+      "endMs": 6290,
+      "durationMs": 380
+    }
+  ],
+  "audioDurationMs": 7488
+}

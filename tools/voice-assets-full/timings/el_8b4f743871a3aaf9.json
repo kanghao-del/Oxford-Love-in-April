@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8b4f743871a3aaf9",
+  "fingerprint": "8b4f743871a3aaf941b6fb325becf8a9333ac2fe9c957ec5a54967b16fec4721",
+  "text": "Published. There. The world appears offensively unchanged.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5611,
+  "words": [
+    {
+      "text": "Published",
+      "startMs": 104,
+      "endMs": 634,
+      "durationMs": 530
+    },
+    {
+      "text": "There",
+      "startMs": 1793,
+      "endMs": 1983,
+      "durationMs": 190
+    },
+    {
+      "text": "The",
+      "startMs": 3139,
+      "endMs": 3221,
+      "durationMs": 82
+    },
+    {
+      "text": "world",
+      "startMs": 3234,
+      "endMs": 3574,
+      "durationMs": 340
+    },
+    {
+      "text": "appears",
+      "startMs": 3614,
+      "endMs": 4022,
+      "durationMs": 408
+    },
+    {
+      "text": "offensively",
+      "startMs": 4035,
+      "endMs": 4728,
+      "durationMs": 693
+    },
+    {
+      "text": "unchanged",
+      "startMs": 4823,
+      "endMs": 5611,
+      "durationMs": 788
+    }
+  ],
+  "audioDurationMs": 6744
+}

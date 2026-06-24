@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_046019d8ad2de7f3",
+  "fingerprint": "046019d8ad2de7f31480c03012120e03f074296fe90a98cc1677e61bdf09f346",
+  "text": "unity and mutual support within a group",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2794,
+  "words": [
+    {
+      "text": "unity",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    },
+    {
+      "text": "and",
+      "startMs": 757,
+      "endMs": 906,
+      "durationMs": 149
+    },
+    {
+      "text": "mutual",
+      "startMs": 947,
+      "endMs": 1450,
+      "durationMs": 503
+    },
+    {
+      "text": "support",
+      "startMs": 1463,
+      "endMs": 1911,
+      "durationMs": 448
+    },
+    {
+      "text": "within",
+      "startMs": 2061,
+      "endMs": 2360,
+      "durationMs": 299
+    },
+    {
+      "text": "a",
+      "startMs": 2401,
+      "endMs": 2442,
+      "durationMs": 41
+    },
+    {
+      "text": "group",
+      "startMs": 2441,
+      "endMs": 2794,
+      "durationMs": 353
+    }
+  ],
+  "audioDurationMs": 3912
+}

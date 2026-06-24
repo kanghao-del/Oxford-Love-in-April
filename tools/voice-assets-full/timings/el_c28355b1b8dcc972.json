@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c28355b1b8dcc972",
+  "fingerprint": "c28355b1b8dcc972f87641513ce5b431c45b794ef6e3c8aa6088d21e76f8c254",
+  "text": "Safer, but the mechanism of influence still has to be visible. Let’s draft both versions.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6915,
+  "words": [
+    {
+      "text": "Safer",
+      "startMs": 104,
+      "endMs": 566,
+      "durationMs": 462
+    },
+    {
+      "text": "but",
+      "startMs": 838,
+      "endMs": 1232,
+      "durationMs": 394
+    },
+    {
+      "text": "the",
+      "startMs": 1232,
+      "endMs": 1354,
+      "durationMs": 122
+    },
+    {
+      "text": "mechanism",
+      "startMs": 1368,
+      "endMs": 1911,
+      "durationMs": 543
+    },
+    {
+      "text": "of",
+      "startMs": 1979,
+      "endMs": 2047,
+      "durationMs": 68
+    },
+    {
+      "text": "influence",
+      "startMs": 2074,
+      "endMs": 2685,
+      "durationMs": 611
+    },
+    {
+      "text": "still",
+      "startMs": 2727,
+      "endMs": 3039,
+      "durationMs": 312
+    },
+    {
+      "text": "has",
+      "startMs": 3080,
+      "endMs": 3311,
+      "durationMs": 231
+    },
+    {
+      "text": "to",
+      "startMs": 3324,
+      "endMs": 3460,
+      "durationMs": 136
+    },
+    {
+      "text": "be",
+      "startMs": 3460,
+      "endMs": 3569,
+      "durationMs": 109
+    },
+    {
+      "text": "visible",
+      "startMs": 3610,
+      "endMs": 4058,
+      "durationMs": 448
+    },
+    {
+      "text": "Let’s",
+      "startMs": 5068,
+      "endMs": 5353,
+      "durationMs": 285
+    },
+    {
+      "text": "draft",
+      "startMs": 5421,
+      "endMs": 5897,
+      "durationMs": 476
+    },
+    {
+      "text": "both",
+      "startMs": 5978,
+      "endMs": 6236,
+      "durationMs": 258
+    },
+    {
+      "text": "versions",
+      "startMs": 6304,
+      "endMs": 6915,
+      "durationMs": 611
+    }
+  ],
+  "audioDurationMs": 8088
+}

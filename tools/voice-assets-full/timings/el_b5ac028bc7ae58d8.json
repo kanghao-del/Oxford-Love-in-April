@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b5ac028bc7ae58d8",
+  "fingerprint": "b5ac028bc7ae58d89fc2289a7acc3f079e1f50f6a792693940d800580f693140",
+  "text": "I’m Eleanor Vale, second-year English literature student, occasional student-paper writer, chronic over-committer.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7591,
+  "words": [
+    {
+      "text": "I’m",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "Eleanor",
+      "startMs": 322,
+      "endMs": 757,
+      "durationMs": 435
+    },
+    {
+      "text": "Vale",
+      "startMs": 770,
+      "endMs": 1096,
+      "durationMs": 326
+    },
+    {
+      "text": "second-year",
+      "startMs": 1409,
+      "endMs": 2251,
+      "durationMs": 842
+    },
+    {
+      "text": "English",
+      "startMs": 2278,
+      "endMs": 2658,
+      "durationMs": 380
+    },
+    {
+      "text": "literature",
+      "startMs": 2686,
+      "endMs": 3202,
+      "durationMs": 516
+    },
+    {
+      "text": "student",
+      "startMs": 3229,
+      "endMs": 3772,
+      "durationMs": 543
+    },
+    {
+      "text": "occasional",
+      "startMs": 4330,
+      "endMs": 4901,
+      "durationMs": 571
+    },
+    {
+      "text": "student-paper",
+      "startMs": 4914,
+      "endMs": 5688,
+      "durationMs": 774
+    },
+    {
+      "text": "writer",
+      "startMs": 5702,
+      "endMs": 6123,
+      "durationMs": 421
+    },
+    {
+      "text": "chronic",
+      "startMs": 6382,
+      "endMs": 6871,
+      "durationMs": 489
+    },
+    {
+      "text": "over-committer",
+      "startMs": 6925,
+      "endMs": 7591,
+      "durationMs": 666
+    }
+  ],
+  "audioDurationMs": 8664
+}

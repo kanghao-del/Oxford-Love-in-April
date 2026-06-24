@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b97b29c1669ca90f",
+  "fingerprint": "b97b29c1669ca90fcf254a7f6313fb1fba2aeec38b46c5b6736d3676796eff40",
+  "text": "Forty-eight hours pushes publication beyond the anniversary and lets them shape the first headline.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6613,
+  "words": [
+    {
+      "text": "Forty-eight",
+      "startMs": 104,
+      "endMs": 756,
+      "durationMs": 652
+    },
+    {
+      "text": "hours",
+      "startMs": 797,
+      "endMs": 1150,
+      "durationMs": 353
+    },
+    {
+      "text": "pushes",
+      "startMs": 1205,
+      "endMs": 1572,
+      "durationMs": 367
+    },
+    {
+      "text": "publication",
+      "startMs": 1585,
+      "endMs": 2373,
+      "durationMs": 788
+    },
+    {
+      "text": "beyond",
+      "startMs": 2564,
+      "endMs": 3121,
+      "durationMs": 557
+    },
+    {
+      "text": "the",
+      "startMs": 3161,
+      "endMs": 3229,
+      "durationMs": 68
+    },
+    {
+      "text": "anniversary",
+      "startMs": 3311,
+      "endMs": 4058,
+      "durationMs": 747
+    },
+    {
+      "text": "and",
+      "startMs": 4248,
+      "endMs": 4656,
+      "durationMs": 408
+    },
+    {
+      "text": "lets",
+      "startMs": 4710,
+      "endMs": 4968,
+      "durationMs": 258
+    },
+    {
+      "text": "them",
+      "startMs": 5009,
+      "endMs": 5145,
+      "durationMs": 136
+    },
+    {
+      "text": "shape",
+      "startMs": 5213,
+      "endMs": 5512,
+      "durationMs": 299
+    },
+    {
+      "text": "the",
+      "startMs": 5553,
+      "endMs": 5662,
+      "durationMs": 109
+    },
+    {
+      "text": "first",
+      "startMs": 5675,
+      "endMs": 6015,
+      "durationMs": 340
+    },
+    {
+      "text": "headline",
+      "startMs": 6083,
+      "endMs": 6613,
+      "durationMs": 530
+    }
+  ],
+  "audioDurationMs": 7680
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_11fbd820ecc1ec1d",
+  "fingerprint": "11fbd820ecc1ec1d17166542f3f904fc3f457a06a7c7dec894b1e96a0ceb29b5",
+  "text": "Then include the bad soup. She would complain, but she would be recognisable.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5748,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 349,
+      "durationMs": 245
+    },
+    {
+      "text": "include",
+      "startMs": 390,
+      "endMs": 893,
+      "durationMs": 503
+    },
+    {
+      "text": "the",
+      "startMs": 906,
+      "endMs": 1015,
+      "durationMs": 109
+    },
+    {
+      "text": "bad",
+      "startMs": 1015,
+      "endMs": 1355,
+      "durationMs": 340
+    },
+    {
+      "text": "soup",
+      "startMs": 1422,
+      "endMs": 1762,
+      "durationMs": 340
+    },
+    {
+      "text": "She",
+      "startMs": 2880,
+      "endMs": 3057,
+      "durationMs": 177
+    },
+    {
+      "text": "would",
+      "startMs": 3111,
+      "endMs": 3247,
+      "durationMs": 136
+    },
+    {
+      "text": "complain",
+      "startMs": 3302,
+      "endMs": 3859,
+      "durationMs": 557
+    },
+    {
+      "text": "but",
+      "startMs": 4062,
+      "endMs": 4334,
+      "durationMs": 272
+    },
+    {
+      "text": "she",
+      "startMs": 4375,
+      "endMs": 4552,
+      "durationMs": 177
+    },
+    {
+      "text": "would",
+      "startMs": 4592,
+      "endMs": 4701,
+      "durationMs": 109
+    },
+    {
+      "text": "be",
+      "startMs": 4701,
+      "endMs": 4837,
+      "durationMs": 136
+    },
+    {
+      "text": "recognisable",
+      "startMs": 4878,
+      "endMs": 5748,
+      "durationMs": 870
+    }
+  ],
+  "audioDurationMs": 6792
+}

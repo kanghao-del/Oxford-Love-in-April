@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_eebcb590e11eaadc",
+  "fingerprint": "eebcb590e11eaadc2bb5df5b333983524ce4ca2e7f5bf124df3e0798fb12dbd7",
+  "text": "openness that allows decisions to be examined",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2917,
+  "words": [
+    {
+      "text": "openness",
+      "startMs": 104,
+      "endMs": 607,
+      "durationMs": 503
+    },
+    {
+      "text": "that",
+      "startMs": 716,
+      "endMs": 906,
+      "durationMs": 190
+    },
+    {
+      "text": "allows",
+      "startMs": 920,
+      "endMs": 1341,
+      "durationMs": 421
+    },
+    {
+      "text": "decisions",
+      "startMs": 1354,
+      "endMs": 1965,
+      "durationMs": 611
+    },
+    {
+      "text": "to",
+      "startMs": 2007,
+      "endMs": 2143,
+      "durationMs": 136
+    },
+    {
+      "text": "be",
+      "startMs": 2142,
+      "endMs": 2264,
+      "durationMs": 122
+    },
+    {
+      "text": "examined",
+      "startMs": 2346,
+      "endMs": 2917,
+      "durationMs": 571
+    }
+  ],
+  "audioDurationMs": 3984
+}

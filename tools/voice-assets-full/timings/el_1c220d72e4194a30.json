@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1c220d72e4194a30",
+  "fingerprint": "1c220d72e4194a301c51dad8e94489bdc9559a0bfd9a946497db1cca4345c20d",
+  "text": "It arrived without a stamp this morning. My name, my college, and handwriting I almost recognise.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7827,
+  "words": [
+    {
+      "text": "It",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "arrived",
+      "startMs": 240,
+      "endMs": 770,
+      "durationMs": 530
+    },
+    {
+      "text": "without",
+      "startMs": 879,
+      "endMs": 1259,
+      "durationMs": 380
+    },
+    {
+      "text": "a",
+      "startMs": 1300,
+      "endMs": 1382,
+      "durationMs": 82
+    },
+    {
+      "text": "stamp",
+      "startMs": 1395,
+      "endMs": 1803,
+      "durationMs": 408
+    },
+    {
+      "text": "this",
+      "startMs": 1843,
+      "endMs": 1979,
+      "durationMs": 136
+    },
+    {
+      "text": "morning",
+      "startMs": 2020,
+      "endMs": 2441,
+      "durationMs": 421
+    },
+    {
+      "text": "My",
+      "startMs": 3533,
+      "endMs": 3682,
+      "durationMs": 149
+    },
+    {
+      "text": "name",
+      "startMs": 3777,
+      "endMs": 4089,
+      "durationMs": 312
+    },
+    {
+      "text": "my",
+      "startMs": 4375,
+      "endMs": 4524,
+      "durationMs": 149
+    },
+    {
+      "text": "college",
+      "startMs": 4606,
+      "endMs": 5054,
+      "durationMs": 448
+    },
+    {
+      "text": "and",
+      "startMs": 5340,
+      "endMs": 5625,
+      "durationMs": 285
+    },
+    {
+      "text": "handwriting",
+      "startMs": 5666,
+      "endMs": 6386,
+      "durationMs": 720
+    },
+    {
+      "text": "I",
+      "startMs": 6481,
+      "endMs": 6563,
+      "durationMs": 82
+    },
+    {
+      "text": "almost",
+      "startMs": 6671,
+      "endMs": 7106,
+      "durationMs": 435
+    },
+    {
+      "text": "recognise",
+      "startMs": 7188,
+      "endMs": 7827,
+      "durationMs": 639
+    }
+  ],
+  "audioDurationMs": 8952
+}

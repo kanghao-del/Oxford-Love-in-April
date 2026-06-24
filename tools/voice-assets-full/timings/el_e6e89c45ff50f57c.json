@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e6e89c45ff50f57c",
+  "fingerprint": "e6e89c45ff50f57c7a1d89285358fd3db277c06de67aaf12e89074909e79a70e",
+  "text": "You say ‘before lunch’ with the confidence of someone who has never met an archive printer.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5281,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "say",
+      "startMs": 308,
+      "endMs": 525,
+      "durationMs": 217
+    },
+    {
+      "text": "before",
+      "startMs": 648,
+      "endMs": 1042,
+      "durationMs": 394
+    },
+    {
+      "text": "lunch",
+      "startMs": 1069,
+      "endMs": 1395,
+      "durationMs": 326
+    },
+    {
+      "text": "with",
+      "startMs": 1612,
+      "endMs": 1748,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 1748,
+      "endMs": 1857,
+      "durationMs": 109
+    },
+    {
+      "text": "confidence",
+      "startMs": 1857,
+      "endMs": 2482,
+      "durationMs": 625
+    },
+    {
+      "text": "of",
+      "startMs": 2509,
+      "endMs": 2645,
+      "durationMs": 136
+    },
+    {
+      "text": "someone",
+      "startMs": 2686,
+      "endMs": 3107,
+      "durationMs": 421
+    },
+    {
+      "text": "who",
+      "startMs": 3175,
+      "endMs": 3406,
+      "durationMs": 231
+    },
+    {
+      "text": "has",
+      "startMs": 3447,
+      "endMs": 3583,
+      "durationMs": 136
+    },
+    {
+      "text": "never",
+      "startMs": 3623,
+      "endMs": 3949,
+      "durationMs": 326
+    },
+    {
+      "text": "met",
+      "startMs": 3963,
+      "endMs": 4167,
+      "durationMs": 204
+    },
+    {
+      "text": "an",
+      "startMs": 4180,
+      "endMs": 4289,
+      "durationMs": 109
+    },
+    {
+      "text": "archive",
+      "startMs": 4357,
+      "endMs": 4819,
+      "durationMs": 462
+    },
+    {
+      "text": "printer",
+      "startMs": 4860,
+      "endMs": 5281,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 6336
+}

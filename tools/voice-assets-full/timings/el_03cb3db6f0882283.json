@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_03cb3db6f0882283",
+  "fingerprint": "03cb3db6f0882283fe030e971f65dae4104c7f9817737d0566018a5280323387",
+  "text": "Yes. Accountability needs dates, names, and a mechanism—not merely a solemn paragraph.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7418,
+  "words": [
+    {
+      "text": "Yes",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "Accountability",
+      "startMs": 1603,
+      "endMs": 2486,
+      "durationMs": 883
+    },
+    {
+      "text": "needs",
+      "startMs": 2568,
+      "endMs": 2853,
+      "durationMs": 285
+    },
+    {
+      "text": "dates",
+      "startMs": 2908,
+      "endMs": 3288,
+      "durationMs": 380
+    },
+    {
+      "text": "names",
+      "startMs": 3587,
+      "endMs": 4117,
+      "durationMs": 530
+    },
+    {
+      "text": "and",
+      "startMs": 4334,
+      "endMs": 4565,
+      "durationMs": 231
+    },
+    {
+      "text": "a",
+      "startMs": 4592,
+      "endMs": 4646,
+      "durationMs": 54
+    },
+    {
+      "text": "mechanism",
+      "startMs": 4660,
+      "endMs": 5271,
+      "durationMs": 611
+    },
+    {
+      "text": "not",
+      "startMs": 5557,
+      "endMs": 5883,
+      "durationMs": 326
+    },
+    {
+      "text": "merely",
+      "startMs": 5965,
+      "endMs": 6277,
+      "durationMs": 312
+    },
+    {
+      "text": "a",
+      "startMs": 6345,
+      "endMs": 6372,
+      "durationMs": 27
+    },
+    {
+      "text": "solemn",
+      "startMs": 6386,
+      "endMs": 6739,
+      "durationMs": 353
+    },
+    {
+      "text": "paragraph",
+      "startMs": 6793,
+      "endMs": 7418,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 8496
+}

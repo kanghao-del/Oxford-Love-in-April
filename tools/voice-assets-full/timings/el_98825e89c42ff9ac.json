@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_98825e89c42ff9ac",
+  "fingerprint": "98825e89c42ff9ac4b79ca8b1c7a4440cc4e95289f157ca58c3241c4dade0766",
+  "text": "When you returned in spring, she was waiting on the platform with the ribbon around her wrist and your name already on her lips.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7659,
+  "words": [
+    {
+      "text": "When",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "you",
+      "startMs": 295,
+      "endMs": 444,
+      "durationMs": 149
+    },
+    {
+      "text": "returned",
+      "startMs": 458,
+      "endMs": 893,
+      "durationMs": 435
+    },
+    {
+      "text": "in",
+      "startMs": 933,
+      "endMs": 987,
+      "durationMs": 54
+    },
+    {
+      "text": "spring",
+      "startMs": 1055,
+      "endMs": 1422,
+      "durationMs": 367
+    },
+    {
+      "text": "she",
+      "startMs": 1762,
+      "endMs": 2210,
+      "durationMs": 448
+    },
+    {
+      "text": "was",
+      "startMs": 2251,
+      "endMs": 2360,
+      "durationMs": 109
+    },
+    {
+      "text": "waiting",
+      "startMs": 2387,
+      "endMs": 2808,
+      "durationMs": 421
+    },
+    {
+      "text": "on",
+      "startMs": 2862,
+      "endMs": 2930,
+      "durationMs": 68
+    },
+    {
+      "text": "the",
+      "startMs": 2930,
+      "endMs": 3039,
+      "durationMs": 109
+    },
+    {
+      "text": "platform",
+      "startMs": 3053,
+      "endMs": 3692,
+      "durationMs": 639
+    },
+    {
+      "text": "with",
+      "startMs": 3895,
+      "endMs": 4140,
+      "durationMs": 245
+    },
+    {
+      "text": "the",
+      "startMs": 4140,
+      "endMs": 4249,
+      "durationMs": 109
+    },
+    {
+      "text": "ribbon",
+      "startMs": 4262,
+      "endMs": 4547,
+      "durationMs": 285
+    },
+    {
+      "text": "around",
+      "startMs": 4588,
+      "endMs": 4968,
+      "durationMs": 380
+    },
+    {
+      "text": "her",
+      "startMs": 5009,
+      "endMs": 5131,
+      "durationMs": 122
+    },
+    {
+      "text": "wrist",
+      "startMs": 5159,
+      "endMs": 5567,
+      "durationMs": 408
+    },
+    {
+      "text": "and",
+      "startMs": 5757,
+      "endMs": 6002,
+      "durationMs": 245
+    },
+    {
+      "text": "your",
+      "startMs": 6028,
+      "endMs": 6164,
+      "durationMs": 136
+    },
+    {
+      "text": "name",
+      "startMs": 6191,
+      "endMs": 6449,
+      "durationMs": 258
+    },
+    {
+      "text": "already",
+      "startMs": 6517,
+      "endMs": 7006,
+      "durationMs": 489
+    },
+    {
+      "text": "on",
+      "startMs": 7088,
+      "endMs": 7183,
+      "durationMs": 95
+    },
+    {
+      "text": "her",
+      "startMs": 7210,
+      "endMs": 7319,
+      "durationMs": 109
+    },
+    {
+      "text": "lips",
+      "startMs": 7333,
+      "endMs": 7659,
+      "durationMs": 326
+    }
+  ],
+  "audioDurationMs": 8856
+}

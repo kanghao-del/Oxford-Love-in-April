@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4f805b9234d5e3cc",
+  "fingerprint": "4f805b9234d5e3cc5d12e71dc7c8ebf564f94302dfa1f045a381ee83e2595815",
+  "text": "You found the reporter’s angle. Also, conveniently, the place beside me.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6033,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "found",
+      "startMs": 295,
+      "endMs": 635,
+      "durationMs": 340
+    },
+    {
+      "text": "the",
+      "startMs": 675,
+      "endMs": 770,
+      "durationMs": 95
+    },
+    {
+      "text": "reporter’s",
+      "startMs": 784,
+      "endMs": 1368,
+      "durationMs": 584
+    },
+    {
+      "text": "angle",
+      "startMs": 1395,
+      "endMs": 1925,
+      "durationMs": 530
+    },
+    {
+      "text": "Also",
+      "startMs": 3003,
+      "endMs": 3438,
+      "durationMs": 435
+    },
+    {
+      "text": "conveniently",
+      "startMs": 3641,
+      "endMs": 4606,
+      "durationMs": 965
+    },
+    {
+      "text": "the",
+      "startMs": 4851,
+      "endMs": 5014,
+      "durationMs": 163
+    },
+    {
+      "text": "place",
+      "startMs": 5027,
+      "endMs": 5353,
+      "durationMs": 326
+    },
+    {
+      "text": "beside",
+      "startMs": 5394,
+      "endMs": 5856,
+      "durationMs": 462
+    },
+    {
+      "text": "me",
+      "startMs": 5897,
+      "endMs": 6033,
+      "durationMs": 136
+    }
+  ],
+  "audioDurationMs": 7104
+}

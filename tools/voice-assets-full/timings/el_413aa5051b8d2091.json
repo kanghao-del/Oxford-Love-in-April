@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_413aa5051b8d2091",
+  "fingerprint": "413aa5051b8d2091cd2ee39dab1505eec77ea8a1efec359cddf5b0b3b9cfadc7",
+  "text": "the restoration of a friendly relationship after conflict",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3746,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "restoration",
+      "startMs": 199,
+      "endMs": 973,
+      "durationMs": 774
+    },
+    {
+      "text": "of",
+      "startMs": 1069,
+      "endMs": 1232,
+      "durationMs": 163
+    },
+    {
+      "text": "a",
+      "startMs": 1273,
+      "endMs": 1327,
+      "durationMs": 54
+    },
+    {
+      "text": "friendly",
+      "startMs": 1341,
+      "endMs": 1789,
+      "durationMs": 448
+    },
+    {
+      "text": "relationship",
+      "startMs": 1830,
+      "endMs": 2537,
+      "durationMs": 707
+    },
+    {
+      "text": "after",
+      "startMs": 2699,
+      "endMs": 3052,
+      "durationMs": 353
+    },
+    {
+      "text": "conflict",
+      "startMs": 3053,
+      "endMs": 3746,
+      "durationMs": 693
+    }
+  ],
+  "audioDurationMs": 4848
+}

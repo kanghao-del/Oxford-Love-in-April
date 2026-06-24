@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_00ecbba122259854",
+  "fingerprint": "00ecbba1222598543fdbbbd75b1f185090cbd7ece75bb851ed0a95cbe7a9c48b",
+  "text": "Oxford can spare you several. Most begin with a locked door and end with committee minutes.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6630,
+  "words": [
+    {
+      "text": "Oxford",
+      "startMs": 104,
+      "endMs": 593,
+      "durationMs": 489
+    },
+    {
+      "text": "can",
+      "startMs": 675,
+      "endMs": 824,
+      "durationMs": 149
+    },
+    {
+      "text": "spare",
+      "startMs": 920,
+      "endMs": 1219,
+      "durationMs": 299
+    },
+    {
+      "text": "you",
+      "startMs": 1286,
+      "endMs": 1463,
+      "durationMs": 177
+    },
+    {
+      "text": "several",
+      "startMs": 1477,
+      "endMs": 1925,
+      "durationMs": 448
+    },
+    {
+      "text": "Most",
+      "startMs": 2976,
+      "endMs": 3261,
+      "durationMs": 285
+    },
+    {
+      "text": "begin",
+      "startMs": 3356,
+      "endMs": 3709,
+      "durationMs": 353
+    },
+    {
+      "text": "with",
+      "startMs": 3859,
+      "endMs": 4036,
+      "durationMs": 177
+    },
+    {
+      "text": "a",
+      "startMs": 4090,
+      "endMs": 4144,
+      "durationMs": 54
+    },
+    {
+      "text": "locked",
+      "startMs": 4158,
+      "endMs": 4484,
+      "durationMs": 326
+    },
+    {
+      "text": "door",
+      "startMs": 4511,
+      "endMs": 4783,
+      "durationMs": 272
+    },
+    {
+      "text": "and",
+      "startMs": 4905,
+      "endMs": 5163,
+      "durationMs": 258
+    },
+    {
+      "text": "end",
+      "startMs": 5217,
+      "endMs": 5516,
+      "durationMs": 299
+    },
+    {
+      "text": "with",
+      "startMs": 5584,
+      "endMs": 5706,
+      "durationMs": 122
+    },
+    {
+      "text": "committee",
+      "startMs": 5747,
+      "endMs": 6195,
+      "durationMs": 448
+    },
+    {
+      "text": "minutes",
+      "startMs": 6250,
+      "endMs": 6630,
+      "durationMs": 380
+    }
+  ],
+  "audioDurationMs": 7824
+}

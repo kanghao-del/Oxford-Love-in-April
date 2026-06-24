@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_56c4905838c2a74b",
+  "fingerprint": "56c4905838c2a74bdea67fea09997db696b1539cff564d4e7a0768b97496c456",
+  "text": "You noticed the later addition. Someone inserted material in 2014, long after the protest.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7663,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "noticed",
+      "startMs": 295,
+      "endMs": 743,
+      "durationMs": 448
+    },
+    {
+      "text": "the",
+      "startMs": 784,
+      "endMs": 893,
+      "durationMs": 109
+    },
+    {
+      "text": "later",
+      "startMs": 920,
+      "endMs": 1273,
+      "durationMs": 353
+    },
+    {
+      "text": "addition",
+      "startMs": 1314,
+      "endMs": 1735,
+      "durationMs": 421
+    },
+    {
+      "text": "Someone",
+      "startMs": 2853,
+      "endMs": 3288,
+      "durationMs": 435
+    },
+    {
+      "text": "inserted",
+      "startMs": 3315,
+      "endMs": 3899,
+      "durationMs": 584
+    },
+    {
+      "text": "material",
+      "startMs": 3927,
+      "endMs": 4566,
+      "durationMs": 639
+    },
+    {
+      "text": "in 2014",
+      "startMs": 4592,
+      "endMs": 5774,
+      "durationMs": 1182
+    },
+    {
+      "text": "long",
+      "startMs": 6155,
+      "endMs": 6413,
+      "durationMs": 258
+    },
+    {
+      "text": "after",
+      "startMs": 6522,
+      "endMs": 6889,
+      "durationMs": 367
+    },
+    {
+      "text": "the",
+      "startMs": 6889,
+      "endMs": 6984,
+      "durationMs": 95
+    },
+    {
+      "text": "protest",
+      "startMs": 6984,
+      "endMs": 7663,
+      "durationMs": 679
+    }
+  ],
+  "audioDurationMs": 8664
+}

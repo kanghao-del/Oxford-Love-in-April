@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c290090e5f9ae479",
+  "fingerprint": "c290090e5f9ae479ab3ac65d958cb3f227355057724a9188b93c21252069a7ba",
+  "text": "a complaint about unfair treatment",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2360,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "complaint",
+      "startMs": 199,
+      "endMs": 715,
+      "durationMs": 516
+    },
+    {
+      "text": "about",
+      "startMs": 743,
+      "endMs": 1069,
+      "durationMs": 326
+    },
+    {
+      "text": "unfair",
+      "startMs": 1137,
+      "endMs": 1640,
+      "durationMs": 503
+    },
+    {
+      "text": "treatment",
+      "startMs": 1721,
+      "endMs": 2360,
+      "durationMs": 639
+    }
+  ],
+  "audioDurationMs": 3480
+}

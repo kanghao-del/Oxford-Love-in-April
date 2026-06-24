@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2969d08e3d946118",
+  "fingerprint": "2969d08e3d94611881f1e010eeb2cb1f64e31d495c390cce0c9f4808687ba942",
+  "text": "to make a problem worse",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1368,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 213,
+      "durationMs": 109
+    },
+    {
+      "text": "make",
+      "startMs": 227,
+      "endMs": 458,
+      "durationMs": 231
+    },
+    {
+      "text": "a",
+      "startMs": 498,
+      "endMs": 539,
+      "durationMs": 41
+    },
+    {
+      "text": "problem",
+      "startMs": 539,
+      "endMs": 974,
+      "durationMs": 435
+    },
+    {
+      "text": "worse",
+      "startMs": 1028,
+      "endMs": 1368,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 2592
+}

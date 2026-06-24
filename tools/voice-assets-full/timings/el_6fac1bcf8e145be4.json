@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6fac1bcf8e145be4",
+  "fingerprint": "6fac1bcf8e145be4379f4fa9362294f5b730c63a38832068ef3b1e32fddb24c1",
+  "text": "My mother is alive, you know. We speak every Sunday about groceries, neighbours, and anything except what matters.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8805,
+  "words": [
+    {
+      "text": "My",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 322,
+      "endMs": 648,
+      "durationMs": 326
+    },
+    {
+      "text": "is",
+      "startMs": 716,
+      "endMs": 825,
+      "durationMs": 109
+    },
+    {
+      "text": "alive",
+      "startMs": 838,
+      "endMs": 1354,
+      "durationMs": 516
+    },
+    {
+      "text": "you",
+      "startMs": 1640,
+      "endMs": 1898,
+      "durationMs": 258
+    },
+    {
+      "text": "know",
+      "startMs": 1911,
+      "endMs": 2128,
+      "durationMs": 217
+    },
+    {
+      "text": "We",
+      "startMs": 3302,
+      "endMs": 3424,
+      "durationMs": 122
+    },
+    {
+      "text": "speak",
+      "startMs": 3492,
+      "endMs": 3872,
+      "durationMs": 380
+    },
+    {
+      "text": "every",
+      "startMs": 3913,
+      "endMs": 4225,
+      "durationMs": 312
+    },
+    {
+      "text": "Sunday",
+      "startMs": 4280,
+      "endMs": 4701,
+      "durationMs": 421
+    },
+    {
+      "text": "about",
+      "startMs": 4796,
+      "endMs": 5068,
+      "durationMs": 272
+    },
+    {
+      "text": "groceries",
+      "startMs": 5122,
+      "endMs": 5733,
+      "durationMs": 611
+    },
+    {
+      "text": "neighbours",
+      "startMs": 6005,
+      "endMs": 6589,
+      "durationMs": 584
+    },
+    {
+      "text": "and",
+      "startMs": 6821,
+      "endMs": 7066,
+      "durationMs": 245
+    },
+    {
+      "text": "anything",
+      "startMs": 7120,
+      "endMs": 7582,
+      "durationMs": 462
+    },
+    {
+      "text": "except",
+      "startMs": 7636,
+      "endMs": 8071,
+      "durationMs": 435
+    },
+    {
+      "text": "what",
+      "startMs": 8111,
+      "endMs": 8301,
+      "durationMs": 190
+    },
+    {
+      "text": "matters",
+      "startMs": 8329,
+      "endMs": 8805,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 9936
+}

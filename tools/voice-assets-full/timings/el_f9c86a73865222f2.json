@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f9c86a73865222f2",
+  "fingerprint": "f9c86a73865222f26114d6531b9ad8833c8a86d55782b85a24a7a2d8a2b1d84d",
+  "text": "The forgotten letter is public now. Ours can be the one we choose to keep writing.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5992,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "forgotten",
+      "startMs": 213,
+      "endMs": 689,
+      "durationMs": 476
+    },
+    {
+      "text": "letter",
+      "startMs": 743,
+      "endMs": 1083,
+      "durationMs": 340
+    },
+    {
+      "text": "is",
+      "startMs": 1178,
+      "endMs": 1355,
+      "durationMs": 177
+    },
+    {
+      "text": "public",
+      "startMs": 1382,
+      "endMs": 1844,
+      "durationMs": 462
+    },
+    {
+      "text": "now",
+      "startMs": 1884,
+      "endMs": 2142,
+      "durationMs": 258
+    },
+    {
+      "text": "Ours",
+      "startMs": 3302,
+      "endMs": 3655,
+      "durationMs": 353
+    },
+    {
+      "text": "can",
+      "startMs": 3709,
+      "endMs": 3872,
+      "durationMs": 163
+    },
+    {
+      "text": "be",
+      "startMs": 3913,
+      "endMs": 4035,
+      "durationMs": 122
+    },
+    {
+      "text": "the",
+      "startMs": 4103,
+      "endMs": 4198,
+      "durationMs": 95
+    },
+    {
+      "text": "one",
+      "startMs": 4212,
+      "endMs": 4470,
+      "durationMs": 258
+    },
+    {
+      "text": "we",
+      "startMs": 4524,
+      "endMs": 4660,
+      "durationMs": 136
+    },
+    {
+      "text": "choose",
+      "startMs": 4701,
+      "endMs": 5054,
+      "durationMs": 353
+    },
+    {
+      "text": "to",
+      "startMs": 5068,
+      "endMs": 5217,
+      "durationMs": 149
+    },
+    {
+      "text": "keep",
+      "startMs": 5217,
+      "endMs": 5475,
+      "durationMs": 258
+    },
+    {
+      "text": "writing",
+      "startMs": 5489,
+      "endMs": 5992,
+      "durationMs": 503
+    }
+  ],
+  "audioDurationMs": 7104
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e9fb3cd7a8c692a5",
+  "fingerprint": "e9fb3cd7a8c692a50b5349d6b2a7640f47927a7abc834ef3c201abbf13d37560",
+  "text": "Most begin with a locked door and end with committee minutes.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3759,
+  "words": [
+    {
+      "text": "Most",
+      "startMs": 104,
+      "endMs": 389,
+      "durationMs": 285
+    },
+    {
+      "text": "begin",
+      "startMs": 485,
+      "endMs": 838,
+      "durationMs": 353
+    },
+    {
+      "text": "with",
+      "startMs": 988,
+      "endMs": 1165,
+      "durationMs": 177
+    },
+    {
+      "text": "a",
+      "startMs": 1218,
+      "endMs": 1272,
+      "durationMs": 54
+    },
+    {
+      "text": "locked",
+      "startMs": 1286,
+      "endMs": 1612,
+      "durationMs": 326
+    },
+    {
+      "text": "door",
+      "startMs": 1640,
+      "endMs": 1912,
+      "durationMs": 272
+    },
+    {
+      "text": "and",
+      "startMs": 2034,
+      "endMs": 2292,
+      "durationMs": 258
+    },
+    {
+      "text": "end",
+      "startMs": 2346,
+      "endMs": 2645,
+      "durationMs": 299
+    },
+    {
+      "text": "with",
+      "startMs": 2713,
+      "endMs": 2835,
+      "durationMs": 122
+    },
+    {
+      "text": "committee",
+      "startMs": 2876,
+      "endMs": 3324,
+      "durationMs": 448
+    },
+    {
+      "text": "minutes",
+      "startMs": 3379,
+      "endMs": 3759,
+      "durationMs": 380
+    }
+  ],
+  "audioDurationMs": 4968
+}

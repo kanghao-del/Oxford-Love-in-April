@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2cdfd5d4def4483e",
+  "fingerprint": "2cdfd5d4def4483ee1ecb50ee6323017a99bde3b16f5e3865164fbc2a0d509ee",
+  "text": "I recognised the suitcase with the impossible yellow ribbon.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3855,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "recognised",
+      "startMs": 267,
+      "endMs": 974,
+      "durationMs": 707
+    },
+    {
+      "text": "the",
+      "startMs": 1042,
+      "endMs": 1151,
+      "durationMs": 109
+    },
+    {
+      "text": "suitcase",
+      "startMs": 1164,
+      "endMs": 1830,
+      "durationMs": 666
+    },
+    {
+      "text": "with",
+      "startMs": 2061,
+      "endMs": 2292,
+      "durationMs": 231
+    },
+    {
+      "text": "the",
+      "startMs": 2292,
+      "endMs": 2414,
+      "durationMs": 122
+    },
+    {
+      "text": "impossible",
+      "startMs": 2496,
+      "endMs": 3107,
+      "durationMs": 611
+    },
+    {
+      "text": "yellow",
+      "startMs": 3121,
+      "endMs": 3461,
+      "durationMs": 340
+    },
+    {
+      "text": "ribbon",
+      "startMs": 3515,
+      "endMs": 3855,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 4944
+}

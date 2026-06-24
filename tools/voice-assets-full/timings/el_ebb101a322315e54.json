@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ebb101a322315e54",
+  "fingerprint": "ebb101a322315e5432a493afc66933a40cf2e848f3b84a421f327fbf12be9252",
+  "text": "easily harmed physically or emotionally",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2700,
+  "words": [
+    {
+      "text": "easily",
+      "startMs": 104,
+      "endMs": 512,
+      "durationMs": 408
+    },
+    {
+      "text": "harmed",
+      "startMs": 580,
+      "endMs": 947,
+      "durationMs": 367
+    },
+    {
+      "text": "physically",
+      "startMs": 1015,
+      "endMs": 1531,
+      "durationMs": 516
+    },
+    {
+      "text": "or",
+      "startMs": 1708,
+      "endMs": 1953,
+      "durationMs": 245
+    },
+    {
+      "text": "emotionally",
+      "startMs": 2061,
+      "endMs": 2700,
+      "durationMs": 639
+    }
+  ],
+  "audioDurationMs": 3792
+}

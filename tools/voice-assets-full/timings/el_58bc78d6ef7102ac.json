@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_58bc78d6ef7102ac",
+  "fingerprint": "58bc78d6ef7102ac8828a5b9e5831b43833fc7ff6f23a75ea7d00a0919410227",
+  "text": "The college response admits ‘procedural shortcomings’ and denies that funding influenced the science.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6110,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "college",
+      "startMs": 186,
+      "endMs": 580,
+      "durationMs": 394
+    },
+    {
+      "text": "response",
+      "startMs": 648,
+      "endMs": 1151,
+      "durationMs": 503
+    },
+    {
+      "text": "admits",
+      "startMs": 1178,
+      "endMs": 1599,
+      "durationMs": 421
+    },
+    {
+      "text": "procedural",
+      "startMs": 1708,
+      "endMs": 2333,
+      "durationMs": 625
+    },
+    {
+      "text": "shortcomings’",
+      "startMs": 2333,
+      "endMs": 3107,
+      "durationMs": 774
+    },
+    {
+      "text": "and",
+      "startMs": 3175,
+      "endMs": 3555,
+      "durationMs": 380
+    },
+    {
+      "text": "denies",
+      "startMs": 3583,
+      "endMs": 4086,
+      "durationMs": 503
+    },
+    {
+      "text": "that",
+      "startMs": 4167,
+      "endMs": 4371,
+      "durationMs": 204
+    },
+    {
+      "text": "funding",
+      "startMs": 4411,
+      "endMs": 4832,
+      "durationMs": 421
+    },
+    {
+      "text": "influenced",
+      "startMs": 4901,
+      "endMs": 5485,
+      "durationMs": 584
+    },
+    {
+      "text": "the",
+      "startMs": 5512,
+      "endMs": 5634,
+      "durationMs": 122
+    },
+    {
+      "text": "science",
+      "startMs": 5634,
+      "endMs": 6110,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 7272
+}

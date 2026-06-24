@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_56caa2eab2407050",
+  "fingerprint": "56caa2eab2407050be9c9d30f35370638669c736d641f7b8b20b7107efbe7fe2",
+  "text": "a subtle difference in meaning or feeling",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2523,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "subtle",
+      "startMs": 199,
+      "endMs": 579,
+      "durationMs": 380
+    },
+    {
+      "text": "difference",
+      "startMs": 580,
+      "endMs": 1056,
+      "durationMs": 476
+    },
+    {
+      "text": "in",
+      "startMs": 1096,
+      "endMs": 1300,
+      "durationMs": 204
+    },
+    {
+      "text": "meaning",
+      "startMs": 1327,
+      "endMs": 1735,
+      "durationMs": 408
+    },
+    {
+      "text": "or",
+      "startMs": 1843,
+      "endMs": 1992,
+      "durationMs": 149
+    },
+    {
+      "text": "feeling",
+      "startMs": 2034,
+      "endMs": 2523,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 3600
+}

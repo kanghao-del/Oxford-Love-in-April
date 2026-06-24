@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_14f8f04bf6b01607",
+  "fingerprint": "14f8f04bf6b016074462ca860a57b8aa8e02b506ff2e2b19b5e5e8d97c65598a",
+  "text": "My mother kept our photographs in biscuit tins. I thought she was eccentric; perhaps she was preparing.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7731,
+  "words": [
+    {
+      "text": "My",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 322,
+      "endMs": 621,
+      "durationMs": 299
+    },
+    {
+      "text": "kept",
+      "startMs": 648,
+      "endMs": 974,
+      "durationMs": 326
+    },
+    {
+      "text": "our",
+      "startMs": 1015,
+      "endMs": 1178,
+      "durationMs": 163
+    },
+    {
+      "text": "photographs",
+      "startMs": 1191,
+      "endMs": 1884,
+      "durationMs": 693
+    },
+    {
+      "text": "in",
+      "startMs": 1952,
+      "endMs": 2129,
+      "durationMs": 177
+    },
+    {
+      "text": "biscuit",
+      "startMs": 2183,
+      "endMs": 2618,
+      "durationMs": 435
+    },
+    {
+      "text": "tins",
+      "startMs": 2632,
+      "endMs": 3080,
+      "durationMs": 448
+    },
+    {
+      "text": "I",
+      "startMs": 4226,
+      "endMs": 4253,
+      "durationMs": 27
+    },
+    {
+      "text": "thought",
+      "startMs": 4389,
+      "endMs": 4634,
+      "durationMs": 245
+    },
+    {
+      "text": "she",
+      "startMs": 4701,
+      "endMs": 4850,
+      "durationMs": 149
+    },
+    {
+      "text": "was",
+      "startMs": 4891,
+      "endMs": 5000,
+      "durationMs": 109
+    },
+    {
+      "text": "eccentric",
+      "startMs": 5014,
+      "endMs": 5693,
+      "durationMs": 679
+    },
+    {
+      "text": "perhaps",
+      "startMs": 6019,
+      "endMs": 6685,
+      "durationMs": 666
+    },
+    {
+      "text": "she",
+      "startMs": 6753,
+      "endMs": 6916,
+      "durationMs": 163
+    },
+    {
+      "text": "was",
+      "startMs": 6957,
+      "endMs": 7066,
+      "durationMs": 109
+    },
+    {
+      "text": "preparing",
+      "startMs": 7092,
+      "endMs": 7731,
+      "durationMs": 639
+    }
+  ],
+  "audioDurationMs": 8808
+}

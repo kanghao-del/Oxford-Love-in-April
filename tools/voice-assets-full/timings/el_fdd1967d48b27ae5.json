@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_fdd1967d48b27ae5",
+  "fingerprint": "fdd1967d48b27ae5966ce4540518a10c0595a9a3a6c72c23b2573f1c851dbc1f",
+  "text": "The archive has rules: clean hands, pencils only, and no dramatic revelations near the manuscripts.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7414,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "archive",
+      "startMs": 267,
+      "endMs": 756,
+      "durationMs": 489
+    },
+    {
+      "text": "has",
+      "startMs": 784,
+      "endMs": 961,
+      "durationMs": 177
+    },
+    {
+      "text": "rules",
+      "startMs": 1001,
+      "endMs": 1463,
+      "durationMs": 462
+    },
+    {
+      "text": "clean",
+      "startMs": 1816,
+      "endMs": 2319,
+      "durationMs": 503
+    },
+    {
+      "text": "hands",
+      "startMs": 2360,
+      "endMs": 2808,
+      "durationMs": 448
+    },
+    {
+      "text": "pencils",
+      "startMs": 3148,
+      "endMs": 3664,
+      "durationMs": 516
+    },
+    {
+      "text": "only",
+      "startMs": 3691,
+      "endMs": 4126,
+      "durationMs": 435
+    },
+    {
+      "text": "and",
+      "startMs": 4330,
+      "endMs": 4642,
+      "durationMs": 312
+    },
+    {
+      "text": "no",
+      "startMs": 4670,
+      "endMs": 4874,
+      "durationMs": 204
+    },
+    {
+      "text": "dramatic",
+      "startMs": 4941,
+      "endMs": 5457,
+      "durationMs": 516
+    },
+    {
+      "text": "revelations",
+      "startMs": 5471,
+      "endMs": 6218,
+      "durationMs": 747
+    },
+    {
+      "text": "near",
+      "startMs": 6314,
+      "endMs": 6518,
+      "durationMs": 204
+    },
+    {
+      "text": "the",
+      "startMs": 6558,
+      "endMs": 6640,
+      "durationMs": 82
+    },
+    {
+      "text": "manuscripts",
+      "startMs": 6653,
+      "endMs": 7414,
+      "durationMs": 761
+    }
+  ],
+  "audioDurationMs": 8592
+}

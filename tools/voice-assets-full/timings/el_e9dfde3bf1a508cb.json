@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e9dfde3bf1a508cb",
+  "fingerprint": "e9dfde3bf1a508cb394e1d2b79ac74c1ceeb736c317165c40b6270a48136f781",
+  "text": "not certain or fixed; cautious",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2454,
+  "words": [
+    {
+      "text": "not",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "certain",
+      "startMs": 430,
+      "endMs": 865,
+      "durationMs": 435
+    },
+    {
+      "text": "or",
+      "startMs": 947,
+      "endMs": 1083,
+      "durationMs": 136
+    },
+    {
+      "text": "fixed",
+      "startMs": 1137,
+      "endMs": 1599,
+      "durationMs": 462
+    },
+    {
+      "text": "cautious",
+      "startMs": 1843,
+      "endMs": 2454,
+      "durationMs": 611
+    }
+  ],
+  "audioDurationMs": 3600
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_de775ccccd53b357",
+  "fingerprint": "de775ccccd53b357ed9190f7a9c87403a74d60cdd3b39188cfa784279b25ad4b",
+  "text": "The community hall is opening as a shelter. The article can wait; people can’t.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6304,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "community",
+      "startMs": 213,
+      "endMs": 811,
+      "durationMs": 598
+    },
+    {
+      "text": "hall",
+      "startMs": 865,
+      "endMs": 1218,
+      "durationMs": 353
+    },
+    {
+      "text": "is",
+      "startMs": 1314,
+      "endMs": 1504,
+      "durationMs": 190
+    },
+    {
+      "text": "opening",
+      "startMs": 1517,
+      "endMs": 2033,
+      "durationMs": 516
+    },
+    {
+      "text": "as",
+      "startMs": 2115,
+      "endMs": 2237,
+      "durationMs": 122
+    },
+    {
+      "text": "a",
+      "startMs": 2251,
+      "endMs": 2360,
+      "durationMs": 109
+    },
+    {
+      "text": "shelter",
+      "startMs": 2360,
+      "endMs": 2822,
+      "durationMs": 462
+    },
+    {
+      "text": "The",
+      "startMs": 3899,
+      "endMs": 3981,
+      "durationMs": 82
+    },
+    {
+      "text": "article",
+      "startMs": 4062,
+      "endMs": 4551,
+      "durationMs": 489
+    },
+    {
+      "text": "can",
+      "startMs": 4579,
+      "endMs": 4715,
+      "durationMs": 136
+    },
+    {
+      "text": "wait",
+      "startMs": 4769,
+      "endMs": 5109,
+      "durationMs": 340
+    },
+    {
+      "text": "people",
+      "startMs": 5421,
+      "endMs": 5869,
+      "durationMs": 448
+    },
+    {
+      "text": "can’t",
+      "startMs": 5883,
+      "endMs": 6304,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 7416
+}

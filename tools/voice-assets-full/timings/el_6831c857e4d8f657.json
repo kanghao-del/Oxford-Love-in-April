@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6831c857e4d8f657",
+  "fingerprint": "6831c857e4d8f657f3b657532b5183daba66fe3e7f685b8af6a5d1ec39c9636b",
+  "text": "That is either kindness or a strategic attempt to make me like you. Unfortunately, both work.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7514,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "is",
+      "startMs": 322,
+      "endMs": 431,
+      "durationMs": 109
+    },
+    {
+      "text": "either",
+      "startMs": 444,
+      "endMs": 824,
+      "durationMs": 380
+    },
+    {
+      "text": "kindness",
+      "startMs": 838,
+      "endMs": 1477,
+      "durationMs": 639
+    },
+    {
+      "text": "or",
+      "startMs": 1708,
+      "endMs": 1993,
+      "durationMs": 285
+    },
+    {
+      "text": "a",
+      "startMs": 2074,
+      "endMs": 2101,
+      "durationMs": 27
+    },
+    {
+      "text": "strategic",
+      "startMs": 2142,
+      "endMs": 2835,
+      "durationMs": 693
+    },
+    {
+      "text": "attempt",
+      "startMs": 2903,
+      "endMs": 3365,
+      "durationMs": 462
+    },
+    {
+      "text": "to",
+      "startMs": 3447,
+      "endMs": 3583,
+      "durationMs": 136
+    },
+    {
+      "text": "make",
+      "startMs": 3596,
+      "endMs": 3841,
+      "durationMs": 245
+    },
+    {
+      "text": "me",
+      "startMs": 3841,
+      "endMs": 3963,
+      "durationMs": 122
+    },
+    {
+      "text": "like",
+      "startMs": 4004,
+      "endMs": 4235,
+      "durationMs": 231
+    },
+    {
+      "text": "you",
+      "startMs": 4289,
+      "endMs": 4506,
+      "durationMs": 217
+    },
+    {
+      "text": "Unfortunately",
+      "startMs": 5557,
+      "endMs": 6508,
+      "durationMs": 951
+    },
+    {
+      "text": "both",
+      "startMs": 6780,
+      "endMs": 7065,
+      "durationMs": 285
+    },
+    {
+      "text": "work",
+      "startMs": 7147,
+      "endMs": 7514,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 8640
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4eb6d0d901d6884c",
+  "fingerprint": "4eb6d0d901d6884c33fd71d07a6a741d471e498087b78e5f24ce00dde59be5a4",
+  "text": "One song. Unless it is good, in which case I reserve the right to renegotiate.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6468,
+  "words": [
+    {
+      "text": "One",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "song",
+      "startMs": 458,
+      "endMs": 798,
+      "durationMs": 340
+    },
+    {
+      "text": "Unless",
+      "startMs": 1970,
+      "endMs": 2337,
+      "durationMs": 367
+    },
+    {
+      "text": "it",
+      "startMs": 2351,
+      "endMs": 2460,
+      "durationMs": 109
+    },
+    {
+      "text": "is",
+      "startMs": 2500,
+      "endMs": 2609,
+      "durationMs": 109
+    },
+    {
+      "text": "good",
+      "startMs": 2622,
+      "endMs": 2962,
+      "durationMs": 340
+    },
+    {
+      "text": "in",
+      "startMs": 3193,
+      "endMs": 3533,
+      "durationMs": 340
+    },
+    {
+      "text": "which",
+      "startMs": 3560,
+      "endMs": 3737,
+      "durationMs": 177
+    },
+    {
+      "text": "case",
+      "startMs": 3804,
+      "endMs": 4116,
+      "durationMs": 312
+    },
+    {
+      "text": "I",
+      "startMs": 4130,
+      "endMs": 4266,
+      "durationMs": 136
+    },
+    {
+      "text": "reserve",
+      "startMs": 4375,
+      "endMs": 4783,
+      "durationMs": 408
+    },
+    {
+      "text": "the",
+      "startMs": 4823,
+      "endMs": 4932,
+      "durationMs": 109
+    },
+    {
+      "text": "right",
+      "startMs": 4946,
+      "endMs": 5258,
+      "durationMs": 312
+    },
+    {
+      "text": "to",
+      "startMs": 5299,
+      "endMs": 5462,
+      "durationMs": 163
+    },
+    {
+      "text": "renegotiate",
+      "startMs": 5476,
+      "endMs": 6468,
+      "durationMs": 992
+    }
+  ],
+  "audioDurationMs": 7608
+}

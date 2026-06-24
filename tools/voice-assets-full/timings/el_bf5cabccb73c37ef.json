@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_bf5cabccb73c37ef",
+  "fingerprint": "bf5cabccb73c37ef143b71b8e27c8682db117777b3114fb45509d89b0ff2c9ba",
+  "text": "anonymous",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 783,
+  "words": [
+    {
+      "text": "anonymous",
+      "startMs": 104,
+      "endMs": 783,
+      "durationMs": 679
+    }
+  ],
+  "audioDurationMs": 1968
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b997fc39dc569bb1",
+  "fingerprint": "b997fc39dc569bb143589d77e7f67ebe66ab9a2aeb11c13f24616360660b2e38",
+  "text": "Good. You don’t have to speak. Just touch my hand if I start turning into an interview.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7649,
+  "words": [
+    {
+      "text": "Good",
+      "startMs": 104,
+      "endMs": 376,
+      "durationMs": 272
+    },
+    {
+      "text": "You",
+      "startMs": 1495,
+      "endMs": 1658,
+      "durationMs": 163
+    },
+    {
+      "text": "don’t",
+      "startMs": 1671,
+      "endMs": 1916,
+      "durationMs": 245
+    },
+    {
+      "text": "have",
+      "startMs": 1957,
+      "endMs": 2174,
+      "durationMs": 217
+    },
+    {
+      "text": "to",
+      "startMs": 2215,
+      "endMs": 2351,
+      "durationMs": 136
+    },
+    {
+      "text": "speak",
+      "startMs": 2351,
+      "endMs": 2718,
+      "durationMs": 367
+    },
+    {
+      "text": "Just",
+      "startMs": 3859,
+      "endMs": 4117,
+      "durationMs": 258
+    },
+    {
+      "text": "touch",
+      "startMs": 4158,
+      "endMs": 4470,
+      "durationMs": 312
+    },
+    {
+      "text": "my",
+      "startMs": 4565,
+      "endMs": 4728,
+      "durationMs": 163
+    },
+    {
+      "text": "hand",
+      "startMs": 4823,
+      "endMs": 5203,
+      "durationMs": 380
+    },
+    {
+      "text": "if",
+      "startMs": 5285,
+      "endMs": 5448,
+      "durationMs": 163
+    },
+    {
+      "text": "I",
+      "startMs": 5503,
+      "endMs": 5557,
+      "durationMs": 54
+    },
+    {
+      "text": "start",
+      "startMs": 5652,
+      "endMs": 6032,
+      "durationMs": 380
+    },
+    {
+      "text": "turning",
+      "startMs": 6114,
+      "endMs": 6535,
+      "durationMs": 421
+    },
+    {
+      "text": "into",
+      "startMs": 6603,
+      "endMs": 6943,
+      "durationMs": 340
+    },
+    {
+      "text": "an",
+      "startMs": 7011,
+      "endMs": 7052,
+      "durationMs": 41
+    },
+    {
+      "text": "interview",
+      "startMs": 7092,
+      "endMs": 7649,
+      "durationMs": 557
+    }
+  ],
+  "audioDurationMs": 8712
+}

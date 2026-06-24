@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_3e53c74b7b02ea35",
+  "fingerprint": "3e53c74b7b02ea357423f88314152c674286f0ed66d69bf60ea4e4bc27957053",
+  "text": "to make information known",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1680,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 213,
+      "durationMs": 109
+    },
+    {
+      "text": "make",
+      "startMs": 227,
+      "endMs": 499,
+      "durationMs": 272
+    },
+    {
+      "text": "information",
+      "startMs": 526,
+      "endMs": 1273,
+      "durationMs": 747
+    },
+    {
+      "text": "known",
+      "startMs": 1300,
+      "endMs": 1680,
+      "durationMs": 380
+    }
+  ],
+  "audioDurationMs": 2784
+}

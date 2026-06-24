@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_92a24f50ce81d8ef",
+  "fingerprint": "92a24f50ce81d8ef9bd9ce9271a4afabb6a26df6adca1d9657aff1dd5f1ecc0e",
+  "text": "indirect and often unwelcome consequences",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3080,
+  "words": [
+    {
+      "text": "indirect",
+      "startMs": 104,
+      "endMs": 797,
+      "durationMs": 693
+    },
+    {
+      "text": "and",
+      "startMs": 865,
+      "endMs": 1028,
+      "durationMs": 163
+    },
+    {
+      "text": "often",
+      "startMs": 1069,
+      "endMs": 1463,
+      "durationMs": 394
+    },
+    {
+      "text": "unwelcome",
+      "startMs": 1517,
+      "endMs": 2142,
+      "durationMs": 625
+    },
+    {
+      "text": "consequences",
+      "startMs": 2224,
+      "endMs": 3080,
+      "durationMs": 856
+    }
+  ],
+  "audioDurationMs": 4224
+}

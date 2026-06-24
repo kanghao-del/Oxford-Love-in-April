@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_93ef05b0a801d166",
+  "fingerprint": "93ef05b0a801d16607432671ddcfa354dad81ecf3136a5c0ed25763d40d5a7a7",
+  "text": "come on",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 634,
+  "words": [
+    {
+      "text": "come",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "on",
+      "startMs": 417,
+      "endMs": 634,
+      "durationMs": 217
+    }
+  ],
+  "audioDurationMs": 1752
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2cd9ee3f593eb312",
+  "fingerprint": "2cd9ee3f593eb31219f7476dcac8c34a67b7830ac9f516bfa5b0bc3aec8397a1",
+  "text": "You’re suspicious of framing already. I may have found my favourite research partner.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6142,
+  "words": [
+    {
+      "text": "You’re",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "suspicious",
+      "startMs": 322,
+      "endMs": 906,
+      "durationMs": 584
+    },
+    {
+      "text": "of",
+      "startMs": 933,
+      "endMs": 1069,
+      "durationMs": 136
+    },
+    {
+      "text": "framing",
+      "startMs": 1110,
+      "endMs": 1586,
+      "durationMs": 476
+    },
+    {
+      "text": "already",
+      "startMs": 1667,
+      "endMs": 2183,
+      "durationMs": 516
+    },
+    {
+      "text": "I",
+      "startMs": 3247,
+      "endMs": 3274,
+      "durationMs": 27
+    },
+    {
+      "text": "may",
+      "startMs": 3397,
+      "endMs": 3574,
+      "durationMs": 177
+    },
+    {
+      "text": "have",
+      "startMs": 3668,
+      "endMs": 3817,
+      "durationMs": 149
+    },
+    {
+      "text": "found",
+      "startMs": 3845,
+      "endMs": 4225,
+      "durationMs": 380
+    },
+    {
+      "text": "my",
+      "startMs": 4293,
+      "endMs": 4402,
+      "durationMs": 109
+    },
+    {
+      "text": "favourite",
+      "startMs": 4484,
+      "endMs": 4960,
+      "durationMs": 476
+    },
+    {
+      "text": "research",
+      "startMs": 5014,
+      "endMs": 5571,
+      "durationMs": 557
+    },
+    {
+      "text": "partner",
+      "startMs": 5666,
+      "endMs": 6142,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 7224
+}

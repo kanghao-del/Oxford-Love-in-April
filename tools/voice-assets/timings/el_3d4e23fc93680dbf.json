@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_3d4e23fc93680dbf",
+  "fingerprint": "3d4e23fc93680dbf4c16f747bc510dc0000b10b492d2940b8811867828f0d0e8",
+  "text": "I refuse to begin our acquaintance as a weather casualty.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3651,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "refuse",
+      "startMs": 281,
+      "endMs": 743,
+      "durationMs": 462
+    },
+    {
+      "text": "to",
+      "startMs": 757,
+      "endMs": 893,
+      "durationMs": 136
+    },
+    {
+      "text": "begin",
+      "startMs": 892,
+      "endMs": 1218,
+      "durationMs": 326
+    },
+    {
+      "text": "our",
+      "startMs": 1273,
+      "endMs": 1463,
+      "durationMs": 190
+    },
+    {
+      "text": "acquaintance",
+      "startMs": 1517,
+      "endMs": 2183,
+      "durationMs": 666
+    },
+    {
+      "text": "as",
+      "startMs": 2305,
+      "endMs": 2577,
+      "durationMs": 272
+    },
+    {
+      "text": "a",
+      "startMs": 2577,
+      "endMs": 2659,
+      "durationMs": 82
+    },
+    {
+      "text": "weather",
+      "startMs": 2672,
+      "endMs": 2944,
+      "durationMs": 272
+    },
+    {
+      "text": "casualty",
+      "startMs": 2958,
+      "endMs": 3651,
+      "durationMs": 693
+    }
+  ],
+  "audioDurationMs": 4728
+}

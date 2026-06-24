@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_080725cead46fa12",
+  "fingerprint": "080725cead46fa1296fa114bcfc04248685ae315d273fc07f8ebd2485086a9df",
+  "text": "My mother is coming this afternoon. She wants to see the archive and meet Mrs Evans.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6481,
+  "words": [
+    {
+      "text": "My",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 322,
+      "endMs": 662,
+      "durationMs": 340
+    },
+    {
+      "text": "is",
+      "startMs": 729,
+      "endMs": 865,
+      "durationMs": 136
+    },
+    {
+      "text": "coming",
+      "startMs": 879,
+      "endMs": 1273,
+      "durationMs": 394
+    },
+    {
+      "text": "this",
+      "startMs": 1314,
+      "endMs": 1463,
+      "durationMs": 149
+    },
+    {
+      "text": "afternoon",
+      "startMs": 1477,
+      "endMs": 2224,
+      "durationMs": 747
+    },
+    {
+      "text": "She",
+      "startMs": 3315,
+      "endMs": 3492,
+      "durationMs": 177
+    },
+    {
+      "text": "wants",
+      "startMs": 3546,
+      "endMs": 3818,
+      "durationMs": 272
+    },
+    {
+      "text": "to",
+      "startMs": 3845,
+      "endMs": 4008,
+      "durationMs": 163
+    },
+    {
+      "text": "see",
+      "startMs": 4008,
+      "endMs": 4212,
+      "durationMs": 204
+    },
+    {
+      "text": "the",
+      "startMs": 4293,
+      "endMs": 4361,
+      "durationMs": 68
+    },
+    {
+      "text": "archive",
+      "startMs": 4443,
+      "endMs": 5014,
+      "durationMs": 571
+    },
+    {
+      "text": "and",
+      "startMs": 5095,
+      "endMs": 5285,
+      "durationMs": 190
+    },
+    {
+      "text": "meet",
+      "startMs": 5312,
+      "endMs": 5584,
+      "durationMs": 272
+    },
+    {
+      "text": "Mrs",
+      "startMs": 5625,
+      "endMs": 5951,
+      "durationMs": 326
+    },
+    {
+      "text": "Evans",
+      "startMs": 5978,
+      "endMs": 6481,
+      "durationMs": 503
+    }
+  ],
+  "audioDurationMs": 7680
+}

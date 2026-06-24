@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_d7b25557368e1b5c",
+  "fingerprint": "d7b25557368e1b5c161f25f83b8fa69bc259d0e14f0ec5a3be9e518593f034ae",
+  "text": "Thank you. I needed someone in the room to say silence has a cost.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5218,
+  "words": [
+    {
+      "text": "Thank",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "you",
+      "startMs": 471,
+      "endMs": 675,
+      "durationMs": 204
+    },
+    {
+      "text": "I",
+      "startMs": 1780,
+      "endMs": 1807,
+      "durationMs": 27
+    },
+    {
+      "text": "needed",
+      "startMs": 1929,
+      "endMs": 2255,
+      "durationMs": 326
+    },
+    {
+      "text": "someone",
+      "startMs": 2310,
+      "endMs": 2718,
+      "durationMs": 408
+    },
+    {
+      "text": "in",
+      "startMs": 2745,
+      "endMs": 2854,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 2853,
+      "endMs": 2975,
+      "durationMs": 122
+    },
+    {
+      "text": "room",
+      "startMs": 2989,
+      "endMs": 3274,
+      "durationMs": 285
+    },
+    {
+      "text": "to",
+      "startMs": 3383,
+      "endMs": 3532,
+      "durationMs": 149
+    },
+    {
+      "text": "say",
+      "startMs": 3533,
+      "endMs": 3723,
+      "durationMs": 190
+    },
+    {
+      "text": "silence",
+      "startMs": 3804,
+      "endMs": 4347,
+      "durationMs": 543
+    },
+    {
+      "text": "has",
+      "startMs": 4416,
+      "endMs": 4606,
+      "durationMs": 190
+    },
+    {
+      "text": "a",
+      "startMs": 4606,
+      "endMs": 4688,
+      "durationMs": 82
+    },
+    {
+      "text": "cost",
+      "startMs": 4688,
+      "endMs": 5218,
+      "durationMs": 530
+    }
+  ],
+  "audioDurationMs": 6312
+}

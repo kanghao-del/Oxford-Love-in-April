@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ce45e796320ba838",
+  "fingerprint": "ce45e796320ba838bdcc1700ab311b8e6e0a6367dbb407e7efb43cb1bd073af9",
+  "text": "Headline: ‘The Warning Oxford Buried’. Too dramatic?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4443,
+  "words": [
+    {
+      "text": "Headline",
+      "startMs": 104,
+      "endMs": 647,
+      "durationMs": 543
+    },
+    {
+      "text": "The",
+      "startMs": 906,
+      "endMs": 1083,
+      "durationMs": 177
+    },
+    {
+      "text": "Warning",
+      "startMs": 1096,
+      "endMs": 1504,
+      "durationMs": 408
+    },
+    {
+      "text": "Oxford",
+      "startMs": 1585,
+      "endMs": 2061,
+      "durationMs": 476
+    },
+    {
+      "text": "Buried",
+      "startMs": 2102,
+      "endMs": 2510,
+      "durationMs": 408
+    },
+    {
+      "text": "Too",
+      "startMs": 3587,
+      "endMs": 3736,
+      "durationMs": 149
+    },
+    {
+      "text": "dramatic",
+      "startMs": 3818,
+      "endMs": 4443,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 5568
+}

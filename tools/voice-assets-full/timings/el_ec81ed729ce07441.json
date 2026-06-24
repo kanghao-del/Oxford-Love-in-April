@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ec81ed729ce07441",
+  "fingerprint": "ec81ed729ce07441da1b0fb6e23240a19ae62c8cb764c2652b88ac8a5d1160ab",
+  "text": "And for the record, I’m glad the yellow ribbon brought you to the right platform.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4996,
+  "words": [
+    {
+      "text": "And",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "for",
+      "startMs": 335,
+      "endMs": 457,
+      "durationMs": 122
+    },
+    {
+      "text": "the",
+      "startMs": 471,
+      "endMs": 566,
+      "durationMs": 95
+    },
+    {
+      "text": "record",
+      "startMs": 580,
+      "endMs": 1083,
+      "durationMs": 503
+    },
+    {
+      "text": "I’m",
+      "startMs": 1599,
+      "endMs": 1952,
+      "durationMs": 353
+    },
+    {
+      "text": "glad",
+      "startMs": 2007,
+      "endMs": 2333,
+      "durationMs": 326
+    },
+    {
+      "text": "the",
+      "startMs": 2346,
+      "endMs": 2468,
+      "durationMs": 122
+    },
+    {
+      "text": "yellow",
+      "startMs": 2482,
+      "endMs": 2794,
+      "durationMs": 312
+    },
+    {
+      "text": "ribbon",
+      "startMs": 2849,
+      "endMs": 3148,
+      "durationMs": 299
+    },
+    {
+      "text": "brought",
+      "startMs": 3202,
+      "endMs": 3514,
+      "durationMs": 312
+    },
+    {
+      "text": "you",
+      "startMs": 3583,
+      "endMs": 3773,
+      "durationMs": 190
+    },
+    {
+      "text": "to",
+      "startMs": 3814,
+      "endMs": 3909,
+      "durationMs": 95
+    },
+    {
+      "text": "the",
+      "startMs": 3909,
+      "endMs": 4018,
+      "durationMs": 109
+    },
+    {
+      "text": "right",
+      "startMs": 4031,
+      "endMs": 4316,
+      "durationMs": 285
+    },
+    {
+      "text": "platform",
+      "startMs": 4371,
+      "endMs": 4996,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 6072
+}

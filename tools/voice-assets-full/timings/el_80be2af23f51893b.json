@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_80be2af23f51893b",
+  "fingerprint": "80be2af23f51893bdc7de6d5efc4c0399271b87808833c713300aac83735d1e4",
+  "text": "Tomorrow we visit him. Tonight, can we walk without investigating anything at all?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6535,
+  "words": [
+    {
+      "text": "Tomorrow",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    },
+    {
+      "text": "we",
+      "startMs": 702,
+      "endMs": 851,
+      "durationMs": 149
+    },
+    {
+      "text": "visit",
+      "startMs": 892,
+      "endMs": 1204,
+      "durationMs": 312
+    },
+    {
+      "text": "him",
+      "startMs": 1259,
+      "endMs": 1463,
+      "durationMs": 204
+    },
+    {
+      "text": "Tonight",
+      "startMs": 2582,
+      "endMs": 3017,
+      "durationMs": 435
+    },
+    {
+      "text": "can",
+      "startMs": 3478,
+      "endMs": 3736,
+      "durationMs": 258
+    },
+    {
+      "text": "we",
+      "startMs": 3777,
+      "endMs": 3886,
+      "durationMs": 109
+    },
+    {
+      "text": "walk",
+      "startMs": 3940,
+      "endMs": 4252,
+      "durationMs": 312
+    },
+    {
+      "text": "without",
+      "startMs": 4307,
+      "endMs": 4674,
+      "durationMs": 367
+    },
+    {
+      "text": "investigating",
+      "startMs": 4701,
+      "endMs": 5530,
+      "durationMs": 829
+    },
+    {
+      "text": "anything",
+      "startMs": 5598,
+      "endMs": 6006,
+      "durationMs": 408
+    },
+    {
+      "text": "at",
+      "startMs": 6073,
+      "endMs": 6168,
+      "durationMs": 95
+    },
+    {
+      "text": "all",
+      "startMs": 6223,
+      "endMs": 6535,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 7584
+}

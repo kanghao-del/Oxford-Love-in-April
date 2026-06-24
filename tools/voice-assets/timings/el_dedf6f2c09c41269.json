@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_dedf6f2c09c41269",
+  "fingerprint": "dedf6f2c09c412696addd4b74b3ce2c40241fd9c6606d05a030c9c12309d50f8",
+  "text": "Oxford can spare you several.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1925,
+  "words": [
+    {
+      "text": "Oxford",
+      "startMs": 104,
+      "endMs": 593,
+      "durationMs": 489
+    },
+    {
+      "text": "can",
+      "startMs": 675,
+      "endMs": 824,
+      "durationMs": 149
+    },
+    {
+      "text": "spare",
+      "startMs": 920,
+      "endMs": 1219,
+      "durationMs": 299
+    },
+    {
+      "text": "you",
+      "startMs": 1286,
+      "endMs": 1463,
+      "durationMs": 177
+    },
+    {
+      "text": "several",
+      "startMs": 1477,
+      "endMs": 1925,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 2976
+}

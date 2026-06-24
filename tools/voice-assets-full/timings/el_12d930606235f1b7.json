@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_12d930606235f1b7",
+  "fingerprint": "12d930606235f1b7612eec2a1e08dc45e037e5e6244ec800e0de8c837957918a",
+  "text": "making someone feel less suspicious or guarded",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3230,
+  "words": [
+    {
+      "text": "making",
+      "startMs": 104,
+      "endMs": 498,
+      "durationMs": 394
+    },
+    {
+      "text": "someone",
+      "startMs": 566,
+      "endMs": 960,
+      "durationMs": 394
+    },
+    {
+      "text": "feel",
+      "startMs": 1028,
+      "endMs": 1327,
+      "durationMs": 299
+    },
+    {
+      "text": "less",
+      "startMs": 1368,
+      "endMs": 1599,
+      "durationMs": 231
+    },
+    {
+      "text": "suspicious",
+      "startMs": 1626,
+      "endMs": 2224,
+      "durationMs": 598
+    },
+    {
+      "text": "or",
+      "startMs": 2441,
+      "endMs": 2686,
+      "durationMs": 245
+    },
+    {
+      "text": "guarded",
+      "startMs": 2754,
+      "endMs": 3230,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 4296
+}

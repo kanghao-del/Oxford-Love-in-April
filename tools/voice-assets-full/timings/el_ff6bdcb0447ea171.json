@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ff6bdcb0447ea171",
+  "fingerprint": "ff6bdcb0447ea17189dc4c571201bf2a26c19270ccf5fb3d9acaf4e8e5d6c7f9",
+  "text": "Good. The old wrongdoing matters because the present water is still rising.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5679,
+  "words": [
+    {
+      "text": "Good",
+      "startMs": 104,
+      "endMs": 376,
+      "durationMs": 272
+    },
+    {
+      "text": "The",
+      "startMs": 1495,
+      "endMs": 1563,
+      "durationMs": 68
+    },
+    {
+      "text": "old",
+      "startMs": 1644,
+      "endMs": 1902,
+      "durationMs": 258
+    },
+    {
+      "text": "wrongdoing",
+      "startMs": 1957,
+      "endMs": 2419,
+      "durationMs": 462
+    },
+    {
+      "text": "matters",
+      "startMs": 2446,
+      "endMs": 2922,
+      "durationMs": 476
+    },
+    {
+      "text": "because",
+      "startMs": 3111,
+      "endMs": 3600,
+      "durationMs": 489
+    },
+    {
+      "text": "the",
+      "startMs": 3614,
+      "endMs": 3723,
+      "durationMs": 109
+    },
+    {
+      "text": "present",
+      "startMs": 3723,
+      "endMs": 4117,
+      "durationMs": 394
+    },
+    {
+      "text": "water",
+      "startMs": 4130,
+      "endMs": 4565,
+      "durationMs": 435
+    },
+    {
+      "text": "is",
+      "startMs": 4660,
+      "endMs": 4864,
+      "durationMs": 204
+    },
+    {
+      "text": "still",
+      "startMs": 4878,
+      "endMs": 5177,
+      "durationMs": 299
+    },
+    {
+      "text": "rising",
+      "startMs": 5190,
+      "endMs": 5679,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 6720
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_eca334c265bd759b",
+  "fingerprint": "eca334c265bd759bab8ef8401d1f5a9ef35522ec47a8207a14374a2ee50e4609",
+  "text": "Clear, not aggressive. You gave her a way to answer the evidence rather than my anger.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6359,
+  "words": [
+    {
+      "text": "Clear",
+      "startMs": 104,
+      "endMs": 416,
+      "durationMs": 312
+    },
+    {
+      "text": "not",
+      "startMs": 689,
+      "endMs": 1042,
+      "durationMs": 353
+    },
+    {
+      "text": "aggressive",
+      "startMs": 1083,
+      "endMs": 1654,
+      "durationMs": 571
+    },
+    {
+      "text": "You",
+      "startMs": 2704,
+      "endMs": 2853,
+      "durationMs": 149
+    },
+    {
+      "text": "gave",
+      "startMs": 2880,
+      "endMs": 3152,
+      "durationMs": 272
+    },
+    {
+      "text": "her",
+      "startMs": 3166,
+      "endMs": 3315,
+      "durationMs": 149
+    },
+    {
+      "text": "a",
+      "startMs": 3383,
+      "endMs": 3397,
+      "durationMs": 14
+    },
+    {
+      "text": "way",
+      "startMs": 3410,
+      "endMs": 3627,
+      "durationMs": 217
+    },
+    {
+      "text": "to",
+      "startMs": 3764,
+      "endMs": 3941,
+      "durationMs": 177
+    },
+    {
+      "text": "answer",
+      "startMs": 3995,
+      "endMs": 4416,
+      "durationMs": 421
+    },
+    {
+      "text": "the",
+      "startMs": 4429,
+      "endMs": 4524,
+      "durationMs": 95
+    },
+    {
+      "text": "evidence",
+      "startMs": 4620,
+      "endMs": 5068,
+      "durationMs": 448
+    },
+    {
+      "text": "rather",
+      "startMs": 5163,
+      "endMs": 5557,
+      "durationMs": 394
+    },
+    {
+      "text": "than",
+      "startMs": 5557,
+      "endMs": 5706,
+      "durationMs": 149
+    },
+    {
+      "text": "my",
+      "startMs": 5734,
+      "endMs": 5883,
+      "durationMs": 149
+    },
+    {
+      "text": "anger",
+      "startMs": 5992,
+      "endMs": 6359,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 7440
+}

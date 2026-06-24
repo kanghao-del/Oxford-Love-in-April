@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0a960653c6a5301d",
+  "fingerprint": "0a960653c6a5301dcf58d8dff487e3cf108bf1b555eaa33a2ec9a2435dceea2f",
+  "text": "That distinction may save the piece. It may also save Sunday’s phone call.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6019,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "distinction",
+      "startMs": 322,
+      "endMs": 988,
+      "durationMs": 666
+    },
+    {
+      "text": "may",
+      "startMs": 1083,
+      "endMs": 1273,
+      "durationMs": 190
+    },
+    {
+      "text": "save",
+      "startMs": 1354,
+      "endMs": 1639,
+      "durationMs": 285
+    },
+    {
+      "text": "the",
+      "startMs": 1653,
+      "endMs": 1775,
+      "durationMs": 122
+    },
+    {
+      "text": "piece",
+      "startMs": 1776,
+      "endMs": 2129,
+      "durationMs": 353
+    },
+    {
+      "text": "It",
+      "startMs": 3302,
+      "endMs": 3424,
+      "durationMs": 122
+    },
+    {
+      "text": "may",
+      "startMs": 3451,
+      "endMs": 3628,
+      "durationMs": 177
+    },
+    {
+      "text": "also",
+      "startMs": 3736,
+      "endMs": 4171,
+      "durationMs": 435
+    },
+    {
+      "text": "save",
+      "startMs": 4253,
+      "endMs": 4565,
+      "durationMs": 312
+    },
+    {
+      "text": "Sunday’s",
+      "startMs": 4606,
+      "endMs": 5163,
+      "durationMs": 557
+    },
+    {
+      "text": "phone",
+      "startMs": 5217,
+      "endMs": 5543,
+      "durationMs": 326
+    },
+    {
+      "text": "call",
+      "startMs": 5598,
+      "endMs": 6019,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 7104
+}

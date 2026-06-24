@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_cb0d7e470d87f16b",
+  "fingerprint": "cb0d7e470d87f16bf9052edafaa2203c4178f3246133078ab399866a53a966ab",
+  "text": "They replied before we sent our questions. Someone knows we found the letter.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5774,
+  "words": [
+    {
+      "text": "They",
+      "startMs": 104,
+      "endMs": 226,
+      "durationMs": 122
+    },
+    {
+      "text": "replied",
+      "startMs": 308,
+      "endMs": 824,
+      "durationMs": 516
+    },
+    {
+      "text": "before",
+      "startMs": 892,
+      "endMs": 1313,
+      "durationMs": 421
+    },
+    {
+      "text": "we",
+      "startMs": 1354,
+      "endMs": 1490,
+      "durationMs": 136
+    },
+    {
+      "text": "sent",
+      "startMs": 1545,
+      "endMs": 1830,
+      "durationMs": 285
+    },
+    {
+      "text": "our",
+      "startMs": 1857,
+      "endMs": 2034,
+      "durationMs": 177
+    },
+    {
+      "text": "questions",
+      "startMs": 2047,
+      "endMs": 2713,
+      "durationMs": 666
+    },
+    {
+      "text": "Someone",
+      "startMs": 3886,
+      "endMs": 4362,
+      "durationMs": 476
+    },
+    {
+      "text": "knows",
+      "startMs": 4389,
+      "endMs": 4729,
+      "durationMs": 340
+    },
+    {
+      "text": "we",
+      "startMs": 4769,
+      "endMs": 4905,
+      "durationMs": 136
+    },
+    {
+      "text": "found",
+      "startMs": 4959,
+      "endMs": 5285,
+      "durationMs": 326
+    },
+    {
+      "text": "the",
+      "startMs": 5326,
+      "endMs": 5435,
+      "durationMs": 109
+    },
+    {
+      "text": "letter",
+      "startMs": 5448,
+      "endMs": 5774,
+      "durationMs": 326
+    }
+  ],
+  "audioDurationMs": 6936
+}

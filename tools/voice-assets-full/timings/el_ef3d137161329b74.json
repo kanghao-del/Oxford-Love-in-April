@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ef3d137161329b74",
+  "fingerprint": "ef3d137161329b7447d6af678457fd13d18ff316d98e9a025fc35d10fd0d3608",
+  "text": "You have red pen on your cheek. Hold still.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3900,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "have",
+      "startMs": 281,
+      "endMs": 458,
+      "durationMs": 177
+    },
+    {
+      "text": "red",
+      "startMs": 512,
+      "endMs": 784,
+      "durationMs": 272
+    },
+    {
+      "text": "pen",
+      "startMs": 865,
+      "endMs": 1137,
+      "durationMs": 272
+    },
+    {
+      "text": "on",
+      "startMs": 1205,
+      "endMs": 1354,
+      "durationMs": 149
+    },
+    {
+      "text": "your",
+      "startMs": 1382,
+      "endMs": 1518,
+      "durationMs": 136
+    },
+    {
+      "text": "cheek",
+      "startMs": 1558,
+      "endMs": 1966,
+      "durationMs": 408
+    },
+    {
+      "text": "Hold",
+      "startMs": 3111,
+      "endMs": 3478,
+      "durationMs": 367
+    },
+    {
+      "text": "still",
+      "startMs": 3533,
+      "endMs": 3900,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 5064
+}

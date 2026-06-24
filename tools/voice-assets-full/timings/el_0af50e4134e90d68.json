@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0af50e4134e90d68",
+  "fingerprint": "0af50e4134e90d6841e7dc87e4afeebf414c8ac27eec1829ecc849f103ab4e93",
+  "text": "The college has announced an independent review and emergency grants for affected residents.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5580,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "college",
+      "startMs": 186,
+      "endMs": 621,
+      "durationMs": 435
+    },
+    {
+      "text": "has",
+      "startMs": 743,
+      "endMs": 988,
+      "durationMs": 245
+    },
+    {
+      "text": "announced",
+      "startMs": 988,
+      "endMs": 1450,
+      "durationMs": 462
+    },
+    {
+      "text": "an",
+      "startMs": 1490,
+      "endMs": 1599,
+      "durationMs": 109
+    },
+    {
+      "text": "independent",
+      "startMs": 1626,
+      "endMs": 2360,
+      "durationMs": 734
+    },
+    {
+      "text": "review",
+      "startMs": 2387,
+      "endMs": 2808,
+      "durationMs": 421
+    },
+    {
+      "text": "and",
+      "startMs": 2917,
+      "endMs": 3107,
+      "durationMs": 190
+    },
+    {
+      "text": "emergency",
+      "startMs": 3134,
+      "endMs": 3786,
+      "durationMs": 652
+    },
+    {
+      "text": "grants",
+      "startMs": 3841,
+      "endMs": 4262,
+      "durationMs": 421
+    },
+    {
+      "text": "for",
+      "startMs": 4357,
+      "endMs": 4520,
+      "durationMs": 163
+    },
+    {
+      "text": "affected",
+      "startMs": 4547,
+      "endMs": 4995,
+      "durationMs": 448
+    },
+    {
+      "text": "residents",
+      "startMs": 5023,
+      "endMs": 5580,
+      "durationMs": 557
+    }
+  ],
+  "audioDurationMs": 6768
+}

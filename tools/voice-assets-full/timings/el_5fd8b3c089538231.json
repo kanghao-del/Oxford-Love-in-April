@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5fd8b3c089538231",
+  "fingerprint": "5fd8b3c089538231de93828fbce6de32979f5f3ad4299c154d866a02acba1b81",
+  "text": "Bold claim. I’ll allow it, provided the research continues.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5218,
+  "words": [
+    {
+      "text": "Bold",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "claim",
+      "startMs": 498,
+      "endMs": 906,
+      "durationMs": 408
+    },
+    {
+      "text": "I’ll",
+      "startMs": 2052,
+      "endMs": 2215,
+      "durationMs": 163
+    },
+    {
+      "text": "allow",
+      "startMs": 2269,
+      "endMs": 2568,
+      "durationMs": 299
+    },
+    {
+      "text": "it",
+      "startMs": 2663,
+      "endMs": 2785,
+      "durationMs": 122
+    },
+    {
+      "text": "provided",
+      "startMs": 3098,
+      "endMs": 3777,
+      "durationMs": 679
+    },
+    {
+      "text": "the",
+      "startMs": 3791,
+      "endMs": 3913,
+      "durationMs": 122
+    },
+    {
+      "text": "research",
+      "startMs": 3927,
+      "endMs": 4470,
+      "durationMs": 543
+    },
+    {
+      "text": "continues",
+      "startMs": 4579,
+      "endMs": 5218,
+      "durationMs": 639
+    }
+  ],
+  "audioDurationMs": 6360
+}

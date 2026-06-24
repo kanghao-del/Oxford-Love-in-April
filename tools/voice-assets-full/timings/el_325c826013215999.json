@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_325c826013215999",
+  "fingerprint": "325c826013215999e3585ccc6a3c5d3cf92984056c7d68a23b582060761fcdeb",
+  "text": "to reduce the harmful effect of something",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2333,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 213,
+      "durationMs": 109
+    },
+    {
+      "text": "reduce",
+      "startMs": 227,
+      "endMs": 635,
+      "durationMs": 408
+    },
+    {
+      "text": "the",
+      "startMs": 661,
+      "endMs": 770,
+      "durationMs": 109
+    },
+    {
+      "text": "harmful",
+      "startMs": 784,
+      "endMs": 1314,
+      "durationMs": 530
+    },
+    {
+      "text": "effect",
+      "startMs": 1341,
+      "endMs": 1694,
+      "durationMs": 353
+    },
+    {
+      "text": "of",
+      "startMs": 1735,
+      "endMs": 1817,
+      "durationMs": 82
+    },
+    {
+      "text": "something",
+      "startMs": 1857,
+      "endMs": 2333,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 3408
+}

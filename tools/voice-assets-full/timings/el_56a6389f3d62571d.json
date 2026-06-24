@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_56a6389f3d62571d",
+  "fingerprint": "56a6389f3d62571d681276790f1a4e337447687ccde3d2cb1ff51967f4d5c1ae",
+  "text": "Don’t say that while looking at me like that. I’m trying to maintain investigative standards.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6481,
+  "words": [
+    {
+      "text": "Don’t",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "say",
+      "startMs": 417,
+      "endMs": 607,
+      "durationMs": 190
+    },
+    {
+      "text": "that",
+      "startMs": 743,
+      "endMs": 892,
+      "durationMs": 149
+    },
+    {
+      "text": "while",
+      "startMs": 933,
+      "endMs": 1123,
+      "durationMs": 190
+    },
+    {
+      "text": "looking",
+      "startMs": 1151,
+      "endMs": 1491,
+      "durationMs": 340
+    },
+    {
+      "text": "at",
+      "startMs": 1558,
+      "endMs": 1680,
+      "durationMs": 122
+    },
+    {
+      "text": "me",
+      "startMs": 1694,
+      "endMs": 1830,
+      "durationMs": 136
+    },
+    {
+      "text": "like",
+      "startMs": 1871,
+      "endMs": 2116,
+      "durationMs": 245
+    },
+    {
+      "text": "that",
+      "startMs": 2142,
+      "endMs": 2427,
+      "durationMs": 285
+    },
+    {
+      "text": "I’m",
+      "startMs": 3587,
+      "endMs": 3750,
+      "durationMs": 163
+    },
+    {
+      "text": "trying",
+      "startMs": 3791,
+      "endMs": 4199,
+      "durationMs": 408
+    },
+    {
+      "text": "to",
+      "startMs": 4239,
+      "endMs": 4375,
+      "durationMs": 136
+    },
+    {
+      "text": "maintain",
+      "startMs": 4389,
+      "endMs": 4960,
+      "durationMs": 571
+    },
+    {
+      "text": "investigative",
+      "startMs": 5000,
+      "endMs": 5856,
+      "durationMs": 856
+    },
+    {
+      "text": "standards",
+      "startMs": 5897,
+      "endMs": 6481,
+      "durationMs": 584
+    }
+  ],
+  "audioDurationMs": 7656
+}

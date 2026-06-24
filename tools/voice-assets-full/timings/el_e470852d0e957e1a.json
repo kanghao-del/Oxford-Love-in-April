@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e470852d0e957e1a",
+  "fingerprint": "e470852d0e957e1a78d48c1adb76d0ca748b335f20aa43ccebafe6b336199c8d",
+  "text": "lasting for a long time",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1694,
+  "words": [
+    {
+      "text": "lasting",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    },
+    {
+      "text": "for",
+      "startMs": 716,
+      "endMs": 865,
+      "durationMs": 149
+    },
+    {
+      "text": "a",
+      "startMs": 906,
+      "endMs": 933,
+      "durationMs": 27
+    },
+    {
+      "text": "long",
+      "startMs": 960,
+      "endMs": 1205,
+      "durationMs": 245
+    },
+    {
+      "text": "time",
+      "startMs": 1300,
+      "endMs": 1694,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 2832
+}

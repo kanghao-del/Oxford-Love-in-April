@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_95b36b307925ea79",
+  "fingerprint": "95b36b307925ea79d8e7111ebbffa1e54263d2695582d473417da4311d94cfac",
+  "text": "I can wait for a true promise. Just leave the yellow ribbon with me, so Oxford knows where to send you back.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7676,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "can",
+      "startMs": 240,
+      "endMs": 376,
+      "durationMs": 136
+    },
+    {
+      "text": "wait",
+      "startMs": 417,
+      "endMs": 702,
+      "durationMs": 285
+    },
+    {
+      "text": "for",
+      "startMs": 797,
+      "endMs": 933,
+      "durationMs": 136
+    },
+    {
+      "text": "a",
+      "startMs": 960,
+      "endMs": 1001,
+      "durationMs": 41
+    },
+    {
+      "text": "true",
+      "startMs": 1015,
+      "endMs": 1314,
+      "durationMs": 299
+    },
+    {
+      "text": "promise",
+      "startMs": 1327,
+      "endMs": 1762,
+      "durationMs": 435
+    },
+    {
+      "text": "Just",
+      "startMs": 2948,
+      "endMs": 3206,
+      "durationMs": 258
+    },
+    {
+      "text": "leave",
+      "startMs": 3288,
+      "endMs": 3546,
+      "durationMs": 258
+    },
+    {
+      "text": "the",
+      "startMs": 3560,
+      "endMs": 3682,
+      "durationMs": 122
+    },
+    {
+      "text": "yellow",
+      "startMs": 3696,
+      "endMs": 4008,
+      "durationMs": 312
+    },
+    {
+      "text": "ribbon",
+      "startMs": 4062,
+      "endMs": 4334,
+      "durationMs": 272
+    },
+    {
+      "text": "with",
+      "startMs": 4361,
+      "endMs": 4510,
+      "durationMs": 149
+    },
+    {
+      "text": "me",
+      "startMs": 4552,
+      "endMs": 4742,
+      "durationMs": 190
+    },
+    {
+      "text": "so",
+      "startMs": 5054,
+      "endMs": 5584,
+      "durationMs": 530
+    },
+    {
+      "text": "Oxford",
+      "startMs": 5652,
+      "endMs": 6087,
+      "durationMs": 435
+    },
+    {
+      "text": "knows",
+      "startMs": 6128,
+      "endMs": 6454,
+      "durationMs": 326
+    },
+    {
+      "text": "where",
+      "startMs": 6495,
+      "endMs": 6685,
+      "durationMs": 190
+    },
+    {
+      "text": "to",
+      "startMs": 6780,
+      "endMs": 6916,
+      "durationMs": 136
+    },
+    {
+      "text": "send",
+      "startMs": 6916,
+      "endMs": 7147,
+      "durationMs": 231
+    },
+    {
+      "text": "you",
+      "startMs": 7201,
+      "endMs": 7323,
+      "durationMs": 122
+    },
+    {
+      "text": "back",
+      "startMs": 7323,
+      "endMs": 7676,
+      "durationMs": 353
+    }
+  ],
+  "audioDurationMs": 8808
+}

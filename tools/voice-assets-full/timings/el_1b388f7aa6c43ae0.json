@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1b388f7aa6c43ae0",
+  "fingerprint": "1b388f7aa6c43ae0553bb45d6864707d3b54c90462a01aeb461c1fc301da862c",
+  "text": "Professor Reed? I’m Marianne Vale’s daughter.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3859,
+  "words": [
+    {
+      "text": "Professor",
+      "startMs": 104,
+      "endMs": 566,
+      "durationMs": 462
+    },
+    {
+      "text": "Reed",
+      "startMs": 580,
+      "endMs": 947,
+      "durationMs": 367
+    },
+    {
+      "text": "I’m",
+      "startMs": 2079,
+      "endMs": 2242,
+      "durationMs": 163
+    },
+    {
+      "text": "Marianne",
+      "startMs": 2269,
+      "endMs": 2853,
+      "durationMs": 584
+    },
+    {
+      "text": "Vale’s",
+      "startMs": 2948,
+      "endMs": 3369,
+      "durationMs": 421
+    },
+    {
+      "text": "daughter",
+      "startMs": 3424,
+      "endMs": 3859,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 5016
+}

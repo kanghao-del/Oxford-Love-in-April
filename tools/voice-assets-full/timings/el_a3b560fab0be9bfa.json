@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a3b560fab0be9bfa",
+  "fingerprint": "a3b560fab0be9bfa2a49c563324a3fa2566f7a95b6786433ffe571dc0fc38180",
+  "text": "to cover a place with water; to overwhelm with a large amount",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4112,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "cover",
+      "startMs": 199,
+      "endMs": 539,
+      "durationMs": 340
+    },
+    {
+      "text": "a",
+      "startMs": 566,
+      "endMs": 607,
+      "durationMs": 41
+    },
+    {
+      "text": "place",
+      "startMs": 621,
+      "endMs": 947,
+      "durationMs": 326
+    },
+    {
+      "text": "with",
+      "startMs": 988,
+      "endMs": 1124,
+      "durationMs": 136
+    },
+    {
+      "text": "water",
+      "startMs": 1164,
+      "endMs": 1626,
+      "durationMs": 462
+    },
+    {
+      "text": "to",
+      "startMs": 1857,
+      "endMs": 2251,
+      "durationMs": 394
+    },
+    {
+      "text": "overwhelm",
+      "startMs": 2278,
+      "endMs": 2944,
+      "durationMs": 666
+    },
+    {
+      "text": "with",
+      "startMs": 3039,
+      "endMs": 3188,
+      "durationMs": 149
+    },
+    {
+      "text": "a",
+      "startMs": 3229,
+      "endMs": 3283,
+      "durationMs": 54
+    },
+    {
+      "text": "large",
+      "startMs": 3311,
+      "endMs": 3610,
+      "durationMs": 299
+    },
+    {
+      "text": "amount",
+      "startMs": 3664,
+      "endMs": 4112,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 5232
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9cf880f04177cb76",
+  "fingerprint": "9cf880f04177cb7625751b20371fa59451f7b35c10f9b726f128894e88e65df1",
+  "text": "Thank you. Choice feels unfamiliar when a secret has set the pace for years.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5951,
+  "words": [
+    {
+      "text": "Thank",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "you",
+      "startMs": 471,
+      "endMs": 675,
+      "durationMs": 204
+    },
+    {
+      "text": "Choice",
+      "startMs": 1780,
+      "endMs": 2092,
+      "durationMs": 312
+    },
+    {
+      "text": "feels",
+      "startMs": 2120,
+      "endMs": 2487,
+      "durationMs": 367
+    },
+    {
+      "text": "unfamiliar",
+      "startMs": 2500,
+      "endMs": 3247,
+      "durationMs": 747
+    },
+    {
+      "text": "when",
+      "startMs": 3383,
+      "endMs": 3560,
+      "durationMs": 177
+    },
+    {
+      "text": "a",
+      "startMs": 3587,
+      "endMs": 3669,
+      "durationMs": 82
+    },
+    {
+      "text": "secret",
+      "startMs": 3682,
+      "endMs": 4171,
+      "durationMs": 489
+    },
+    {
+      "text": "has",
+      "startMs": 4361,
+      "endMs": 4673,
+      "durationMs": 312
+    },
+    {
+      "text": "set",
+      "startMs": 4688,
+      "endMs": 4933,
+      "durationMs": 245
+    },
+    {
+      "text": "the",
+      "startMs": 4946,
+      "endMs": 5055,
+      "durationMs": 109
+    },
+    {
+      "text": "pace",
+      "startMs": 5054,
+      "endMs": 5366,
+      "durationMs": 312
+    },
+    {
+      "text": "for",
+      "startMs": 5394,
+      "endMs": 5543,
+      "durationMs": 149
+    },
+    {
+      "text": "years",
+      "startMs": 5557,
+      "endMs": 5951,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 7104
+}

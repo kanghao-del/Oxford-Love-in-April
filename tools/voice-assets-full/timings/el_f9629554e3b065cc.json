@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f9629554e3b065cc",
+  "fingerprint": "f9629554e3b065cccd18fce3beca2ea5f447ccabb62fa46f1260189d695f8728",
+  "text": "When officials say resilience, ask who is expected to absorb the damage.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4724,
+  "words": [
+    {
+      "text": "When",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "officials",
+      "startMs": 308,
+      "endMs": 824,
+      "durationMs": 516
+    },
+    {
+      "text": "say",
+      "startMs": 865,
+      "endMs": 1042,
+      "durationMs": 177
+    },
+    {
+      "text": "resilience",
+      "startMs": 1123,
+      "endMs": 1721,
+      "durationMs": 598
+    },
+    {
+      "text": "ask",
+      "startMs": 2183,
+      "endMs": 2631,
+      "durationMs": 448
+    },
+    {
+      "text": "who",
+      "startMs": 2659,
+      "endMs": 2822,
+      "durationMs": 163
+    },
+    {
+      "text": "is",
+      "startMs": 2876,
+      "endMs": 2930,
+      "durationMs": 54
+    },
+    {
+      "text": "expected",
+      "startMs": 2930,
+      "endMs": 3569,
+      "durationMs": 639
+    },
+    {
+      "text": "to",
+      "startMs": 3596,
+      "endMs": 3732,
+      "durationMs": 136
+    },
+    {
+      "text": "absorb",
+      "startMs": 3786,
+      "endMs": 4139,
+      "durationMs": 353
+    },
+    {
+      "text": "the",
+      "startMs": 4194,
+      "endMs": 4289,
+      "durationMs": 95
+    },
+    {
+      "text": "damage",
+      "startMs": 4289,
+      "endMs": 4724,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 5928
+}

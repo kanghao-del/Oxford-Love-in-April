@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f97d409762cf9a67",
+  "fingerprint": "f97d409762cf9a67867fdf86a7240dd452d3a5c26653a584289cc16b1d752c2f",
+  "text": "She heard that. So did I. It gave us a sentence neither of us had to win.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6793,
+  "words": [
+    {
+      "text": "She",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "heard",
+      "startMs": 362,
+      "endMs": 688,
+      "durationMs": 326
+    },
+    {
+      "text": "that",
+      "startMs": 743,
+      "endMs": 1042,
+      "durationMs": 299
+    },
+    {
+      "text": "So",
+      "startMs": 2160,
+      "endMs": 2405,
+      "durationMs": 245
+    },
+    {
+      "text": "did",
+      "startMs": 2500,
+      "endMs": 2663,
+      "durationMs": 163
+    },
+    {
+      "text": "I",
+      "startMs": 2717,
+      "endMs": 2907,
+      "durationMs": 190
+    },
+    {
+      "text": "It",
+      "startMs": 4144,
+      "endMs": 4253,
+      "durationMs": 109
+    },
+    {
+      "text": "gave",
+      "startMs": 4280,
+      "endMs": 4565,
+      "durationMs": 285
+    },
+    {
+      "text": "us",
+      "startMs": 4606,
+      "endMs": 4688,
+      "durationMs": 82
+    },
+    {
+      "text": "a",
+      "startMs": 4701,
+      "endMs": 4823,
+      "durationMs": 122
+    },
+    {
+      "text": "sentence",
+      "startMs": 4823,
+      "endMs": 5312,
+      "durationMs": 489
+    },
+    {
+      "text": "neither",
+      "startMs": 5394,
+      "endMs": 5802,
+      "durationMs": 408
+    },
+    {
+      "text": "of",
+      "startMs": 5842,
+      "endMs": 5883,
+      "durationMs": 41
+    },
+    {
+      "text": "us",
+      "startMs": 5938,
+      "endMs": 6060,
+      "durationMs": 122
+    },
+    {
+      "text": "had",
+      "startMs": 6087,
+      "endMs": 6359,
+      "durationMs": 272
+    },
+    {
+      "text": "to",
+      "startMs": 6372,
+      "endMs": 6535,
+      "durationMs": 163
+    },
+    {
+      "text": "win",
+      "startMs": 6535,
+      "endMs": 6793,
+      "durationMs": 258
+    }
+  ],
+  "audioDurationMs": 7920
+}

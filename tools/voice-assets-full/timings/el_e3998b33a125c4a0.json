@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e3998b33a125c4a0",
+  "fingerprint": "e3998b33a125c4a0674836b715e871f08e696faa7e0afa97a9f9310a3dd90799",
+  "text": "You must be the visiting writer. I recognised the suitcase with the impossible yellow ribbon.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6699,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "must",
+      "startMs": 267,
+      "endMs": 498,
+      "durationMs": 231
+    },
+    {
+      "text": "be",
+      "startMs": 580,
+      "endMs": 689,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 757,
+      "endMs": 839,
+      "durationMs": 82
+    },
+    {
+      "text": "visiting",
+      "startMs": 852,
+      "endMs": 1300,
+      "durationMs": 448
+    },
+    {
+      "text": "writer",
+      "startMs": 1354,
+      "endMs": 1802,
+      "durationMs": 448
+    },
+    {
+      "text": "I",
+      "startMs": 2948,
+      "endMs": 2975,
+      "durationMs": 27
+    },
+    {
+      "text": "recognised",
+      "startMs": 3111,
+      "endMs": 3818,
+      "durationMs": 707
+    },
+    {
+      "text": "the",
+      "startMs": 3886,
+      "endMs": 3995,
+      "durationMs": 109
+    },
+    {
+      "text": "suitcase",
+      "startMs": 4008,
+      "endMs": 4674,
+      "durationMs": 666
+    },
+    {
+      "text": "with",
+      "startMs": 4905,
+      "endMs": 5136,
+      "durationMs": 231
+    },
+    {
+      "text": "the",
+      "startMs": 5136,
+      "endMs": 5258,
+      "durationMs": 122
+    },
+    {
+      "text": "impossible",
+      "startMs": 5340,
+      "endMs": 5951,
+      "durationMs": 611
+    },
+    {
+      "text": "yellow",
+      "startMs": 5965,
+      "endMs": 6305,
+      "durationMs": 340
+    },
+    {
+      "text": "ribbon",
+      "startMs": 6359,
+      "endMs": 6699,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 7800
+}

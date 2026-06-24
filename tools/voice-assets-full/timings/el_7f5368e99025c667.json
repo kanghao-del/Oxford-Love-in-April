@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7f5368e99025c667",
+  "fingerprint": "7f5368e99025c66734e2caf77377c9be05abf4dfb37d0efe6a6627cad351fa30",
+  "text": "That’s practical kindness—the kind that survives after the dramatic moment passes.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5552,
+  "words": [
+    {
+      "text": "That’s",
+      "startMs": 104,
+      "endMs": 389,
+      "durationMs": 285
+    },
+    {
+      "text": "practical",
+      "startMs": 444,
+      "endMs": 1015,
+      "durationMs": 571
+    },
+    {
+      "text": "kindness",
+      "startMs": 1028,
+      "endMs": 1639,
+      "durationMs": 611
+    },
+    {
+      "text": "the",
+      "startMs": 2142,
+      "endMs": 2305,
+      "durationMs": 163
+    },
+    {
+      "text": "kind",
+      "startMs": 2319,
+      "endMs": 2686,
+      "durationMs": 367
+    },
+    {
+      "text": "that",
+      "startMs": 2727,
+      "endMs": 2849,
+      "durationMs": 122
+    },
+    {
+      "text": "survives",
+      "startMs": 2890,
+      "endMs": 3447,
+      "durationMs": 557
+    },
+    {
+      "text": "after",
+      "startMs": 3488,
+      "endMs": 3882,
+      "durationMs": 394
+    },
+    {
+      "text": "the",
+      "startMs": 3882,
+      "endMs": 3977,
+      "durationMs": 95
+    },
+    {
+      "text": "dramatic",
+      "startMs": 3977,
+      "endMs": 4520,
+      "durationMs": 543
+    },
+    {
+      "text": "moment",
+      "startMs": 4561,
+      "endMs": 4969,
+      "durationMs": 408
+    },
+    {
+      "text": "passes",
+      "startMs": 5009,
+      "endMs": 5552,
+      "durationMs": 543
+    }
+  ],
+  "audioDurationMs": 6672
+}

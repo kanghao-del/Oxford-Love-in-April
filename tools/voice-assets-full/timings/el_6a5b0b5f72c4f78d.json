@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6a5b0b5f72c4f78d",
+  "fingerprint": "6a5b0b5f72c4f78d984a87fc1f7bd798dac60822d6ba2f3a909befe468160225",
+  "text": "You’re protecting the story from becoming gossip. She would have respected that.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5176,
+  "words": [
+    {
+      "text": "You’re",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "protecting",
+      "startMs": 295,
+      "endMs": 920,
+      "durationMs": 625
+    },
+    {
+      "text": "the",
+      "startMs": 960,
+      "endMs": 1082,
+      "durationMs": 122
+    },
+    {
+      "text": "story",
+      "startMs": 1096,
+      "endMs": 1531,
+      "durationMs": 435
+    },
+    {
+      "text": "from",
+      "startMs": 1626,
+      "endMs": 1789,
+      "durationMs": 163
+    },
+    {
+      "text": "becoming",
+      "startMs": 1816,
+      "endMs": 2251,
+      "durationMs": 435
+    },
+    {
+      "text": "gossip",
+      "startMs": 2305,
+      "endMs": 2699,
+      "durationMs": 394
+    },
+    {
+      "text": "She",
+      "startMs": 3750,
+      "endMs": 3927,
+      "durationMs": 177
+    },
+    {
+      "text": "would",
+      "startMs": 3981,
+      "endMs": 4117,
+      "durationMs": 136
+    },
+    {
+      "text": "have",
+      "startMs": 4130,
+      "endMs": 4293,
+      "durationMs": 163
+    },
+    {
+      "text": "respected",
+      "startMs": 4321,
+      "endMs": 4878,
+      "durationMs": 557
+    },
+    {
+      "text": "that",
+      "startMs": 4891,
+      "endMs": 5176,
+      "durationMs": 285
+    }
+  ],
+  "audioDurationMs": 6336
+}

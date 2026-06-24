@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_70b8904be2781972",
+  "fingerprint": "70b8904be27819729b26863183e9276c35e81c207dbba314f6844f307b33f2f7",
+  "text": "Apply from the station if you must. Leave tonight if you need. Just do not confuse distance with an ending.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8614,
+  "words": [
+    {
+      "text": "Apply",
+      "startMs": 104,
+      "endMs": 484,
+      "durationMs": 380
+    },
+    {
+      "text": "from",
+      "startMs": 593,
+      "endMs": 729,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 757,
+      "endMs": 879,
+      "durationMs": 122
+    },
+    {
+      "text": "station",
+      "startMs": 892,
+      "endMs": 1381,
+      "durationMs": 489
+    },
+    {
+      "text": "if",
+      "startMs": 1477,
+      "endMs": 1626,
+      "durationMs": 149
+    },
+    {
+      "text": "you",
+      "startMs": 1626,
+      "endMs": 1803,
+      "durationMs": 177
+    },
+    {
+      "text": "must",
+      "startMs": 1803,
+      "endMs": 2211,
+      "durationMs": 408
+    },
+    {
+      "text": "Leave",
+      "startMs": 3302,
+      "endMs": 3574,
+      "durationMs": 272
+    },
+    {
+      "text": "tonight",
+      "startMs": 3614,
+      "endMs": 4049,
+      "durationMs": 435
+    },
+    {
+      "text": "if",
+      "startMs": 4158,
+      "endMs": 4321,
+      "durationMs": 163
+    },
+    {
+      "text": "you",
+      "startMs": 4321,
+      "endMs": 4538,
+      "durationMs": 217
+    },
+    {
+      "text": "need",
+      "startMs": 4552,
+      "endMs": 4851,
+      "durationMs": 299
+    },
+    {
+      "text": "Just",
+      "startMs": 5992,
+      "endMs": 6277,
+      "durationMs": 285
+    },
+    {
+      "text": "do",
+      "startMs": 6304,
+      "endMs": 6453,
+      "durationMs": 149
+    },
+    {
+      "text": "not",
+      "startMs": 6467,
+      "endMs": 6684,
+      "durationMs": 217
+    },
+    {
+      "text": "confuse",
+      "startMs": 6753,
+      "endMs": 7283,
+      "durationMs": 530
+    },
+    {
+      "text": "distance",
+      "startMs": 7296,
+      "endMs": 7785,
+      "durationMs": 489
+    },
+    {
+      "text": "with",
+      "startMs": 7908,
+      "endMs": 8044,
+      "durationMs": 136
+    },
+    {
+      "text": "an",
+      "startMs": 8071,
+      "endMs": 8139,
+      "durationMs": 68
+    },
+    {
+      "text": "ending",
+      "startMs": 8193,
+      "endMs": 8614,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 9720
+}

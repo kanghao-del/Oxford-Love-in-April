@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_09f013acb9c3ad8b",
+  "fingerprint": "09f013acb9c3ad8b28a49d87e67858ddf332def24185d6d7884d3e200677af94",
+  "text": "Then she apologised—not for leaving Oxford, but for teaching me that difficult truths should be carried alone.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6993,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "she",
+      "startMs": 376,
+      "endMs": 512,
+      "durationMs": 136
+    },
+    {
+      "text": "apologised",
+      "startMs": 580,
+      "endMs": 1341,
+      "durationMs": 761
+    },
+    {
+      "text": "not",
+      "startMs": 1612,
+      "endMs": 1992,
+      "durationMs": 380
+    },
+    {
+      "text": "for",
+      "startMs": 2047,
+      "endMs": 2156,
+      "durationMs": 109
+    },
+    {
+      "text": "leaving",
+      "startMs": 2170,
+      "endMs": 2496,
+      "durationMs": 326
+    },
+    {
+      "text": "Oxford",
+      "startMs": 2564,
+      "endMs": 3080,
+      "durationMs": 516
+    },
+    {
+      "text": "but",
+      "startMs": 3474,
+      "endMs": 3719,
+      "durationMs": 245
+    },
+    {
+      "text": "for",
+      "startMs": 3759,
+      "endMs": 3881,
+      "durationMs": 122
+    },
+    {
+      "text": "teaching",
+      "startMs": 3882,
+      "endMs": 4290,
+      "durationMs": 408
+    },
+    {
+      "text": "me",
+      "startMs": 4316,
+      "endMs": 4438,
+      "durationMs": 122
+    },
+    {
+      "text": "that",
+      "startMs": 4493,
+      "endMs": 4642,
+      "durationMs": 149
+    },
+    {
+      "text": "difficult",
+      "startMs": 4656,
+      "endMs": 5172,
+      "durationMs": 516
+    },
+    {
+      "text": "truths",
+      "startMs": 5186,
+      "endMs": 5634,
+      "durationMs": 448
+    },
+    {
+      "text": "should",
+      "startMs": 5838,
+      "endMs": 6096,
+      "durationMs": 258
+    },
+    {
+      "text": "be",
+      "startMs": 6096,
+      "endMs": 6218,
+      "durationMs": 122
+    },
+    {
+      "text": "carried",
+      "startMs": 6273,
+      "endMs": 6585,
+      "durationMs": 312
+    },
+    {
+      "text": "alone",
+      "startMs": 6599,
+      "endMs": 6993,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 8040
+}

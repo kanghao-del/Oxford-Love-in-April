@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_dafb7a0a2a3ec6f2",
+  "fingerprint": "dafb7a0a2a3ec6f23330da2dc2d5d2a7e779bc052d143197b4892ba881f66a5a",
+  "text": "quick to notice and understand things",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2468,
+  "words": [
+    {
+      "text": "quick",
+      "startMs": 104,
+      "endMs": 335,
+      "durationMs": 231
+    },
+    {
+      "text": "to",
+      "startMs": 403,
+      "endMs": 552,
+      "durationMs": 149
+    },
+    {
+      "text": "notice",
+      "startMs": 566,
+      "endMs": 1014,
+      "durationMs": 448
+    },
+    {
+      "text": "and",
+      "startMs": 1069,
+      "endMs": 1273,
+      "durationMs": 204
+    },
+    {
+      "text": "understand",
+      "startMs": 1327,
+      "endMs": 2034,
+      "durationMs": 707
+    },
+    {
+      "text": "things",
+      "startMs": 2088,
+      "endMs": 2468,
+      "durationMs": 380
+    }
+  ],
+  "audioDurationMs": 3672
+}

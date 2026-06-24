@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_72021da4dc955ab9",
+  "fingerprint": "72021da4dc955ab9c08da498c42cff862bbe3d772b998cc21f67f00818bed12e",
+  "text": "That’s fair. I want the whole truth, including what it might break.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5109,
+  "words": [
+    {
+      "text": "That’s",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "fair",
+      "startMs": 485,
+      "endMs": 757,
+      "durationMs": 272
+    },
+    {
+      "text": "I",
+      "startMs": 1957,
+      "endMs": 1984,
+      "durationMs": 27
+    },
+    {
+      "text": "want",
+      "startMs": 2106,
+      "endMs": 2310,
+      "durationMs": 204
+    },
+    {
+      "text": "the",
+      "startMs": 2323,
+      "endMs": 2432,
+      "durationMs": 109
+    },
+    {
+      "text": "whole",
+      "startMs": 2432,
+      "endMs": 2704,
+      "durationMs": 272
+    },
+    {
+      "text": "truth",
+      "startMs": 2717,
+      "endMs": 3111,
+      "durationMs": 394
+    },
+    {
+      "text": "including",
+      "startMs": 3410,
+      "endMs": 4008,
+      "durationMs": 598
+    },
+    {
+      "text": "what",
+      "startMs": 4049,
+      "endMs": 4212,
+      "durationMs": 163
+    },
+    {
+      "text": "it",
+      "startMs": 4212,
+      "endMs": 4361,
+      "durationMs": 149
+    },
+    {
+      "text": "might",
+      "startMs": 4361,
+      "endMs": 4660,
+      "durationMs": 299
+    },
+    {
+      "text": "break",
+      "startMs": 4742,
+      "endMs": 5109,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 6192
+}

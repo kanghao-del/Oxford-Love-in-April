@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f7dda4fb91004f1e",
+  "fingerprint": "f7dda4fb91004f1e450a738a5ffc812c5aac97bdd48d05841f0c4319984b4a35",
+  "text": "Be careful. Compliments delivered that calmly can alter a person’s evening.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5502,
+  "words": [
+    {
+      "text": "Be",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "careful",
+      "startMs": 267,
+      "endMs": 810,
+      "durationMs": 543
+    },
+    {
+      "text": "Compliments",
+      "startMs": 1929,
+      "endMs": 2513,
+      "durationMs": 584
+    },
+    {
+      "text": "delivered",
+      "startMs": 2582,
+      "endMs": 3030,
+      "durationMs": 448
+    },
+    {
+      "text": "that",
+      "startMs": 3098,
+      "endMs": 3261,
+      "durationMs": 163
+    },
+    {
+      "text": "calmly",
+      "startMs": 3274,
+      "endMs": 3736,
+      "durationMs": 462
+    },
+    {
+      "text": "can",
+      "startMs": 3818,
+      "endMs": 3940,
+      "durationMs": 122
+    },
+    {
+      "text": "alter",
+      "startMs": 3981,
+      "endMs": 4348,
+      "durationMs": 367
+    },
+    {
+      "text": "a",
+      "startMs": 4375,
+      "endMs": 4389,
+      "durationMs": 14
+    },
+    {
+      "text": "person’s",
+      "startMs": 4402,
+      "endMs": 4973,
+      "durationMs": 571
+    },
+    {
+      "text": "evening",
+      "startMs": 4986,
+      "endMs": 5502,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 6576
+}

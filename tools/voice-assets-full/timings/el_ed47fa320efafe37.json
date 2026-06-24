@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ed47fa320efafe37",
+  "fingerprint": "ed47fa320efafe378c5d7dd89147db4d8de6beb6662567cc1a9b8208e18dea4e",
+  "text": "If she confirms it, everything changes. If she doesn’t, I still have to decide what kind of daughter tells this story.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8587,
+  "words": [
+    {
+      "text": "If",
+      "startMs": 104,
+      "endMs": 226,
+      "durationMs": 122
+    },
+    {
+      "text": "she",
+      "startMs": 240,
+      "endMs": 417,
+      "durationMs": 177
+    },
+    {
+      "text": "confirms",
+      "startMs": 471,
+      "endMs": 1055,
+      "durationMs": 584
+    },
+    {
+      "text": "it",
+      "startMs": 1069,
+      "endMs": 1259,
+      "durationMs": 190
+    },
+    {
+      "text": "everything",
+      "startMs": 1653,
+      "endMs": 2115,
+      "durationMs": 462
+    },
+    {
+      "text": "changes",
+      "startMs": 2156,
+      "endMs": 2727,
+      "durationMs": 571
+    },
+    {
+      "text": "If",
+      "startMs": 3886,
+      "endMs": 4008,
+      "durationMs": 122
+    },
+    {
+      "text": "she",
+      "startMs": 4022,
+      "endMs": 4185,
+      "durationMs": 163
+    },
+    {
+      "text": "doesn’t",
+      "startMs": 4226,
+      "endMs": 4674,
+      "durationMs": 448
+    },
+    {
+      "text": "I",
+      "startMs": 5177,
+      "endMs": 5272,
+      "durationMs": 95
+    },
+    {
+      "text": "still",
+      "startMs": 5380,
+      "endMs": 5665,
+      "durationMs": 285
+    },
+    {
+      "text": "have",
+      "startMs": 5679,
+      "endMs": 5896,
+      "durationMs": 217
+    },
+    {
+      "text": "to",
+      "startMs": 5924,
+      "endMs": 6046,
+      "durationMs": 122
+    },
+    {
+      "text": "decide",
+      "startMs": 6046,
+      "endMs": 6535,
+      "durationMs": 489
+    },
+    {
+      "text": "what",
+      "startMs": 6603,
+      "endMs": 6793,
+      "durationMs": 190
+    },
+    {
+      "text": "kind",
+      "startMs": 6807,
+      "endMs": 7133,
+      "durationMs": 326
+    },
+    {
+      "text": "of",
+      "startMs": 7188,
+      "endMs": 7242,
+      "durationMs": 54
+    },
+    {
+      "text": "daughter",
+      "startMs": 7283,
+      "endMs": 7636,
+      "durationMs": 353
+    },
+    {
+      "text": "tells",
+      "startMs": 7636,
+      "endMs": 7976,
+      "durationMs": 340
+    },
+    {
+      "text": "this",
+      "startMs": 8003,
+      "endMs": 8152,
+      "durationMs": 149
+    },
+    {
+      "text": "story",
+      "startMs": 8166,
+      "endMs": 8587,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 9648
+}

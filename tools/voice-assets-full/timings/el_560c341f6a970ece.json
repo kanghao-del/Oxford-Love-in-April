@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_560c341f6a970ece",
+  "fingerprint": "560c341f6a970ece15d2a211a096653d6d68431267133795a87f12a426d28077",
+  "text": "There is a three-month reporting fellowship opening here. Maya sent me the link before breakfast.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6780,
+  "words": [
+    {
+      "text": "There",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "is",
+      "startMs": 322,
+      "endMs": 376,
+      "durationMs": 54
+    },
+    {
+      "text": "a",
+      "startMs": 376,
+      "endMs": 485,
+      "durationMs": 109
+    },
+    {
+      "text": "three-month",
+      "startMs": 498,
+      "endMs": 1123,
+      "durationMs": 625
+    },
+    {
+      "text": "reporting",
+      "startMs": 1246,
+      "endMs": 1817,
+      "durationMs": 571
+    },
+    {
+      "text": "fellowship",
+      "startMs": 1871,
+      "endMs": 2387,
+      "durationMs": 516
+    },
+    {
+      "text": "opening",
+      "startMs": 2468,
+      "endMs": 2889,
+      "durationMs": 421
+    },
+    {
+      "text": "here",
+      "startMs": 2958,
+      "endMs": 3189,
+      "durationMs": 231
+    },
+    {
+      "text": "Maya",
+      "startMs": 4375,
+      "endMs": 4701,
+      "durationMs": 326
+    },
+    {
+      "text": "sent",
+      "startMs": 4742,
+      "endMs": 5041,
+      "durationMs": 299
+    },
+    {
+      "text": "me",
+      "startMs": 5109,
+      "endMs": 5218,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 5272,
+      "endMs": 5354,
+      "durationMs": 82
+    },
+    {
+      "text": "link",
+      "startMs": 5380,
+      "endMs": 5679,
+      "durationMs": 299
+    },
+    {
+      "text": "before",
+      "startMs": 5774,
+      "endMs": 6141,
+      "durationMs": 367
+    },
+    {
+      "text": "breakfast",
+      "startMs": 6141,
+      "endMs": 6780,
+      "durationMs": 639
+    }
+  ],
+  "audioDurationMs": 7848
+}

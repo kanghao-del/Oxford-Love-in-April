@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_52d6e9f3a6381711",
+  "fingerprint": "52d6e9f3a6381711ad75ac27f71b2bc344cf70a494b8087597e0f1ba14773f03",
+  "text": "Stones perform for cameras; people reveal themselves when they think no one is taking notes.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6178,
+  "words": [
+    {
+      "text": "Stones",
+      "startMs": 104,
+      "endMs": 566,
+      "durationMs": 462
+    },
+    {
+      "text": "perform",
+      "startMs": 593,
+      "endMs": 1055,
+      "durationMs": 462
+    },
+    {
+      "text": "for",
+      "startMs": 1137,
+      "endMs": 1232,
+      "durationMs": 95
+    },
+    {
+      "text": "cameras",
+      "startMs": 1246,
+      "endMs": 1762,
+      "durationMs": 516
+    },
+    {
+      "text": "people",
+      "startMs": 2183,
+      "endMs": 2686,
+      "durationMs": 503
+    },
+    {
+      "text": "reveal",
+      "startMs": 2699,
+      "endMs": 3066,
+      "durationMs": 367
+    },
+    {
+      "text": "themselves",
+      "startMs": 3093,
+      "endMs": 3677,
+      "durationMs": 584
+    },
+    {
+      "text": "when",
+      "startMs": 3827,
+      "endMs": 4017,
+      "durationMs": 190
+    },
+    {
+      "text": "they",
+      "startMs": 4017,
+      "endMs": 4139,
+      "durationMs": 122
+    },
+    {
+      "text": "think",
+      "startMs": 4221,
+      "endMs": 4479,
+      "durationMs": 258
+    },
+    {
+      "text": "no",
+      "startMs": 4534,
+      "endMs": 4724,
+      "durationMs": 190
+    },
+    {
+      "text": "one",
+      "startMs": 4792,
+      "endMs": 5064,
+      "durationMs": 272
+    },
+    {
+      "text": "is",
+      "startMs": 5159,
+      "endMs": 5336,
+      "durationMs": 177
+    },
+    {
+      "text": "taking",
+      "startMs": 5349,
+      "endMs": 5770,
+      "durationMs": 421
+    },
+    {
+      "text": "notes",
+      "startMs": 5811,
+      "endMs": 6178,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 7344
+}

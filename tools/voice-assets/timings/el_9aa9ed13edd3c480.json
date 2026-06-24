@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9aa9ed13edd3c480",
+  "fingerprint": "9aa9ed13edd3c48002edb1cd09034cec4ac9864105e605b3643f4896defe813c",
+  "text": "Ignore Jamie.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1001,
+  "words": [
+    {
+      "text": "Ignore",
+      "startMs": 104,
+      "endMs": 512,
+      "durationMs": 408
+    },
+    {
+      "text": "Jamie",
+      "startMs": 539,
+      "endMs": 1001,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 2160
+}

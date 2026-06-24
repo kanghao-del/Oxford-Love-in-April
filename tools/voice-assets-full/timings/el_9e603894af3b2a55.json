@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9e603894af3b2a55",
+  "fingerprint": "9e603894af3b2a5529e9e8000cc0a5ff1fe97a88523b5a0e20581628390258b6",
+  "text": "I want a real next step, not a beautiful scene that collapses after the credits.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5036,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "want",
+      "startMs": 254,
+      "endMs": 444,
+      "durationMs": 190
+    },
+    {
+      "text": "a",
+      "startMs": 471,
+      "endMs": 553,
+      "durationMs": 82
+    },
+    {
+      "text": "real",
+      "startMs": 566,
+      "endMs": 838,
+      "durationMs": 272
+    },
+    {
+      "text": "next",
+      "startMs": 879,
+      "endMs": 1164,
+      "durationMs": 285
+    },
+    {
+      "text": "step",
+      "startMs": 1218,
+      "endMs": 1544,
+      "durationMs": 326
+    },
+    {
+      "text": "not",
+      "startMs": 1871,
+      "endMs": 2251,
+      "durationMs": 380
+    },
+    {
+      "text": "a",
+      "startMs": 2278,
+      "endMs": 2373,
+      "durationMs": 95
+    },
+    {
+      "text": "beautiful",
+      "startMs": 2387,
+      "endMs": 2890,
+      "durationMs": 503
+    },
+    {
+      "text": "scene",
+      "startMs": 2903,
+      "endMs": 3202,
+      "durationMs": 299
+    },
+    {
+      "text": "that",
+      "startMs": 3216,
+      "endMs": 3393,
+      "durationMs": 177
+    },
+    {
+      "text": "collapses",
+      "startMs": 3406,
+      "endMs": 4045,
+      "durationMs": 639
+    },
+    {
+      "text": "after",
+      "startMs": 4112,
+      "endMs": 4506,
+      "durationMs": 394
+    },
+    {
+      "text": "the",
+      "startMs": 4507,
+      "endMs": 4589,
+      "durationMs": 82
+    },
+    {
+      "text": "credits",
+      "startMs": 4588,
+      "endMs": 5036,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 6192
+}

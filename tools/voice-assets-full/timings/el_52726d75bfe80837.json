@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_52726d75bfe80837",
+  "fingerprint": "52726d75bfe80837352a3d596d4fe8e16cc35982128f4d8ffa5b4a19655a72b7",
+  "text": "That is exactly the sort of sentence Oxford punishes with a meaningful bell.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4710,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "is",
+      "startMs": 335,
+      "endMs": 430,
+      "durationMs": 95
+    },
+    {
+      "text": "exactly",
+      "startMs": 430,
+      "endMs": 1069,
+      "durationMs": 639
+    },
+    {
+      "text": "the",
+      "startMs": 1164,
+      "endMs": 1259,
+      "durationMs": 95
+    },
+    {
+      "text": "sort",
+      "startMs": 1273,
+      "endMs": 1545,
+      "durationMs": 272
+    },
+    {
+      "text": "of",
+      "startMs": 1572,
+      "endMs": 1681,
+      "durationMs": 109
+    },
+    {
+      "text": "sentence",
+      "startMs": 1721,
+      "endMs": 2156,
+      "durationMs": 435
+    },
+    {
+      "text": "Oxford",
+      "startMs": 2197,
+      "endMs": 2645,
+      "durationMs": 448
+    },
+    {
+      "text": "punishes",
+      "startMs": 2686,
+      "endMs": 3257,
+      "durationMs": 571
+    },
+    {
+      "text": "with",
+      "startMs": 3474,
+      "endMs": 3678,
+      "durationMs": 204
+    },
+    {
+      "text": "a",
+      "startMs": 3705,
+      "endMs": 3773,
+      "durationMs": 68
+    },
+    {
+      "text": "meaningful",
+      "startMs": 3786,
+      "endMs": 4397,
+      "durationMs": 611
+    },
+    {
+      "text": "bell",
+      "startMs": 4411,
+      "endMs": 4710,
+      "durationMs": 299
+    }
+  ],
+  "audioDurationMs": 5832
+}

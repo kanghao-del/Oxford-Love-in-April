@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c11efd1ef0b3309d",
+  "fingerprint": "c11efd1ef0b3309d1bdcb0d1bab32a786efbb5fe59a9840595421f6bd728df07",
+  "text": "For accuracy: that was not gratitude. It was peer-reviewed desire.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5530,
+  "words": [
+    {
+      "text": "For",
+      "startMs": 104,
+      "endMs": 294,
+      "durationMs": 190
+    },
+    {
+      "text": "accuracy",
+      "startMs": 335,
+      "endMs": 1042,
+      "durationMs": 707
+    },
+    {
+      "text": "that",
+      "startMs": 1395,
+      "endMs": 1626,
+      "durationMs": 231
+    },
+    {
+      "text": "was",
+      "startMs": 1653,
+      "endMs": 1789,
+      "durationMs": 136
+    },
+    {
+      "text": "not",
+      "startMs": 1830,
+      "endMs": 2102,
+      "durationMs": 272
+    },
+    {
+      "text": "gratitude",
+      "startMs": 2183,
+      "endMs": 2876,
+      "durationMs": 693
+    },
+    {
+      "text": "It",
+      "startMs": 3940,
+      "endMs": 4049,
+      "durationMs": 109
+    },
+    {
+      "text": "was",
+      "startMs": 4090,
+      "endMs": 4226,
+      "durationMs": 136
+    },
+    {
+      "text": "peer-reviewed",
+      "startMs": 4266,
+      "endMs": 5000,
+      "durationMs": 734
+    },
+    {
+      "text": "desire",
+      "startMs": 5014,
+      "endMs": 5530,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 6672
+}

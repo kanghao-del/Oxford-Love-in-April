@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_88ec3fcf0525cae1",
+  "fingerprint": "88ec3fcf0525cae18010ca67478afe263beb3ebed8a316f75db7358665118154",
+  "text": "Box twelve contains meeting notes, petitions, and—according to this catalogue—private correspondence withheld by request.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8297,
+  "words": [
+    {
+      "text": "Box",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "twelve",
+      "startMs": 430,
+      "endMs": 810,
+      "durationMs": 380
+    },
+    {
+      "text": "contains",
+      "startMs": 852,
+      "endMs": 1382,
+      "durationMs": 530
+    },
+    {
+      "text": "meeting",
+      "startMs": 1422,
+      "endMs": 1775,
+      "durationMs": 353
+    },
+    {
+      "text": "notes",
+      "startMs": 1803,
+      "endMs": 2170,
+      "durationMs": 367
+    },
+    {
+      "text": "petitions",
+      "startMs": 2441,
+      "endMs": 3107,
+      "durationMs": 666
+    },
+    {
+      "text": "and",
+      "startMs": 3365,
+      "endMs": 3610,
+      "durationMs": 245
+    },
+    {
+      "text": "according",
+      "startMs": 3732,
+      "endMs": 4221,
+      "durationMs": 489
+    },
+    {
+      "text": "to",
+      "startMs": 4248,
+      "endMs": 4357,
+      "durationMs": 109
+    },
+    {
+      "text": "this",
+      "startMs": 4357,
+      "endMs": 4506,
+      "durationMs": 149
+    },
+    {
+      "text": "catalogue",
+      "startMs": 4507,
+      "endMs": 5105,
+      "durationMs": 598
+    },
+    {
+      "text": "private",
+      "startMs": 5444,
+      "endMs": 6001,
+      "durationMs": 557
+    },
+    {
+      "text": "correspondence",
+      "startMs": 6055,
+      "endMs": 6829,
+      "durationMs": 774
+    },
+    {
+      "text": "withheld",
+      "startMs": 6939,
+      "endMs": 7455,
+      "durationMs": 516
+    },
+    {
+      "text": "by",
+      "startMs": 7509,
+      "endMs": 7631,
+      "durationMs": 122
+    },
+    {
+      "text": "request",
+      "startMs": 7713,
+      "endMs": 8297,
+      "durationMs": 584
+    }
+  ],
+  "audioDurationMs": 9288
+}

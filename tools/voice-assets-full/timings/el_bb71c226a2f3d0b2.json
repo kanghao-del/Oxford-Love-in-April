@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_bb71c226a2f3d0b2",
+  "fingerprint": "bb71c226a2f3d0b21d25a38aae8c192a193a2940d29b690cc9620b65aba719c6",
+  "text": "Mother, please allow me to construct my own romantic embarrassment.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4452,
+  "words": [
+    {
+      "text": "Mother",
+      "startMs": 104,
+      "endMs": 484,
+      "durationMs": 380
+    },
+    {
+      "text": "please",
+      "startMs": 757,
+      "endMs": 1260,
+      "durationMs": 503
+    },
+    {
+      "text": "allow",
+      "startMs": 1259,
+      "endMs": 1544,
+      "durationMs": 285
+    },
+    {
+      "text": "me",
+      "startMs": 1612,
+      "endMs": 1734,
+      "durationMs": 122
+    },
+    {
+      "text": "to",
+      "startMs": 1789,
+      "endMs": 1898,
+      "durationMs": 109
+    },
+    {
+      "text": "construct",
+      "startMs": 1898,
+      "endMs": 2482,
+      "durationMs": 584
+    },
+    {
+      "text": "my",
+      "startMs": 2550,
+      "endMs": 2686,
+      "durationMs": 136
+    },
+    {
+      "text": "own",
+      "startMs": 2795,
+      "endMs": 2999,
+      "durationMs": 204
+    },
+    {
+      "text": "romantic",
+      "startMs": 3039,
+      "endMs": 3610,
+      "durationMs": 571
+    },
+    {
+      "text": "embarrassment",
+      "startMs": 3664,
+      "endMs": 4452,
+      "durationMs": 788
+    }
+  ],
+  "audioDurationMs": 5544
+}

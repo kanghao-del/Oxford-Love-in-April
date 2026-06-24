@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_16d6fb7566929dd3",
+  "fingerprint": "16d6fb7566929dd3fbb92a8940e4e935f82fb424f369f9f5b6d326ff7c21e449",
+  "text": "to create or perform using what is available",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3026,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "create",
+      "startMs": 213,
+      "endMs": 702,
+      "durationMs": 489
+    },
+    {
+      "text": "or",
+      "startMs": 865,
+      "endMs": 1014,
+      "durationMs": 149
+    },
+    {
+      "text": "perform",
+      "startMs": 1083,
+      "endMs": 1545,
+      "durationMs": 462
+    },
+    {
+      "text": "using",
+      "startMs": 1599,
+      "endMs": 1993,
+      "durationMs": 394
+    },
+    {
+      "text": "what",
+      "startMs": 2047,
+      "endMs": 2237,
+      "durationMs": 190
+    },
+    {
+      "text": "is",
+      "startMs": 2278,
+      "endMs": 2387,
+      "durationMs": 109
+    },
+    {
+      "text": "available",
+      "startMs": 2401,
+      "endMs": 3026,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 4080
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9d24dc6dd1fa8fa5",
+  "fingerprint": "9d24dc6dd1fa8fa594917d7a03997087ea393e0a3a1acb8a5533c344b5e70da3",
+  "text": "That was my mother’s line. I’m glad her clearest sentence travelled farther than the accusation.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6603,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "was",
+      "startMs": 362,
+      "endMs": 511,
+      "durationMs": 149
+    },
+    {
+      "text": "my",
+      "startMs": 539,
+      "endMs": 675,
+      "durationMs": 136
+    },
+    {
+      "text": "mother’s",
+      "startMs": 757,
+      "endMs": 1097,
+      "durationMs": 340
+    },
+    {
+      "text": "line",
+      "startMs": 1137,
+      "endMs": 1558,
+      "durationMs": 421
+    },
+    {
+      "text": "I’m",
+      "startMs": 2677,
+      "endMs": 2826,
+      "durationMs": 149
+    },
+    {
+      "text": "glad",
+      "startMs": 2894,
+      "endMs": 3247,
+      "durationMs": 353
+    },
+    {
+      "text": "her",
+      "startMs": 3288,
+      "endMs": 3397,
+      "durationMs": 109
+    },
+    {
+      "text": "clearest",
+      "startMs": 3410,
+      "endMs": 3940,
+      "durationMs": 530
+    },
+    {
+      "text": "sentence",
+      "startMs": 4008,
+      "endMs": 4497,
+      "durationMs": 489
+    },
+    {
+      "text": "travelled",
+      "startMs": 4552,
+      "endMs": 5014,
+      "durationMs": 462
+    },
+    {
+      "text": "farther",
+      "startMs": 5082,
+      "endMs": 5503,
+      "durationMs": 421
+    },
+    {
+      "text": "than",
+      "startMs": 5530,
+      "endMs": 5666,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 5666,
+      "endMs": 5775,
+      "durationMs": 109
+    },
+    {
+      "text": "accusation",
+      "startMs": 5856,
+      "endMs": 6603,
+      "durationMs": 747
+    }
+  ],
+  "audioDurationMs": 7704
+}

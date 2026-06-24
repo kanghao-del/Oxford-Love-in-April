@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7ef672f6d027eacd",
+  "fingerprint": "7ef672f6d027eacd86e200bcf7aa0096f53a39a72ecc8e79f2074273721fc373",
+  "text": "If I lose my nerve, remind me I mocked your suitcase. Shame is an excellent fuel.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6807,
+  "words": [
+    {
+      "text": "If",
+      "startMs": 104,
+      "endMs": 213,
+      "durationMs": 109
+    },
+    {
+      "text": "I",
+      "startMs": 281,
+      "endMs": 376,
+      "durationMs": 95
+    },
+    {
+      "text": "lose",
+      "startMs": 485,
+      "endMs": 743,
+      "durationMs": 258
+    },
+    {
+      "text": "my",
+      "startMs": 757,
+      "endMs": 906,
+      "durationMs": 149
+    },
+    {
+      "text": "nerve",
+      "startMs": 988,
+      "endMs": 1355,
+      "durationMs": 367
+    },
+    {
+      "text": "remind",
+      "startMs": 1708,
+      "endMs": 2265,
+      "durationMs": 557
+    },
+    {
+      "text": "me",
+      "startMs": 2333,
+      "endMs": 2442,
+      "durationMs": 109
+    },
+    {
+      "text": "I",
+      "startMs": 2496,
+      "endMs": 2550,
+      "durationMs": 54
+    },
+    {
+      "text": "mocked",
+      "startMs": 2659,
+      "endMs": 2958,
+      "durationMs": 299
+    },
+    {
+      "text": "your",
+      "startMs": 2998,
+      "endMs": 3134,
+      "durationMs": 136
+    },
+    {
+      "text": "suitcase",
+      "startMs": 3161,
+      "endMs": 3813,
+      "durationMs": 652
+    },
+    {
+      "text": "Shame",
+      "startMs": 4973,
+      "endMs": 5381,
+      "durationMs": 408
+    },
+    {
+      "text": "is",
+      "startMs": 5476,
+      "endMs": 5612,
+      "durationMs": 136
+    },
+    {
+      "text": "an",
+      "startMs": 5611,
+      "endMs": 5720,
+      "durationMs": 109
+    },
+    {
+      "text": "excellent",
+      "startMs": 5802,
+      "endMs": 6318,
+      "durationMs": 516
+    },
+    {
+      "text": "fuel",
+      "startMs": 6359,
+      "endMs": 6807,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 7872
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f22979c7e2cbb925",
+  "fingerprint": "f22979c7e2cbb925f16870e8b158f4b39915542351699fd706bb3a56e8b2a48e",
+  "text": "The 2001 editorial accuses Reed of exaggerating flood risk to alarm donors.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6286,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "2001",
+      "startMs": 199,
+      "endMs": 1463,
+      "durationMs": 1264
+    },
+    {
+      "text": "editorial",
+      "startMs": 1517,
+      "endMs": 2210,
+      "durationMs": 693
+    },
+    {
+      "text": "accuses",
+      "startMs": 2238,
+      "endMs": 2795,
+      "durationMs": 557
+    },
+    {
+      "text": "Reed",
+      "startMs": 2862,
+      "endMs": 3188,
+      "durationMs": 326
+    },
+    {
+      "text": "of",
+      "startMs": 3216,
+      "endMs": 3298,
+      "durationMs": 82
+    },
+    {
+      "text": "exaggerating",
+      "startMs": 3324,
+      "endMs": 4194,
+      "durationMs": 870
+    },
+    {
+      "text": "flood",
+      "startMs": 4316,
+      "endMs": 4656,
+      "durationMs": 340
+    },
+    {
+      "text": "risk",
+      "startMs": 4710,
+      "endMs": 5118,
+      "durationMs": 408
+    },
+    {
+      "text": "to",
+      "startMs": 5240,
+      "endMs": 5417,
+      "durationMs": 177
+    },
+    {
+      "text": "alarm",
+      "startMs": 5471,
+      "endMs": 5797,
+      "durationMs": 326
+    },
+    {
+      "text": "donors",
+      "startMs": 5865,
+      "endMs": 6286,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 7464
+}

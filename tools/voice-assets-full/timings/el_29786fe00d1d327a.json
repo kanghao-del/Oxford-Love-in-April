@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_29786fe00d1d327a",
+  "fingerprint": "29786fe00d1d327ae184d3d241b18153c32e3c57cf67faab2c42e0345202e0e1",
+  "text": "She says she did not tell me because she feared I would inherit her anger before I had a life of my own.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6273,
+  "words": [
+    {
+      "text": "She",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "says",
+      "startMs": 349,
+      "endMs": 634,
+      "durationMs": 285
+    },
+    {
+      "text": "she",
+      "startMs": 689,
+      "endMs": 852,
+      "durationMs": 163
+    },
+    {
+      "text": "did",
+      "startMs": 906,
+      "endMs": 1028,
+      "durationMs": 122
+    },
+    {
+      "text": "not",
+      "startMs": 1042,
+      "endMs": 1273,
+      "durationMs": 231
+    },
+    {
+      "text": "tell",
+      "startMs": 1286,
+      "endMs": 1544,
+      "durationMs": 258
+    },
+    {
+      "text": "me",
+      "startMs": 1572,
+      "endMs": 1708,
+      "durationMs": 136
+    },
+    {
+      "text": "because",
+      "startMs": 1857,
+      "endMs": 2305,
+      "durationMs": 448
+    },
+    {
+      "text": "she",
+      "startMs": 2319,
+      "endMs": 2496,
+      "durationMs": 177
+    },
+    {
+      "text": "feared",
+      "startMs": 2550,
+      "endMs": 2862,
+      "durationMs": 312
+    },
+    {
+      "text": "I",
+      "startMs": 2903,
+      "endMs": 3012,
+      "durationMs": 109
+    },
+    {
+      "text": "would",
+      "startMs": 3121,
+      "endMs": 3216,
+      "durationMs": 95
+    },
+    {
+      "text": "inherit",
+      "startMs": 3216,
+      "endMs": 3664,
+      "durationMs": 448
+    },
+    {
+      "text": "her",
+      "startMs": 3718,
+      "endMs": 3840,
+      "durationMs": 122
+    },
+    {
+      "text": "anger",
+      "startMs": 3868,
+      "endMs": 4289,
+      "durationMs": 421
+    },
+    {
+      "text": "before",
+      "startMs": 4439,
+      "endMs": 4928,
+      "durationMs": 489
+    },
+    {
+      "text": "I",
+      "startMs": 4941,
+      "endMs": 5009,
+      "durationMs": 68
+    },
+    {
+      "text": "had",
+      "startMs": 5091,
+      "endMs": 5227,
+      "durationMs": 136
+    },
+    {
+      "text": "a",
+      "startMs": 5254,
+      "endMs": 5322,
+      "durationMs": 68
+    },
+    {
+      "text": "life",
+      "startMs": 5335,
+      "endMs": 5607,
+      "durationMs": 272
+    },
+    {
+      "text": "of",
+      "startMs": 5661,
+      "endMs": 5729,
+      "durationMs": 68
+    },
+    {
+      "text": "my",
+      "startMs": 5757,
+      "endMs": 5920,
+      "durationMs": 163
+    },
+    {
+      "text": "own",
+      "startMs": 6028,
+      "endMs": 6273,
+      "durationMs": 245
+    }
+  ],
+  "audioDurationMs": 7320
+}

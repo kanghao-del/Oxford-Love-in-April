@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6fa1d79947a1d91e",
+  "fingerprint": "6fa1d79947a1d91ed713fed25514d1adc066687eed7d77f9eb599914fe2e123c",
+  "text": "That look is unfairly reassuring. I may borrow it for the difficult phone call.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5951,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "look",
+      "startMs": 362,
+      "endMs": 607,
+      "durationMs": 245
+    },
+    {
+      "text": "is",
+      "startMs": 648,
+      "endMs": 757,
+      "durationMs": 109
+    },
+    {
+      "text": "unfairly",
+      "startMs": 770,
+      "endMs": 1463,
+      "durationMs": 693
+    },
+    {
+      "text": "reassuring",
+      "startMs": 1517,
+      "endMs": 2264,
+      "durationMs": 747
+    },
+    {
+      "text": "I",
+      "startMs": 3356,
+      "endMs": 3383,
+      "durationMs": 27
+    },
+    {
+      "text": "may",
+      "startMs": 3492,
+      "endMs": 3641,
+      "durationMs": 149
+    },
+    {
+      "text": "borrow",
+      "startMs": 3723,
+      "endMs": 4090,
+      "durationMs": 367
+    },
+    {
+      "text": "it",
+      "startMs": 4212,
+      "endMs": 4348,
+      "durationMs": 136
+    },
+    {
+      "text": "for",
+      "startMs": 4389,
+      "endMs": 4525,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 4538,
+      "endMs": 4647,
+      "durationMs": 109
+    },
+    {
+      "text": "difficult",
+      "startMs": 4660,
+      "endMs": 5163,
+      "durationMs": 503
+    },
+    {
+      "text": "phone",
+      "startMs": 5204,
+      "endMs": 5489,
+      "durationMs": 285
+    },
+    {
+      "text": "call",
+      "startMs": 5543,
+      "endMs": 5951,
+      "durationMs": 408
+    }
+  ],
+  "audioDurationMs": 7008
+}

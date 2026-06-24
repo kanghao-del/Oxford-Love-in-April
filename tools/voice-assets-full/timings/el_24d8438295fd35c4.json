@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_24d8438295fd35c4",
+  "fingerprint": "24d8438295fd35c4d5e7d4bdef22278bbb590aec031b504138dc1450f5077269",
+  "text": "Careful. We call this atmosphere, then charge visitors extra for it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5394,
+  "words": [
+    {
+      "text": "Careful",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    },
+    {
+      "text": "We",
+      "startMs": 1739,
+      "endMs": 1848,
+      "durationMs": 109
+    },
+    {
+      "text": "call",
+      "startMs": 1902,
+      "endMs": 2174,
+      "durationMs": 272
+    },
+    {
+      "text": "this",
+      "startMs": 2174,
+      "endMs": 2296,
+      "durationMs": 122
+    },
+    {
+      "text": "atmosphere",
+      "startMs": 2296,
+      "endMs": 2975,
+      "durationMs": 679
+    },
+    {
+      "text": "then",
+      "startMs": 3370,
+      "endMs": 3642,
+      "durationMs": 272
+    },
+    {
+      "text": "charge",
+      "startMs": 3682,
+      "endMs": 4049,
+      "durationMs": 367
+    },
+    {
+      "text": "visitors",
+      "startMs": 4130,
+      "endMs": 4551,
+      "durationMs": 421
+    },
+    {
+      "text": "extra",
+      "startMs": 4592,
+      "endMs": 5068,
+      "durationMs": 476
+    },
+    {
+      "text": "for",
+      "startMs": 5082,
+      "endMs": 5204,
+      "durationMs": 122
+    },
+    {
+      "text": "it",
+      "startMs": 5258,
+      "endMs": 5394,
+      "durationMs": 136
+    }
+  ],
+  "audioDurationMs": 6504
+}

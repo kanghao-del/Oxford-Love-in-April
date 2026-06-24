@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_962f75d12e77ca0f",
+  "fingerprint": "962f75d12e77ca0fbaa8bb6b2a2d9f3aa6168b6c5fcffdc815c05bd9d6e14fc4",
+  "text": "Shaw says the donor threatened to withdraw funding unless the flood projections were revised downward.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6014,
+  "words": [
+    {
+      "text": "Shaw",
+      "startMs": 104,
+      "endMs": 335,
+      "durationMs": 231
+    },
+    {
+      "text": "says",
+      "startMs": 403,
+      "endMs": 675,
+      "durationMs": 272
+    },
+    {
+      "text": "the",
+      "startMs": 702,
+      "endMs": 838,
+      "durationMs": 136
+    },
+    {
+      "text": "donor",
+      "startMs": 838,
+      "endMs": 1191,
+      "durationMs": 353
+    },
+    {
+      "text": "threatened",
+      "startMs": 1218,
+      "endMs": 1707,
+      "durationMs": 489
+    },
+    {
+      "text": "to",
+      "startMs": 1803,
+      "endMs": 2007,
+      "durationMs": 204
+    },
+    {
+      "text": "withdraw",
+      "startMs": 2020,
+      "endMs": 2523,
+      "durationMs": 503
+    },
+    {
+      "text": "funding",
+      "startMs": 2550,
+      "endMs": 2985,
+      "durationMs": 435
+    },
+    {
+      "text": "unless",
+      "startMs": 3039,
+      "endMs": 3351,
+      "durationMs": 312
+    },
+    {
+      "text": "the",
+      "startMs": 3392,
+      "endMs": 3514,
+      "durationMs": 122
+    },
+    {
+      "text": "flood",
+      "startMs": 3528,
+      "endMs": 3840,
+      "durationMs": 312
+    },
+    {
+      "text": "projections",
+      "startMs": 3895,
+      "endMs": 4629,
+      "durationMs": 734
+    },
+    {
+      "text": "were",
+      "startMs": 4751,
+      "endMs": 4941,
+      "durationMs": 190
+    },
+    {
+      "text": "revised",
+      "startMs": 4955,
+      "endMs": 5444,
+      "durationMs": 489
+    },
+    {
+      "text": "downward",
+      "startMs": 5498,
+      "endMs": 6014,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 7104
+}

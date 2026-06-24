@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_15e3e7415ef9adbb",
+  "fingerprint": "15e3e7415ef9adbbabaea7a14420db81fac196227216609b515a97592bbbaf5f",
+  "text": "a possible future event and a plan for dealing with it",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3325,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 91,
+      "endMs": 105,
+      "durationMs": 14
+    },
+    {
+      "text": "possible",
+      "startMs": 172,
+      "endMs": 688,
+      "durationMs": 516
+    },
+    {
+      "text": "future",
+      "startMs": 689,
+      "endMs": 1151,
+      "durationMs": 462
+    },
+    {
+      "text": "event",
+      "startMs": 1191,
+      "endMs": 1585,
+      "durationMs": 394
+    },
+    {
+      "text": "and",
+      "startMs": 1612,
+      "endMs": 1775,
+      "durationMs": 163
+    },
+    {
+      "text": "a",
+      "startMs": 1803,
+      "endMs": 1857,
+      "durationMs": 54
+    },
+    {
+      "text": "plan",
+      "startMs": 1871,
+      "endMs": 2306,
+      "durationMs": 435
+    },
+    {
+      "text": "for",
+      "startMs": 2387,
+      "endMs": 2550,
+      "durationMs": 163
+    },
+    {
+      "text": "dealing",
+      "startMs": 2564,
+      "endMs": 2958,
+      "durationMs": 394
+    },
+    {
+      "text": "with",
+      "startMs": 2998,
+      "endMs": 3120,
+      "durationMs": 122
+    },
+    {
+      "text": "it",
+      "startMs": 3148,
+      "endMs": 3325,
+      "durationMs": 177
+    }
+  ],
+  "audioDurationMs": 4488
+}

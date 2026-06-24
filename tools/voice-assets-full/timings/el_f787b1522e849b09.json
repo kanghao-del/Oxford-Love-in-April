@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f787b1522e849b09",
+  "fingerprint": "f787b1522e849b0915fb809da0781fcef38ae6e99f44a51088ce8e6ec6dd2278",
+  "text": "This is absurd, bright, and unmistakably yours. Tie it properly—I’m keeping it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6820,
+  "words": [
+    {
+      "text": "This",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "is",
+      "startMs": 308,
+      "endMs": 430,
+      "durationMs": 122
+    },
+    {
+      "text": "absurd",
+      "startMs": 444,
+      "endMs": 1015,
+      "durationMs": 571
+    },
+    {
+      "text": "bright",
+      "startMs": 1259,
+      "endMs": 1694,
+      "durationMs": 435
+    },
+    {
+      "text": "and",
+      "startMs": 2020,
+      "endMs": 2183,
+      "durationMs": 163
+    },
+    {
+      "text": "unmistakably",
+      "startMs": 2238,
+      "endMs": 3148,
+      "durationMs": 910
+    },
+    {
+      "text": "yours",
+      "startMs": 3175,
+      "endMs": 3555,
+      "durationMs": 380
+    },
+    {
+      "text": "Tie",
+      "startMs": 4742,
+      "endMs": 4932,
+      "durationMs": 190
+    },
+    {
+      "text": "it",
+      "startMs": 5054,
+      "endMs": 5122,
+      "durationMs": 68
+    },
+    {
+      "text": "properly",
+      "startMs": 5149,
+      "endMs": 5611,
+      "durationMs": 462
+    },
+    {
+      "text": "I’m",
+      "startMs": 6005,
+      "endMs": 6209,
+      "durationMs": 204
+    },
+    {
+      "text": "keeping",
+      "startMs": 6264,
+      "endMs": 6644,
+      "durationMs": 380
+    },
+    {
+      "text": "it",
+      "startMs": 6698,
+      "endMs": 6820,
+      "durationMs": 122
+    }
+  ],
+  "audioDurationMs": 7920
+}

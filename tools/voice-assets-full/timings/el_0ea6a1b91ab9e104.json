@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0ea6a1b91ab9e104",
+  "fingerprint": "0ea6a1b91ab9e104143ec25eb13419fc40f8a0b737231c012ebbe3f88789ee75",
+  "text": "You take the first half; I’ll take the second. Whoever finishes last buys breakfast.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6508,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "take",
+      "startMs": 267,
+      "endMs": 525,
+      "durationMs": 258
+    },
+    {
+      "text": "the",
+      "startMs": 539,
+      "endMs": 648,
+      "durationMs": 109
+    },
+    {
+      "text": "first",
+      "startMs": 661,
+      "endMs": 987,
+      "durationMs": 326
+    },
+    {
+      "text": "half",
+      "startMs": 1042,
+      "endMs": 1409,
+      "durationMs": 367
+    },
+    {
+      "text": "I’ll",
+      "startMs": 1830,
+      "endMs": 2007,
+      "durationMs": 177
+    },
+    {
+      "text": "take",
+      "startMs": 2047,
+      "endMs": 2305,
+      "durationMs": 258
+    },
+    {
+      "text": "the",
+      "startMs": 2319,
+      "endMs": 2428,
+      "durationMs": 109
+    },
+    {
+      "text": "second",
+      "startMs": 2428,
+      "endMs": 2917,
+      "durationMs": 489
+    },
+    {
+      "text": "Whoever",
+      "startMs": 3995,
+      "endMs": 4375,
+      "durationMs": 380
+    },
+    {
+      "text": "finishes",
+      "startMs": 4416,
+      "endMs": 4946,
+      "durationMs": 530
+    },
+    {
+      "text": "last",
+      "startMs": 5027,
+      "endMs": 5421,
+      "durationMs": 394
+    },
+    {
+      "text": "buys",
+      "startMs": 5516,
+      "endMs": 5788,
+      "durationMs": 272
+    },
+    {
+      "text": "breakfast",
+      "startMs": 5829,
+      "endMs": 6508,
+      "durationMs": 679
+    }
+  ],
+  "audioDurationMs": 7584
+}

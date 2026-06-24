@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0091831d1d6254cb",
+  "fingerprint": "0091831d1d6254cb8d7adca06a42601a5fb49560387dd188a90e55fb5b45eeb9",
+  "text": "You must be the visiting writer.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1802,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "must",
+      "startMs": 267,
+      "endMs": 498,
+      "durationMs": 231
+    },
+    {
+      "text": "be",
+      "startMs": 580,
+      "endMs": 689,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 757,
+      "endMs": 839,
+      "durationMs": 82
+    },
+    {
+      "text": "visiting",
+      "startMs": 852,
+      "endMs": 1300,
+      "durationMs": 448
+    },
+    {
+      "text": "writer",
+      "startMs": 1354,
+      "endMs": 1802,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 2952
+}

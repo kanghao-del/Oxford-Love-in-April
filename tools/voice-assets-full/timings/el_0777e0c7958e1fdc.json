@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0777e0c7958e1fdc",
+  "fingerprint": "0777e0c7958e1fdcdb52709a0054c4aa72e9a6a59fe809ff2c6c7054a0c449c6",
+  "text": "the chance occurrence of a happy or useful discovery",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3325,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "chance",
+      "startMs": 199,
+      "endMs": 593,
+      "durationMs": 394
+    },
+    {
+      "text": "occurrence",
+      "startMs": 621,
+      "endMs": 1151,
+      "durationMs": 530
+    },
+    {
+      "text": "of",
+      "startMs": 1178,
+      "endMs": 1300,
+      "durationMs": 122
+    },
+    {
+      "text": "a",
+      "startMs": 1341,
+      "endMs": 1382,
+      "durationMs": 41
+    },
+    {
+      "text": "happy",
+      "startMs": 1382,
+      "endMs": 1790,
+      "durationMs": 408
+    },
+    {
+      "text": "or",
+      "startMs": 1952,
+      "endMs": 2142,
+      "durationMs": 190
+    },
+    {
+      "text": "useful",
+      "startMs": 2224,
+      "endMs": 2754,
+      "durationMs": 530
+    },
+    {
+      "text": "discovery",
+      "startMs": 2754,
+      "endMs": 3325,
+      "durationMs": 571
+    }
+  ],
+  "audioDurationMs": 4392
+}

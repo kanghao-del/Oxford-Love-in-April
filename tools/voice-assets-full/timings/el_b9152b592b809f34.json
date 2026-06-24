@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b9152b592b809f34",
+  "fingerprint": "b9152b592b809f3440b566d5559ded714c549c573d7fd1b4c3067192cd92fbc6",
+  "text": "to say that words or actions belong to a particular person or cause",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4629,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "say",
+      "startMs": 213,
+      "endMs": 403,
+      "durationMs": 190
+    },
+    {
+      "text": "that",
+      "startMs": 485,
+      "endMs": 662,
+      "durationMs": 177
+    },
+    {
+      "text": "words",
+      "startMs": 702,
+      "endMs": 1137,
+      "durationMs": 435
+    },
+    {
+      "text": "or",
+      "startMs": 1178,
+      "endMs": 1314,
+      "durationMs": 136
+    },
+    {
+      "text": "actions",
+      "startMs": 1368,
+      "endMs": 1993,
+      "durationMs": 625
+    },
+    {
+      "text": "belong",
+      "startMs": 2115,
+      "endMs": 2523,
+      "durationMs": 408
+    },
+    {
+      "text": "to",
+      "startMs": 2577,
+      "endMs": 2726,
+      "durationMs": 149
+    },
+    {
+      "text": "a",
+      "startMs": 2767,
+      "endMs": 2794,
+      "durationMs": 27
+    },
+    {
+      "text": "particular",
+      "startMs": 2808,
+      "endMs": 3379,
+      "durationMs": 571
+    },
+    {
+      "text": "person",
+      "startMs": 3392,
+      "endMs": 3868,
+      "durationMs": 476
+    },
+    {
+      "text": "or",
+      "startMs": 3990,
+      "endMs": 4153,
+      "durationMs": 163
+    },
+    {
+      "text": "cause",
+      "startMs": 4194,
+      "endMs": 4629,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 5784
+}

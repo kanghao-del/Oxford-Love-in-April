@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_65d42a10864bedb8",
+  "fingerprint": "65d42a10864bedb869908e942441fa50d82d75bac00abf91831e1df51fa3fc84",
+  "text": "On three, then. It feels less like trespassing if we’re synchronised.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5543,
+  "words": [
+    {
+      "text": "On",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "three",
+      "startMs": 335,
+      "endMs": 675,
+      "durationMs": 340
+    },
+    {
+      "text": "then",
+      "startMs": 1001,
+      "endMs": 1300,
+      "durationMs": 299
+    },
+    {
+      "text": "It",
+      "startMs": 2391,
+      "endMs": 2500,
+      "durationMs": 109
+    },
+    {
+      "text": "feels",
+      "startMs": 2554,
+      "endMs": 2948,
+      "durationMs": 394
+    },
+    {
+      "text": "less",
+      "startMs": 3016,
+      "endMs": 3274,
+      "durationMs": 258
+    },
+    {
+      "text": "like",
+      "startMs": 3315,
+      "endMs": 3573,
+      "durationMs": 258
+    },
+    {
+      "text": "trespassing",
+      "startMs": 3601,
+      "endMs": 4226,
+      "durationMs": 625
+    },
+    {
+      "text": "if",
+      "startMs": 4348,
+      "endMs": 4497,
+      "durationMs": 149
+    },
+    {
+      "text": "we’re",
+      "startMs": 4552,
+      "endMs": 4701,
+      "durationMs": 149
+    },
+    {
+      "text": "synchronised",
+      "startMs": 4755,
+      "endMs": 5543,
+      "durationMs": 788
+    }
+  ],
+  "audioDurationMs": 6648
+}

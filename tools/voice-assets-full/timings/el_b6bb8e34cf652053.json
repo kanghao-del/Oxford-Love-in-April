@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b6bb8e34cf652053",
+  "fingerprint": "b6bb8e34cf65205350a6f8baaabf8088a0b6f145cab4dcccdcfd446d32d06c89",
+  "text": "No, but I can begin with one honest sentence: ‘I found your letter.’",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4669,
+  "words": [
+    {
+      "text": "No",
+      "startMs": 104,
+      "endMs": 389,
+      "durationMs": 285
+    },
+    {
+      "text": "but",
+      "startMs": 675,
+      "endMs": 960,
+      "durationMs": 285
+    },
+    {
+      "text": "I",
+      "startMs": 974,
+      "endMs": 1069,
+      "durationMs": 95
+    },
+    {
+      "text": "can",
+      "startMs": 1151,
+      "endMs": 1273,
+      "durationMs": 122
+    },
+    {
+      "text": "begin",
+      "startMs": 1314,
+      "endMs": 1667,
+      "durationMs": 353
+    },
+    {
+      "text": "with",
+      "startMs": 1721,
+      "endMs": 1857,
+      "durationMs": 136
+    },
+    {
+      "text": "one",
+      "startMs": 1898,
+      "endMs": 2156,
+      "durationMs": 258
+    },
+    {
+      "text": "honest",
+      "startMs": 2210,
+      "endMs": 2522,
+      "durationMs": 312
+    },
+    {
+      "text": "sentence",
+      "startMs": 2536,
+      "endMs": 3093,
+      "durationMs": 557
+    },
+    {
+      "text": "I",
+      "startMs": 3664,
+      "endMs": 3732,
+      "durationMs": 68
+    },
+    {
+      "text": "found",
+      "startMs": 3854,
+      "endMs": 4166,
+      "durationMs": 312
+    },
+    {
+      "text": "your",
+      "startMs": 4208,
+      "endMs": 4317,
+      "durationMs": 109
+    },
+    {
+      "text": "letter",
+      "startMs": 4357,
+      "endMs": 4669,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 5736
+}

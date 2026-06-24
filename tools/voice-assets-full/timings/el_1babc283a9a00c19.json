@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1babc283a9a00c19",
+  "fingerprint": "1babc283a9a00c19b03239ee0e104f0973114c5c23ab2f97562856173512e87c",
+  "text": "The city called the flooding exceptional. Residents called it the third time in six years.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6291,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "city",
+      "startMs": 199,
+      "endMs": 539,
+      "durationMs": 340
+    },
+    {
+      "text": "called",
+      "startMs": 607,
+      "endMs": 933,
+      "durationMs": 326
+    },
+    {
+      "text": "the",
+      "startMs": 947,
+      "endMs": 1056,
+      "durationMs": 109
+    },
+    {
+      "text": "flooding",
+      "startMs": 1069,
+      "endMs": 1490,
+      "durationMs": 421
+    },
+    {
+      "text": "exceptional",
+      "startMs": 1558,
+      "endMs": 2237,
+      "durationMs": 679
+    },
+    {
+      "text": "Residents",
+      "startMs": 3274,
+      "endMs": 3817,
+      "durationMs": 543
+    },
+    {
+      "text": "called",
+      "startMs": 3899,
+      "endMs": 4279,
+      "durationMs": 380
+    },
+    {
+      "text": "it",
+      "startMs": 4307,
+      "endMs": 4416,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 4416,
+      "endMs": 4552,
+      "durationMs": 136
+    },
+    {
+      "text": "third",
+      "startMs": 4565,
+      "endMs": 4877,
+      "durationMs": 312
+    },
+    {
+      "text": "time",
+      "startMs": 4905,
+      "endMs": 5299,
+      "durationMs": 394
+    },
+    {
+      "text": "in",
+      "startMs": 5380,
+      "endMs": 5516,
+      "durationMs": 136
+    },
+    {
+      "text": "six",
+      "startMs": 5584,
+      "endMs": 5869,
+      "durationMs": 285
+    },
+    {
+      "text": "years",
+      "startMs": 5924,
+      "endMs": 6291,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 7464
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_d624aaa20d60a0be",
+  "fingerprint": "d624aaa20d60a0bed2654dffa1cd206502be31b0060755ff852ff6834b60a135",
+  "text": "Methodologically sound. We may need a larger sample before breakfast.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5503,
+  "words": [
+    {
+      "text": "Methodologically",
+      "startMs": 104,
+      "endMs": 1028,
+      "durationMs": 924
+    },
+    {
+      "text": "sound",
+      "startMs": 1083,
+      "endMs": 1531,
+      "durationMs": 448
+    },
+    {
+      "text": "We",
+      "startMs": 2636,
+      "endMs": 2772,
+      "durationMs": 136
+    },
+    {
+      "text": "may",
+      "startMs": 2826,
+      "endMs": 2975,
+      "durationMs": 149
+    },
+    {
+      "text": "need",
+      "startMs": 3071,
+      "endMs": 3288,
+      "durationMs": 217
+    },
+    {
+      "text": "a",
+      "startMs": 3315,
+      "endMs": 3383,
+      "durationMs": 68
+    },
+    {
+      "text": "larger",
+      "startMs": 3410,
+      "endMs": 3845,
+      "durationMs": 435
+    },
+    {
+      "text": "sample",
+      "startMs": 3859,
+      "endMs": 4402,
+      "durationMs": 543
+    },
+    {
+      "text": "before",
+      "startMs": 4443,
+      "endMs": 4851,
+      "durationMs": 408
+    },
+    {
+      "text": "breakfast",
+      "startMs": 4851,
+      "endMs": 5503,
+      "durationMs": 652
+    }
+  ],
+  "audioDurationMs": 6552
+}

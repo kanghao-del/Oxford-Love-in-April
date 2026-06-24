@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_00cd7127c05f676f",
+  "fingerprint": "00cd7127c05f676f24ce3410b9f3b44760c4501b3f62d8f25ca9bb7494f14caa",
+  "text": "If I kiss you now, promise we can still fact-check the final paragraph afterwards.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5267,
+  "words": [
+    {
+      "text": "If",
+      "startMs": 104,
+      "endMs": 213,
+      "durationMs": 109
+    },
+    {
+      "text": "I",
+      "startMs": 254,
+      "endMs": 336,
+      "durationMs": 82
+    },
+    {
+      "text": "kiss",
+      "startMs": 430,
+      "endMs": 634,
+      "durationMs": 204
+    },
+    {
+      "text": "you",
+      "startMs": 648,
+      "endMs": 852,
+      "durationMs": 204
+    },
+    {
+      "text": "now",
+      "startMs": 865,
+      "endMs": 1110,
+      "durationMs": 245
+    },
+    {
+      "text": "promise",
+      "startMs": 1368,
+      "endMs": 1952,
+      "durationMs": 584
+    },
+    {
+      "text": "we",
+      "startMs": 2034,
+      "endMs": 2170,
+      "durationMs": 136
+    },
+    {
+      "text": "can",
+      "startMs": 2238,
+      "endMs": 2306,
+      "durationMs": 68
+    },
+    {
+      "text": "still",
+      "startMs": 2373,
+      "endMs": 2672,
+      "durationMs": 299
+    },
+    {
+      "text": "fact-check",
+      "startMs": 2699,
+      "endMs": 3310,
+      "durationMs": 611
+    },
+    {
+      "text": "the",
+      "startMs": 3433,
+      "endMs": 3555,
+      "durationMs": 122
+    },
+    {
+      "text": "final",
+      "startMs": 3569,
+      "endMs": 3977,
+      "durationMs": 408
+    },
+    {
+      "text": "paragraph",
+      "startMs": 3977,
+      "endMs": 4561,
+      "durationMs": 584
+    },
+    {
+      "text": "afterwards",
+      "startMs": 4656,
+      "endMs": 5267,
+      "durationMs": 611
+    }
+  ],
+  "audioDurationMs": 6408
+}

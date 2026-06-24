@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_3c560678960575d2",
+  "fingerprint": "3c560678960575d260bb36c1343aeeeda582ed3c985300fdad0c27460faa9543",
+  "text": "the quality of being trusted and believed",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2495,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "quality",
+      "startMs": 186,
+      "endMs": 743,
+      "durationMs": 557
+    },
+    {
+      "text": "of",
+      "startMs": 838,
+      "endMs": 906,
+      "durationMs": 68
+    },
+    {
+      "text": "being",
+      "startMs": 933,
+      "endMs": 1191,
+      "durationMs": 258
+    },
+    {
+      "text": "trusted",
+      "startMs": 1218,
+      "endMs": 1748,
+      "durationMs": 530
+    },
+    {
+      "text": "and",
+      "startMs": 1789,
+      "endMs": 1938,
+      "durationMs": 149
+    },
+    {
+      "text": "believed",
+      "startMs": 1979,
+      "endMs": 2495,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 3600
+}

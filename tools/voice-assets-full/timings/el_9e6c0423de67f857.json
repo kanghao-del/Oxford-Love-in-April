@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9e6c0423de67f857",
+  "fingerprint": "9e6c0423de67f857773f8e683c6d84a741f23502b7df1f86d8edc6eeeac8d024",
+  "text": "the possibility that something will happen",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2442,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "possibility",
+      "startMs": 186,
+      "endMs": 960,
+      "durationMs": 774
+    },
+    {
+      "text": "that",
+      "startMs": 1123,
+      "endMs": 1313,
+      "durationMs": 190
+    },
+    {
+      "text": "something",
+      "startMs": 1368,
+      "endMs": 1816,
+      "durationMs": 448
+    },
+    {
+      "text": "will",
+      "startMs": 1871,
+      "endMs": 2007,
+      "durationMs": 136
+    },
+    {
+      "text": "happen",
+      "startMs": 2007,
+      "endMs": 2442,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 3528
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7ec4014e668a5efe",
+  "fingerprint": "7ec4014e668a5efe0306177930541ce8fb584f0afac113449bfb483fa29b81d9",
+  "text": "There were five people. Two are dead, one refuses interviews, and one is still on the college board.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7392,
+  "words": [
+    {
+      "text": "There",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "were",
+      "startMs": 308,
+      "endMs": 430,
+      "durationMs": 122
+    },
+    {
+      "text": "five",
+      "startMs": 485,
+      "endMs": 852,
+      "durationMs": 367
+    },
+    {
+      "text": "people",
+      "startMs": 892,
+      "endMs": 1327,
+      "durationMs": 435
+    },
+    {
+      "text": "Two",
+      "startMs": 2391,
+      "endMs": 2568,
+      "durationMs": 177
+    },
+    {
+      "text": "are",
+      "startMs": 2649,
+      "endMs": 2690,
+      "durationMs": 41
+    },
+    {
+      "text": "dead",
+      "startMs": 2758,
+      "endMs": 3084,
+      "durationMs": 326
+    },
+    {
+      "text": "one",
+      "startMs": 3478,
+      "endMs": 3777,
+      "durationMs": 299
+    },
+    {
+      "text": "refuses",
+      "startMs": 3818,
+      "endMs": 4361,
+      "durationMs": 543
+    },
+    {
+      "text": "interviews",
+      "startMs": 4375,
+      "endMs": 5000,
+      "durationMs": 625
+    },
+    {
+      "text": "and",
+      "startMs": 5245,
+      "endMs": 5503,
+      "durationMs": 258
+    },
+    {
+      "text": "one",
+      "startMs": 5557,
+      "endMs": 5829,
+      "durationMs": 272
+    },
+    {
+      "text": "is",
+      "startMs": 5883,
+      "endMs": 6005,
+      "durationMs": 122
+    },
+    {
+      "text": "still",
+      "startMs": 6019,
+      "endMs": 6318,
+      "durationMs": 299
+    },
+    {
+      "text": "on",
+      "startMs": 6372,
+      "endMs": 6481,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 6495,
+      "endMs": 6604,
+      "durationMs": 109
+    },
+    {
+      "text": "college",
+      "startMs": 6617,
+      "endMs": 6984,
+      "durationMs": 367
+    },
+    {
+      "text": "board",
+      "startMs": 7052,
+      "endMs": 7392,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 8496
+}

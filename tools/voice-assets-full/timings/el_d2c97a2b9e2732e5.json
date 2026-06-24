@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_d2c97a2b9e2732e5",
+  "fingerprint": "d2c97a2b9e2732e5d31f60d7b6be2947cb3dca9363fb2caabb14138603a1e67f",
+  "text": "able to continue over time without causing unacceptable harm",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4126,
+  "words": [
+    {
+      "text": "able",
+      "startMs": 104,
+      "endMs": 403,
+      "durationMs": 299
+    },
+    {
+      "text": "to",
+      "startMs": 403,
+      "endMs": 539,
+      "durationMs": 136
+    },
+    {
+      "text": "continue",
+      "startMs": 539,
+      "endMs": 1055,
+      "durationMs": 516
+    },
+    {
+      "text": "over",
+      "startMs": 1110,
+      "endMs": 1382,
+      "durationMs": 272
+    },
+    {
+      "text": "time",
+      "startMs": 1382,
+      "endMs": 1803,
+      "durationMs": 421
+    },
+    {
+      "text": "without",
+      "startMs": 1979,
+      "endMs": 2427,
+      "durationMs": 448
+    },
+    {
+      "text": "causing",
+      "startMs": 2482,
+      "endMs": 2917,
+      "durationMs": 435
+    },
+    {
+      "text": "unacceptable",
+      "startMs": 2998,
+      "endMs": 3772,
+      "durationMs": 774
+    },
+    {
+      "text": "harm",
+      "startMs": 3773,
+      "endMs": 4126,
+      "durationMs": 353
+    }
+  ],
+  "audioDurationMs": 5208
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_887b2e2586cd8c34",
+  "fingerprint": "887b2e2586cd8c3411c877eeb447538a6eb31ac6e0ea838830cc0c67bfb5033c",
+  "text": "Then help me with something practical. The paper wants a follow-up explaining what changes now.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6535,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 335,
+      "durationMs": 231
+    },
+    {
+      "text": "help",
+      "startMs": 390,
+      "endMs": 689,
+      "durationMs": 299
+    },
+    {
+      "text": "me",
+      "startMs": 702,
+      "endMs": 865,
+      "durationMs": 163
+    },
+    {
+      "text": "with",
+      "startMs": 947,
+      "endMs": 1096,
+      "durationMs": 149
+    },
+    {
+      "text": "something",
+      "startMs": 1137,
+      "endMs": 1585,
+      "durationMs": 448
+    },
+    {
+      "text": "practical",
+      "startMs": 1626,
+      "endMs": 2278,
+      "durationMs": 652
+    },
+    {
+      "text": "The",
+      "startMs": 3356,
+      "endMs": 3424,
+      "durationMs": 68
+    },
+    {
+      "text": "paper",
+      "startMs": 3438,
+      "endMs": 3818,
+      "durationMs": 380
+    },
+    {
+      "text": "wants",
+      "startMs": 3832,
+      "endMs": 4131,
+      "durationMs": 299
+    },
+    {
+      "text": "a",
+      "startMs": 4158,
+      "endMs": 4253,
+      "durationMs": 95
+    },
+    {
+      "text": "follow-up",
+      "startMs": 4253,
+      "endMs": 4769,
+      "durationMs": 516
+    },
+    {
+      "text": "explaining",
+      "startMs": 4823,
+      "endMs": 5421,
+      "durationMs": 598
+    },
+    {
+      "text": "what",
+      "startMs": 5489,
+      "endMs": 5706,
+      "durationMs": 217
+    },
+    {
+      "text": "changes",
+      "startMs": 5707,
+      "endMs": 6210,
+      "durationMs": 503
+    },
+    {
+      "text": "now",
+      "startMs": 6250,
+      "endMs": 6535,
+      "durationMs": 285
+    }
+  ],
+  "audioDurationMs": 7680
+}

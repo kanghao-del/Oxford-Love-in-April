@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b8b7278f51c235dc",
+  "fingerprint": "b8b7278f51c235dcd17c802660b4437b97a4ec8c9a5f60d6534dc0b0ad85d44b",
+  "text": "Very fond? After all my courageous specificity? We will revise that wording later.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7432,
+  "words": [
+    {
+      "text": "Very",
+      "startMs": 104,
+      "endMs": 416,
+      "durationMs": 312
+    },
+    {
+      "text": "fond",
+      "startMs": 471,
+      "endMs": 892,
+      "durationMs": 421
+    },
+    {
+      "text": "After",
+      "startMs": 2024,
+      "endMs": 2404,
+      "durationMs": 380
+    },
+    {
+      "text": "all",
+      "startMs": 2459,
+      "endMs": 2744,
+      "durationMs": 285
+    },
+    {
+      "text": "my",
+      "startMs": 2745,
+      "endMs": 2881,
+      "durationMs": 136
+    },
+    {
+      "text": "courageous",
+      "startMs": 2962,
+      "endMs": 3505,
+      "durationMs": 543
+    },
+    {
+      "text": "specificity",
+      "startMs": 3546,
+      "endMs": 4334,
+      "durationMs": 788
+    },
+    {
+      "text": "We",
+      "startMs": 5394,
+      "endMs": 5530,
+      "durationMs": 136
+    },
+    {
+      "text": "will",
+      "startMs": 5598,
+      "endMs": 5734,
+      "durationMs": 136
+    },
+    {
+      "text": "revise",
+      "startMs": 5734,
+      "endMs": 6250,
+      "durationMs": 516
+    },
+    {
+      "text": "that",
+      "startMs": 6318,
+      "endMs": 6508,
+      "durationMs": 190
+    },
+    {
+      "text": "wording",
+      "startMs": 6549,
+      "endMs": 6970,
+      "durationMs": 421
+    },
+    {
+      "text": "later",
+      "startMs": 7011,
+      "endMs": 7432,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 8568
+}

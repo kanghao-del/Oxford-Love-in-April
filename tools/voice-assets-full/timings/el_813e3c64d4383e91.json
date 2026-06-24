@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_813e3c64d4383e91",
+  "fingerprint": "813e3c64d4383e916539eec7fad4f45fc5aba1531a7584c5b1b5633ed1ab068d",
+  "text": "That’s Mrs Evans. She organised sandbags in 2001. She may remember Marianne.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8546,
+  "words": [
+    {
+      "text": "That’s",
+      "startMs": 104,
+      "endMs": 376,
+      "durationMs": 272
+    },
+    {
+      "text": "Mrs",
+      "startMs": 444,
+      "endMs": 811,
+      "durationMs": 367
+    },
+    {
+      "text": "Evans",
+      "startMs": 838,
+      "endMs": 1341,
+      "durationMs": 503
+    },
+    {
+      "text": "She",
+      "startMs": 2486,
+      "endMs": 2663,
+      "durationMs": 177
+    },
+    {
+      "text": "organised",
+      "startMs": 2745,
+      "endMs": 3356,
+      "durationMs": 611
+    },
+    {
+      "text": "sandbags",
+      "startMs": 3424,
+      "endMs": 4103,
+      "durationMs": 679
+    },
+    {
+      "text": "in 2001",
+      "startMs": 4171,
+      "endMs": 5679,
+      "durationMs": 1508
+    },
+    {
+      "text": "She",
+      "startMs": 6807,
+      "endMs": 7011,
+      "durationMs": 204
+    },
+    {
+      "text": "may",
+      "startMs": 7092,
+      "endMs": 7255,
+      "durationMs": 163
+    },
+    {
+      "text": "remember",
+      "startMs": 7351,
+      "endMs": 7827,
+      "durationMs": 476
+    },
+    {
+      "text": "Marianne",
+      "startMs": 7880,
+      "endMs": 8546,
+      "durationMs": 666
+    }
+  ],
+  "audioDurationMs": 9696
+}

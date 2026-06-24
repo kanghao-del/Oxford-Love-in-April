@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_3890a5dd9e56a9b7",
+  "fingerprint": "3890a5dd9e56a9b725c04e65f04391351fdf4082aee1e884fd3f8739814ee4ee",
+  "text": "Both, then. I want music, and afterwards I want a piece of Oxford no one else is using.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7282,
+  "words": [
+    {
+      "text": "Both",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "then",
+      "startMs": 661,
+      "endMs": 933,
+      "durationMs": 272
+    },
+    {
+      "text": "I",
+      "startMs": 2024,
+      "endMs": 2051,
+      "durationMs": 27
+    },
+    {
+      "text": "want",
+      "startMs": 2174,
+      "endMs": 2432,
+      "durationMs": 258
+    },
+    {
+      "text": "music",
+      "startMs": 2473,
+      "endMs": 2921,
+      "durationMs": 448
+    },
+    {
+      "text": "and",
+      "startMs": 3139,
+      "endMs": 3574,
+      "durationMs": 435
+    },
+    {
+      "text": "afterwards",
+      "startMs": 3614,
+      "endMs": 4239,
+      "durationMs": 625
+    },
+    {
+      "text": "I",
+      "startMs": 4293,
+      "endMs": 4415,
+      "durationMs": 122
+    },
+    {
+      "text": "want",
+      "startMs": 4511,
+      "endMs": 4715,
+      "durationMs": 204
+    },
+    {
+      "text": "a",
+      "startMs": 4728,
+      "endMs": 4796,
+      "durationMs": 68
+    },
+    {
+      "text": "piece",
+      "startMs": 4796,
+      "endMs": 5068,
+      "durationMs": 272
+    },
+    {
+      "text": "of",
+      "startMs": 5082,
+      "endMs": 5191,
+      "durationMs": 109
+    },
+    {
+      "text": "Oxford",
+      "startMs": 5258,
+      "endMs": 5679,
+      "durationMs": 421
+    },
+    {
+      "text": "no",
+      "startMs": 5747,
+      "endMs": 5951,
+      "durationMs": 204
+    },
+    {
+      "text": "one",
+      "startMs": 6019,
+      "endMs": 6236,
+      "durationMs": 217
+    },
+    {
+      "text": "else",
+      "startMs": 6291,
+      "endMs": 6576,
+      "durationMs": 285
+    },
+    {
+      "text": "is",
+      "startMs": 6630,
+      "endMs": 6820,
+      "durationMs": 190
+    },
+    {
+      "text": "using",
+      "startMs": 6834,
+      "endMs": 7282,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 8352
+}

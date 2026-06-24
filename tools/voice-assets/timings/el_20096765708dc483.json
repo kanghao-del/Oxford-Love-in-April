@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_20096765708dc483",
+  "fingerprint": "20096765708dc4839bc4ed39d7920b3633552c635876c322129cc45c9829be75",
+  "text": "Come on—the city is prettier before your socks surrender.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3555,
+  "words": [
+    {
+      "text": "Come",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "on",
+      "startMs": 362,
+      "endMs": 525,
+      "durationMs": 163
+    },
+    {
+      "text": "the",
+      "startMs": 797,
+      "endMs": 946,
+      "durationMs": 149
+    },
+    {
+      "text": "city",
+      "startMs": 960,
+      "endMs": 1313,
+      "durationMs": 353
+    },
+    {
+      "text": "is",
+      "startMs": 1409,
+      "endMs": 1477,
+      "durationMs": 68
+    },
+    {
+      "text": "prettier",
+      "startMs": 1490,
+      "endMs": 1966,
+      "durationMs": 476
+    },
+    {
+      "text": "before",
+      "startMs": 2074,
+      "endMs": 2522,
+      "durationMs": 448
+    },
+    {
+      "text": "your",
+      "startMs": 2536,
+      "endMs": 2645,
+      "durationMs": 109
+    },
+    {
+      "text": "socks",
+      "startMs": 2699,
+      "endMs": 2998,
+      "durationMs": 299
+    },
+    {
+      "text": "surrender",
+      "startMs": 3039,
+      "endMs": 3555,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 4608
+}

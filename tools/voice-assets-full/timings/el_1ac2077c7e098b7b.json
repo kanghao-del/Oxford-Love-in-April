@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1ac2077c7e098b7b",
+  "fingerprint": "1ac2077c7e098b7b45747c8f4df2cb4cdcaf3092010cb2708977e36fd7a84f2a",
+  "text": "to check that something is true or accurate",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2699,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "check",
+      "startMs": 213,
+      "endMs": 525,
+      "durationMs": 312
+    },
+    {
+      "text": "that",
+      "startMs": 593,
+      "endMs": 742,
+      "durationMs": 149
+    },
+    {
+      "text": "something",
+      "startMs": 797,
+      "endMs": 1232,
+      "durationMs": 435
+    },
+    {
+      "text": "is",
+      "startMs": 1300,
+      "endMs": 1395,
+      "durationMs": 95
+    },
+    {
+      "text": "true",
+      "startMs": 1409,
+      "endMs": 1803,
+      "durationMs": 394
+    },
+    {
+      "text": "or",
+      "startMs": 1939,
+      "endMs": 2088,
+      "durationMs": 149
+    },
+    {
+      "text": "accurate",
+      "startMs": 2142,
+      "endMs": 2699,
+      "durationMs": 557
+    }
+  ],
+  "audioDurationMs": 3888
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_89d043cdb441a808",
+  "fingerprint": "89d043cdb441a8082ef95b1675c5f361d5e09d2fda2b758f92f91ad74d6b4f86",
+  "text": "Backup sounds less intrusive than curiosity, so yes. I accept your diplomatic wording.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7201,
+  "words": [
+    {
+      "text": "Backup",
+      "startMs": 104,
+      "endMs": 512,
+      "durationMs": 408
+    },
+    {
+      "text": "sounds",
+      "startMs": 580,
+      "endMs": 1028,
+      "durationMs": 448
+    },
+    {
+      "text": "less",
+      "startMs": 1096,
+      "endMs": 1327,
+      "durationMs": 231
+    },
+    {
+      "text": "intrusive",
+      "startMs": 1327,
+      "endMs": 1966,
+      "durationMs": 639
+    },
+    {
+      "text": "than",
+      "startMs": 1993,
+      "endMs": 2142,
+      "durationMs": 149
+    },
+    {
+      "text": "curiosity",
+      "startMs": 2170,
+      "endMs": 2931,
+      "durationMs": 761
+    },
+    {
+      "text": "so",
+      "startMs": 3148,
+      "endMs": 3569,
+      "durationMs": 421
+    },
+    {
+      "text": "yes",
+      "startMs": 3637,
+      "endMs": 3963,
+      "durationMs": 326
+    },
+    {
+      "text": "I",
+      "startMs": 5163,
+      "endMs": 5190,
+      "durationMs": 27
+    },
+    {
+      "text": "accept",
+      "startMs": 5353,
+      "endMs": 5788,
+      "durationMs": 435
+    },
+    {
+      "text": "your",
+      "startMs": 5829,
+      "endMs": 5965,
+      "durationMs": 136
+    },
+    {
+      "text": "diplomatic",
+      "startMs": 6005,
+      "endMs": 6725,
+      "durationMs": 720
+    },
+    {
+      "text": "wording",
+      "startMs": 6766,
+      "endMs": 7201,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 8304
+}

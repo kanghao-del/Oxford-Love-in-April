@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ee12139ad6aca04a",
+  "fingerprint": "ee12139ad6aca04a068e9ab97860fadf94abd0dbfe5dd906ea22f2834345abd9",
+  "text": "Tomorrow, we look for the forgotten letter. Tonight, I’ll show you the least intimidating pub in Oxford.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7487,
+  "words": [
+    {
+      "text": "Tomorrow",
+      "startMs": 104,
+      "endMs": 607,
+      "durationMs": 503
+    },
+    {
+      "text": "we",
+      "startMs": 852,
+      "endMs": 1042,
+      "durationMs": 190
+    },
+    {
+      "text": "look",
+      "startMs": 1083,
+      "endMs": 1273,
+      "durationMs": 190
+    },
+    {
+      "text": "for",
+      "startMs": 1286,
+      "endMs": 1408,
+      "durationMs": 122
+    },
+    {
+      "text": "the",
+      "startMs": 1409,
+      "endMs": 1504,
+      "durationMs": 95
+    },
+    {
+      "text": "forgotten",
+      "startMs": 1517,
+      "endMs": 1965,
+      "durationMs": 448
+    },
+    {
+      "text": "letter",
+      "startMs": 2007,
+      "endMs": 2347,
+      "durationMs": 340
+    },
+    {
+      "text": "Tonight",
+      "startMs": 3424,
+      "endMs": 3872,
+      "durationMs": 448
+    },
+    {
+      "text": "I’ll",
+      "startMs": 4416,
+      "endMs": 4674,
+      "durationMs": 258
+    },
+    {
+      "text": "show",
+      "startMs": 4701,
+      "endMs": 4918,
+      "durationMs": 217
+    },
+    {
+      "text": "you",
+      "startMs": 4986,
+      "endMs": 5122,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 5149,
+      "endMs": 5231,
+      "durationMs": 82
+    },
+    {
+      "text": "least",
+      "startMs": 5245,
+      "endMs": 5517,
+      "durationMs": 272
+    },
+    {
+      "text": "intimidating",
+      "startMs": 5557,
+      "endMs": 6345,
+      "durationMs": 788
+    },
+    {
+      "text": "pub",
+      "startMs": 6413,
+      "endMs": 6698,
+      "durationMs": 285
+    },
+    {
+      "text": "in",
+      "startMs": 6780,
+      "endMs": 6929,
+      "durationMs": 149
+    },
+    {
+      "text": "Oxford",
+      "startMs": 6984,
+      "endMs": 7487,
+      "durationMs": 503
+    }
+  ],
+  "audioDurationMs": 8544
+}

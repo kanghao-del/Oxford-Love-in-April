@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a5509096a6f7f482",
+  "fingerprint": "a5509096a6f7f482c7006c7195affba42f11687e9ca254d2d28890d9adc6aac3",
+  "text": "That may be the kindest thing anyone has said to me all year.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3624,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "may",
+      "startMs": 362,
+      "endMs": 511,
+      "durationMs": 149
+    },
+    {
+      "text": "be",
+      "startMs": 593,
+      "endMs": 702,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 757,
+      "endMs": 852,
+      "durationMs": 95
+    },
+    {
+      "text": "kindest",
+      "startMs": 865,
+      "endMs": 1341,
+      "durationMs": 476
+    },
+    {
+      "text": "thing",
+      "startMs": 1354,
+      "endMs": 1544,
+      "durationMs": 190
+    },
+    {
+      "text": "anyone",
+      "startMs": 1640,
+      "endMs": 2102,
+      "durationMs": 462
+    },
+    {
+      "text": "has",
+      "startMs": 2183,
+      "endMs": 2400,
+      "durationMs": 217
+    },
+    {
+      "text": "said",
+      "startMs": 2428,
+      "endMs": 2700,
+      "durationMs": 272
+    },
+    {
+      "text": "to",
+      "startMs": 2713,
+      "endMs": 2876,
+      "durationMs": 163
+    },
+    {
+      "text": "me",
+      "startMs": 2876,
+      "endMs": 2985,
+      "durationMs": 109
+    },
+    {
+      "text": "all",
+      "startMs": 3053,
+      "endMs": 3338,
+      "durationMs": 285
+    },
+    {
+      "text": "year",
+      "startMs": 3352,
+      "endMs": 3624,
+      "durationMs": 272
+    }
+  ],
+  "audioDurationMs": 4920
+}

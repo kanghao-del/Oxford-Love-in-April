@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_d816a231b9e4d485",
+  "fingerprint": "d816a231b9e4d485c19b3d21186bc98b331270ab9238f688a04c5ef7262b4896",
+  "text": "Good. A beautiful argument collapses if the evidence leads to a broken page.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5883,
+  "words": [
+    {
+      "text": "Good",
+      "startMs": 104,
+      "endMs": 376,
+      "durationMs": 272
+    },
+    {
+      "text": "A",
+      "startMs": 1495,
+      "endMs": 1509,
+      "durationMs": 14
+    },
+    {
+      "text": "beautiful",
+      "startMs": 1576,
+      "endMs": 2092,
+      "durationMs": 516
+    },
+    {
+      "text": "argument",
+      "startMs": 2133,
+      "endMs": 2663,
+      "durationMs": 530
+    },
+    {
+      "text": "collapses",
+      "startMs": 2717,
+      "endMs": 3342,
+      "durationMs": 625
+    },
+    {
+      "text": "if",
+      "startMs": 3533,
+      "endMs": 3750,
+      "durationMs": 217
+    },
+    {
+      "text": "the",
+      "startMs": 3750,
+      "endMs": 3859,
+      "durationMs": 109
+    },
+    {
+      "text": "evidence",
+      "startMs": 3940,
+      "endMs": 4375,
+      "durationMs": 435
+    },
+    {
+      "text": "leads",
+      "startMs": 4457,
+      "endMs": 4797,
+      "durationMs": 340
+    },
+    {
+      "text": "to",
+      "startMs": 4851,
+      "endMs": 4987,
+      "durationMs": 136
+    },
+    {
+      "text": "a",
+      "startMs": 5041,
+      "endMs": 5068,
+      "durationMs": 27
+    },
+    {
+      "text": "broken",
+      "startMs": 5068,
+      "endMs": 5462,
+      "durationMs": 394
+    },
+    {
+      "text": "page",
+      "startMs": 5516,
+      "endMs": 5883,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 7080
+}

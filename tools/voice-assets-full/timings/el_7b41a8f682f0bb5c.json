@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7b41a8f682f0bb5c",
+  "fingerprint": "7b41a8f682f0bb5cc8e59bd0e79524c04e5f84931382b55668c2559470cac195",
+  "text": "Fair notice, clear limit, documented request. That is defensible.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5938,
+  "words": [
+    {
+      "text": "Fair",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "notice",
+      "startMs": 362,
+      "endMs": 838,
+      "durationMs": 476
+    },
+    {
+      "text": "clear",
+      "startMs": 1151,
+      "endMs": 1586,
+      "durationMs": 435
+    },
+    {
+      "text": "limit",
+      "startMs": 1667,
+      "endMs": 1993,
+      "durationMs": 326
+    },
+    {
+      "text": "documented",
+      "startMs": 2265,
+      "endMs": 3080,
+      "durationMs": 815
+    },
+    {
+      "text": "request",
+      "startMs": 3107,
+      "endMs": 3691,
+      "durationMs": 584
+    },
+    {
+      "text": "That",
+      "startMs": 4728,
+      "endMs": 4959,
+      "durationMs": 231
+    },
+    {
+      "text": "is",
+      "startMs": 5000,
+      "endMs": 5163,
+      "durationMs": 163
+    },
+    {
+      "text": "defensible",
+      "startMs": 5177,
+      "endMs": 5938,
+      "durationMs": 761
+    }
+  ],
+  "audioDurationMs": 7008
+}

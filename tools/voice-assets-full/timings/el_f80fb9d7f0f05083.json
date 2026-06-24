@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f80fb9d7f0f05083",
+  "fingerprint": "f80fb9d7f0f050831ff8aadb4cf7e045f114b26f01ea46ca005d6d09adc0afd8",
+  "text": "That sounds like her. She can belong everywhere in a room and nowhere once she leaves it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6359,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 349,
+      "durationMs": 245
+    },
+    {
+      "text": "sounds",
+      "startMs": 403,
+      "endMs": 824,
+      "durationMs": 421
+    },
+    {
+      "text": "like",
+      "startMs": 852,
+      "endMs": 1110,
+      "durationMs": 258
+    },
+    {
+      "text": "her",
+      "startMs": 1164,
+      "endMs": 1341,
+      "durationMs": 177
+    },
+    {
+      "text": "She",
+      "startMs": 2486,
+      "endMs": 2635,
+      "durationMs": 149
+    },
+    {
+      "text": "can",
+      "startMs": 2690,
+      "endMs": 2826,
+      "durationMs": 136
+    },
+    {
+      "text": "belong",
+      "startMs": 2867,
+      "endMs": 3193,
+      "durationMs": 326
+    },
+    {
+      "text": "everywhere",
+      "startMs": 3302,
+      "endMs": 3873,
+      "durationMs": 571
+    },
+    {
+      "text": "in",
+      "startMs": 3954,
+      "endMs": 4076,
+      "durationMs": 122
+    },
+    {
+      "text": "a",
+      "startMs": 4117,
+      "endMs": 4171,
+      "durationMs": 54
+    },
+    {
+      "text": "room",
+      "startMs": 4198,
+      "endMs": 4510,
+      "durationMs": 312
+    },
+    {
+      "text": "and",
+      "startMs": 4620,
+      "endMs": 4769,
+      "durationMs": 149
+    },
+    {
+      "text": "nowhere",
+      "startMs": 4796,
+      "endMs": 5190,
+      "durationMs": 394
+    },
+    {
+      "text": "once",
+      "startMs": 5245,
+      "endMs": 5557,
+      "durationMs": 312
+    },
+    {
+      "text": "she",
+      "startMs": 5625,
+      "endMs": 5815,
+      "durationMs": 190
+    },
+    {
+      "text": "leaves",
+      "startMs": 5870,
+      "endMs": 6128,
+      "durationMs": 258
+    },
+    {
+      "text": "it",
+      "startMs": 6155,
+      "endMs": 6359,
+      "durationMs": 204
+    }
+  ],
+  "audioDurationMs": 7512
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_53c240a597715774",
+  "fingerprint": "53c240a59771577424275a28c2e987f3eb91c429b95f71d4c3caccd8b811149c",
+  "text": "the removal of sensitive text before publication",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3202,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "removal",
+      "startMs": 227,
+      "endMs": 689,
+      "durationMs": 462
+    },
+    {
+      "text": "of",
+      "startMs": 716,
+      "endMs": 798,
+      "durationMs": 82
+    },
+    {
+      "text": "sensitive",
+      "startMs": 838,
+      "endMs": 1436,
+      "durationMs": 598
+    },
+    {
+      "text": "text",
+      "startMs": 1517,
+      "endMs": 1911,
+      "durationMs": 394
+    },
+    {
+      "text": "before",
+      "startMs": 2047,
+      "endMs": 2400,
+      "durationMs": 353
+    },
+    {
+      "text": "publication",
+      "startMs": 2414,
+      "endMs": 3202,
+      "durationMs": 788
+    }
+  ],
+  "audioDurationMs": 4296
+}

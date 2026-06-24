@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_aa1b4c231ec35f39",
+  "fingerprint": "aa1b4c231ec35f39de438689b0639eee62a940d3100d74de29a2b4e2c3a7228d",
+  "text": "a strong negative reaction to a change or event",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3583,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "strong",
+      "startMs": 199,
+      "endMs": 579,
+      "durationMs": 380
+    },
+    {
+      "text": "negative",
+      "startMs": 648,
+      "endMs": 1164,
+      "durationMs": 516
+    },
+    {
+      "text": "reaction",
+      "startMs": 1191,
+      "endMs": 1789,
+      "durationMs": 598
+    },
+    {
+      "text": "to",
+      "startMs": 1911,
+      "endMs": 2101,
+      "durationMs": 190
+    },
+    {
+      "text": "a",
+      "startMs": 2156,
+      "endMs": 2197,
+      "durationMs": 41
+    },
+    {
+      "text": "change",
+      "startMs": 2210,
+      "endMs": 2726,
+      "durationMs": 516
+    },
+    {
+      "text": "or",
+      "startMs": 2862,
+      "endMs": 3066,
+      "durationMs": 204
+    },
+    {
+      "text": "event",
+      "startMs": 3189,
+      "endMs": 3583,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 4704
+}

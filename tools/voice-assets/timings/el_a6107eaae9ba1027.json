@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a6107eaae9ba1027",
+  "fingerprint": "a6107eaae9ba1027301f3a7e783059124b22d70b46d56bd985a52cc1da040359",
+  "text": "He has monetised emotional damage with alarming efficiency.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3732,
+  "words": [
+    {
+      "text": "He",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "has",
+      "startMs": 267,
+      "endMs": 403,
+      "durationMs": 136
+    },
+    {
+      "text": "monetised",
+      "startMs": 430,
+      "endMs": 1123,
+      "durationMs": 693
+    },
+    {
+      "text": "emotional",
+      "startMs": 1178,
+      "endMs": 1803,
+      "durationMs": 625
+    },
+    {
+      "text": "damage",
+      "startMs": 1803,
+      "endMs": 2224,
+      "durationMs": 421
+    },
+    {
+      "text": "with",
+      "startMs": 2373,
+      "endMs": 2536,
+      "durationMs": 163
+    },
+    {
+      "text": "alarming",
+      "startMs": 2577,
+      "endMs": 3053,
+      "durationMs": 476
+    },
+    {
+      "text": "efficiency",
+      "startMs": 3107,
+      "endMs": 3732,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 4776
+}

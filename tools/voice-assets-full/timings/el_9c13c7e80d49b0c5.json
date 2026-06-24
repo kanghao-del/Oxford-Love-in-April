@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9c13c7e80d49b0c5",
+  "fingerprint": "9c13c7e80d49b0c56161622b1b0bcd44ddda82715e7e887b70bc43de82331b82",
+  "text": "I know. I just hate how ordinary that answer is.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4388,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "know",
+      "startMs": 267,
+      "endMs": 498,
+      "durationMs": 231
+    },
+    {
+      "text": "I",
+      "startMs": 1712,
+      "endMs": 1739,
+      "durationMs": 27
+    },
+    {
+      "text": "just",
+      "startMs": 1875,
+      "endMs": 2133,
+      "durationMs": 258
+    },
+    {
+      "text": "hate",
+      "startMs": 2201,
+      "endMs": 2500,
+      "durationMs": 299
+    },
+    {
+      "text": "how",
+      "startMs": 2554,
+      "endMs": 2744,
+      "durationMs": 190
+    },
+    {
+      "text": "ordinary",
+      "startMs": 2840,
+      "endMs": 3383,
+      "durationMs": 543
+    },
+    {
+      "text": "that",
+      "startMs": 3492,
+      "endMs": 3628,
+      "durationMs": 136
+    },
+    {
+      "text": "answer",
+      "startMs": 3682,
+      "endMs": 4117,
+      "durationMs": 435
+    },
+    {
+      "text": "is",
+      "startMs": 4171,
+      "endMs": 4388,
+      "durationMs": 217
+    }
+  ],
+  "audioDurationMs": 5520
+}

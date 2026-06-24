@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8e0be05fa0789657",
+  "fingerprint": "8e0be05fa0789657576582f7503b321669246157ff271e4dcbf31184ef995398",
+  "text": "My mother. She never mentioned a protest, or a letter, or why she left Oxford without graduating.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7717,
+  "words": [
+    {
+      "text": "My",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "mother",
+      "startMs": 362,
+      "endMs": 715,
+      "durationMs": 353
+    },
+    {
+      "text": "She",
+      "startMs": 1834,
+      "endMs": 1997,
+      "durationMs": 163
+    },
+    {
+      "text": "never",
+      "startMs": 2052,
+      "endMs": 2324,
+      "durationMs": 272
+    },
+    {
+      "text": "mentioned",
+      "startMs": 2337,
+      "endMs": 2758,
+      "durationMs": 421
+    },
+    {
+      "text": "a",
+      "startMs": 2785,
+      "endMs": 2826,
+      "durationMs": 41
+    },
+    {
+      "text": "protest",
+      "startMs": 2826,
+      "endMs": 3465,
+      "durationMs": 639
+    },
+    {
+      "text": "or",
+      "startMs": 3723,
+      "endMs": 4008,
+      "durationMs": 285
+    },
+    {
+      "text": "a",
+      "startMs": 4090,
+      "endMs": 4104,
+      "durationMs": 14
+    },
+    {
+      "text": "letter",
+      "startMs": 4144,
+      "endMs": 4524,
+      "durationMs": 380
+    },
+    {
+      "text": "or",
+      "startMs": 4918,
+      "endMs": 5149,
+      "durationMs": 231
+    },
+    {
+      "text": "why",
+      "startMs": 5204,
+      "endMs": 5408,
+      "durationMs": 204
+    },
+    {
+      "text": "she",
+      "startMs": 5516,
+      "endMs": 5665,
+      "durationMs": 149
+    },
+    {
+      "text": "left",
+      "startMs": 5720,
+      "endMs": 5951,
+      "durationMs": 231
+    },
+    {
+      "text": "Oxford",
+      "startMs": 6005,
+      "endMs": 6535,
+      "durationMs": 530
+    },
+    {
+      "text": "without",
+      "startMs": 6590,
+      "endMs": 6943,
+      "durationMs": 353
+    },
+    {
+      "text": "graduating",
+      "startMs": 6997,
+      "endMs": 7717,
+      "durationMs": 720
+    }
+  ],
+  "audioDurationMs": 8784
+}

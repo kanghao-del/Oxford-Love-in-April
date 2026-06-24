@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_51ebf965f5215b96",
+  "fingerprint": "51ebf965f5215b96ee93bf6feddf15343514fc1253936c0b96c83f54014248f2",
+  "text": "to provide evidence proving that something is true",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2944,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "provide",
+      "startMs": 213,
+      "endMs": 675,
+      "durationMs": 462
+    },
+    {
+      "text": "evidence",
+      "startMs": 729,
+      "endMs": 1205,
+      "durationMs": 476
+    },
+    {
+      "text": "proving",
+      "startMs": 1273,
+      "endMs": 1694,
+      "durationMs": 421
+    },
+    {
+      "text": "that",
+      "startMs": 1748,
+      "endMs": 1938,
+      "durationMs": 190
+    },
+    {
+      "text": "something",
+      "startMs": 1979,
+      "endMs": 2414,
+      "durationMs": 435
+    },
+    {
+      "text": "is",
+      "startMs": 2482,
+      "endMs": 2564,
+      "durationMs": 82
+    },
+    {
+      "text": "true",
+      "startMs": 2577,
+      "endMs": 2944,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 4080
+}

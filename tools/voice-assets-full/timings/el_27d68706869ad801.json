@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_27d68706869ad801",
+  "fingerprint": "27d68706869ad801c381648030fee4a0533cd55bb7c00995edf72b1d4a2c3be7",
+  "text": "Then stay. We’ll make a life from honest sentences, late tea, and the courage to revise.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6739,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "stay",
+      "startMs": 471,
+      "endMs": 811,
+      "durationMs": 340
+    },
+    {
+      "text": "We’ll",
+      "startMs": 2038,
+      "endMs": 2215,
+      "durationMs": 177
+    },
+    {
+      "text": "make",
+      "startMs": 2228,
+      "endMs": 2459,
+      "durationMs": 231
+    },
+    {
+      "text": "a",
+      "startMs": 2486,
+      "endMs": 2540,
+      "durationMs": 54
+    },
+    {
+      "text": "life",
+      "startMs": 2568,
+      "endMs": 2880,
+      "durationMs": 312
+    },
+    {
+      "text": "from",
+      "startMs": 2921,
+      "endMs": 3070,
+      "durationMs": 149
+    },
+    {
+      "text": "honest",
+      "startMs": 3139,
+      "endMs": 3438,
+      "durationMs": 299
+    },
+    {
+      "text": "sentences",
+      "startMs": 3451,
+      "endMs": 4130,
+      "durationMs": 679
+    },
+    {
+      "text": "late",
+      "startMs": 4511,
+      "endMs": 4783,
+      "durationMs": 272
+    },
+    {
+      "text": "tea",
+      "startMs": 4783,
+      "endMs": 5028,
+      "durationMs": 245
+    },
+    {
+      "text": "and",
+      "startMs": 5299,
+      "endMs": 5516,
+      "durationMs": 217
+    },
+    {
+      "text": "the",
+      "startMs": 5516,
+      "endMs": 5625,
+      "durationMs": 109
+    },
+    {
+      "text": "courage",
+      "startMs": 5625,
+      "endMs": 6033,
+      "durationMs": 408
+    },
+    {
+      "text": "to",
+      "startMs": 6101,
+      "endMs": 6223,
+      "durationMs": 122
+    },
+    {
+      "text": "revise",
+      "startMs": 6223,
+      "endMs": 6739,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 7872
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c79b935d28a7ef42",
+  "fingerprint": "c79b935d28a7ef42307420645eea55b9826218e8571867c90d7c95d47b4fa4c5",
+  "text": "Yes: state what the records show, state what they don’t, and let the gap remain visible.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6218,
+  "words": [
+    {
+      "text": "Yes",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "state",
+      "startMs": 906,
+      "endMs": 1477,
+      "durationMs": 571
+    },
+    {
+      "text": "what",
+      "startMs": 1517,
+      "endMs": 1694,
+      "durationMs": 177
+    },
+    {
+      "text": "the",
+      "startMs": 1694,
+      "endMs": 1803,
+      "durationMs": 109
+    },
+    {
+      "text": "records",
+      "startMs": 1830,
+      "endMs": 2278,
+      "durationMs": 448
+    },
+    {
+      "text": "show",
+      "startMs": 2333,
+      "endMs": 2591,
+      "durationMs": 258
+    },
+    {
+      "text": "state",
+      "startMs": 2890,
+      "endMs": 3447,
+      "durationMs": 557
+    },
+    {
+      "text": "what",
+      "startMs": 3474,
+      "endMs": 3610,
+      "durationMs": 136
+    },
+    {
+      "text": "they",
+      "startMs": 3610,
+      "endMs": 3732,
+      "durationMs": 122
+    },
+    {
+      "text": "don’t",
+      "startMs": 3786,
+      "endMs": 4139,
+      "durationMs": 353
+    },
+    {
+      "text": "and",
+      "startMs": 4561,
+      "endMs": 4710,
+      "durationMs": 149
+    },
+    {
+      "text": "let",
+      "startMs": 4751,
+      "endMs": 4941,
+      "durationMs": 190
+    },
+    {
+      "text": "the",
+      "startMs": 4955,
+      "endMs": 5077,
+      "durationMs": 122
+    },
+    {
+      "text": "gap",
+      "startMs": 5091,
+      "endMs": 5349,
+      "durationMs": 258
+    },
+    {
+      "text": "remain",
+      "startMs": 5403,
+      "endMs": 5729,
+      "durationMs": 326
+    },
+    {
+      "text": "visible",
+      "startMs": 5770,
+      "endMs": 6218,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 7272
+}

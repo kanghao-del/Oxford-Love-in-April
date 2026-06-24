@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a26806d36a5b928a",
+  "fingerprint": "a26806d36a5b928a7f7f6f0e05557500021019ea1567006b83ac97d6ef050d85",
+  "text": "Starting close to the ground. Sensible—the national papers often flatten a place into a symbol.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7351,
+  "words": [
+    {
+      "text": "Starting close",
+      "startMs": 104,
+      "endMs": 1069,
+      "durationMs": 965
+    },
+    {
+      "text": "to",
+      "startMs": 1096,
+      "endMs": 1245,
+      "durationMs": 149
+    },
+    {
+      "text": "the",
+      "startMs": 1246,
+      "endMs": 1341,
+      "durationMs": 95
+    },
+    {
+      "text": "ground",
+      "startMs": 1354,
+      "endMs": 1830,
+      "durationMs": 476
+    },
+    {
+      "text": "Sensible",
+      "startMs": 2935,
+      "endMs": 3601,
+      "durationMs": 666
+    },
+    {
+      "text": "the",
+      "startMs": 3818,
+      "endMs": 3995,
+      "durationMs": 177
+    },
+    {
+      "text": "national",
+      "startMs": 4008,
+      "endMs": 4497,
+      "durationMs": 489
+    },
+    {
+      "text": "papers",
+      "startMs": 4497,
+      "endMs": 4945,
+      "durationMs": 448
+    },
+    {
+      "text": "often",
+      "startMs": 4986,
+      "endMs": 5407,
+      "durationMs": 421
+    },
+    {
+      "text": "flatten",
+      "startMs": 5462,
+      "endMs": 5924,
+      "durationMs": 462
+    },
+    {
+      "text": "a",
+      "startMs": 5978,
+      "endMs": 6046,
+      "durationMs": 68
+    },
+    {
+      "text": "place",
+      "startMs": 6060,
+      "endMs": 6413,
+      "durationMs": 353
+    },
+    {
+      "text": "into",
+      "startMs": 6427,
+      "endMs": 6780,
+      "durationMs": 353
+    },
+    {
+      "text": "a",
+      "startMs": 6834,
+      "endMs": 6861,
+      "durationMs": 27
+    },
+    {
+      "text": "symbol",
+      "startMs": 6889,
+      "endMs": 7351,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 8376
+}

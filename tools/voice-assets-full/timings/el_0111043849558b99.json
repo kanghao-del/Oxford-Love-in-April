@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0111043849558b99",
+  "fingerprint": "0111043849558b99dd2bc7592fe7c92b3a64432a166811d44d613c582e4198f4",
+  "text": "reconciliation",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1205,
+  "words": [
+    {
+      "text": "reconciliation",
+      "startMs": 104,
+      "endMs": 1205,
+      "durationMs": 1101
+    }
+  ],
+  "audioDurationMs": 2352
+}

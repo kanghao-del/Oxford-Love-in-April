@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c5bc52611ef37a74",
+  "fingerprint": "c5bc52611ef37a74f3dd9953d2d9e215fe3dd6278171c1c5b423ffcbdf4597c6",
+  "text": "scrutiny",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 811,
+  "words": [
+    {
+      "text": "scrutiny",
+      "startMs": 104,
+      "endMs": 811,
+      "durationMs": 707
+    }
+  ],
+  "audioDurationMs": 1920
+}

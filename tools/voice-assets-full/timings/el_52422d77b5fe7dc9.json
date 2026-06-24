@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_52422d77b5fe7dc9",
+  "fingerprint": "52422d77b5fe7dc9ddb99c0c855a6c7eb6e75517f444c8a88fc28d52c3841137",
+  "text": "I borrowed this dress from Maya. She says investigative triumph requires green silk.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6603,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "borrowed",
+      "startMs": 267,
+      "endMs": 715,
+      "durationMs": 448
+    },
+    {
+      "text": "this",
+      "startMs": 757,
+      "endMs": 906,
+      "durationMs": 149
+    },
+    {
+      "text": "dress",
+      "startMs": 920,
+      "endMs": 1273,
+      "durationMs": 353
+    },
+    {
+      "text": "from",
+      "startMs": 1341,
+      "endMs": 1531,
+      "durationMs": 190
+    },
+    {
+      "text": "Maya",
+      "startMs": 1558,
+      "endMs": 1911,
+      "durationMs": 353
+    },
+    {
+      "text": "She",
+      "startMs": 3057,
+      "endMs": 3234,
+      "durationMs": 177
+    },
+    {
+      "text": "says",
+      "startMs": 3302,
+      "endMs": 3533,
+      "durationMs": 231
+    },
+    {
+      "text": "investigative",
+      "startMs": 3533,
+      "endMs": 4403,
+      "durationMs": 870
+    },
+    {
+      "text": "triumph",
+      "startMs": 4511,
+      "endMs": 5082,
+      "durationMs": 571
+    },
+    {
+      "text": "requires",
+      "startMs": 5190,
+      "endMs": 5801,
+      "durationMs": 611
+    },
+    {
+      "text": "green",
+      "startMs": 5829,
+      "endMs": 6141,
+      "durationMs": 312
+    },
+    {
+      "text": "silk",
+      "startMs": 6209,
+      "endMs": 6603,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 7704
+}

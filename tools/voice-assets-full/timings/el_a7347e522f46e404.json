@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a7347e522f46e404",
+  "fingerprint": "a7347e522f46e4041744e6ea3a12954d651883e0756546c37c0e71106ceba591",
+  "text": "Sensibly evasive. I’m beginning to see how you survive deadlines.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5285,
+  "words": [
+    {
+      "text": "Sensibly",
+      "startMs": 104,
+      "endMs": 743,
+      "durationMs": 639
+    },
+    {
+      "text": "evasive",
+      "startMs": 838,
+      "endMs": 1449,
+      "durationMs": 611
+    },
+    {
+      "text": "I’m",
+      "startMs": 2514,
+      "endMs": 2677,
+      "durationMs": 163
+    },
+    {
+      "text": "beginning",
+      "startMs": 2717,
+      "endMs": 3111,
+      "durationMs": 394
+    },
+    {
+      "text": "to",
+      "startMs": 3152,
+      "endMs": 3301,
+      "durationMs": 149
+    },
+    {
+      "text": "see",
+      "startMs": 3302,
+      "endMs": 3506,
+      "durationMs": 204
+    },
+    {
+      "text": "how",
+      "startMs": 3601,
+      "endMs": 3778,
+      "durationMs": 177
+    },
+    {
+      "text": "you",
+      "startMs": 3886,
+      "endMs": 4049,
+      "durationMs": 163
+    },
+    {
+      "text": "survive",
+      "startMs": 4076,
+      "endMs": 4538,
+      "durationMs": 462
+    },
+    {
+      "text": "deadlines",
+      "startMs": 4592,
+      "endMs": 5285,
+      "durationMs": 693
+    }
+  ],
+  "audioDurationMs": 6504
+}

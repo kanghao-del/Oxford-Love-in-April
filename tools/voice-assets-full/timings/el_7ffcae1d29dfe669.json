@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7ffcae1d29dfe669",
+  "fingerprint": "7ffcae1d29dfe669e7eec980ea6eb63253f7ecc4699218c6e09a29e3127ac890",
+  "text": "Lighter, sadder, and strangely hungry. Apparently emotional repair requires toast.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6956,
+  "words": [
+    {
+      "text": "Lighter",
+      "startMs": 104,
+      "endMs": 580,
+      "durationMs": 476
+    },
+    {
+      "text": "sadder",
+      "startMs": 811,
+      "endMs": 1368,
+      "durationMs": 557
+    },
+    {
+      "text": "and",
+      "startMs": 1545,
+      "endMs": 1776,
+      "durationMs": 231
+    },
+    {
+      "text": "strangely",
+      "startMs": 1843,
+      "endMs": 2400,
+      "durationMs": 557
+    },
+    {
+      "text": "hungry",
+      "startMs": 2455,
+      "endMs": 2890,
+      "durationMs": 435
+    },
+    {
+      "text": "Apparently",
+      "startMs": 3954,
+      "endMs": 4620,
+      "durationMs": 666
+    },
+    {
+      "text": "emotional",
+      "startMs": 4715,
+      "endMs": 5299,
+      "durationMs": 584
+    },
+    {
+      "text": "repair",
+      "startMs": 5299,
+      "endMs": 5707,
+      "durationMs": 408
+    },
+    {
+      "text": "requires",
+      "startMs": 5802,
+      "endMs": 6400,
+      "durationMs": 598
+    },
+    {
+      "text": "toast",
+      "startMs": 6467,
+      "endMs": 6956,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 8040
+}

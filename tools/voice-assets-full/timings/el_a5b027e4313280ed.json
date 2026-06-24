@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a5b027e4313280ed",
+  "fingerprint": "a5b027e4313280edd3e1fee330c2b45d9e61780c7dccab166781433f9e4c34dd",
+  "text": "Then we put both names on it, side by side. I’m done making courage look solitary.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6807,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "we",
+      "startMs": 362,
+      "endMs": 484,
+      "durationMs": 122
+    },
+    {
+      "text": "put",
+      "startMs": 539,
+      "endMs": 729,
+      "durationMs": 190
+    },
+    {
+      "text": "both",
+      "startMs": 797,
+      "endMs": 1069,
+      "durationMs": 272
+    },
+    {
+      "text": "names",
+      "startMs": 1151,
+      "endMs": 1491,
+      "durationMs": 340
+    },
+    {
+      "text": "on",
+      "startMs": 1504,
+      "endMs": 1653,
+      "durationMs": 149
+    },
+    {
+      "text": "it",
+      "startMs": 1694,
+      "endMs": 1843,
+      "durationMs": 149
+    },
+    {
+      "text": "side",
+      "startMs": 2102,
+      "endMs": 2645,
+      "durationMs": 543
+    },
+    {
+      "text": "by",
+      "startMs": 2699,
+      "endMs": 2821,
+      "durationMs": 122
+    },
+    {
+      "text": "side",
+      "startMs": 2917,
+      "endMs": 3311,
+      "durationMs": 394
+    },
+    {
+      "text": "I’m",
+      "startMs": 4429,
+      "endMs": 4592,
+      "durationMs": 163
+    },
+    {
+      "text": "done",
+      "startMs": 4647,
+      "endMs": 4919,
+      "durationMs": 272
+    },
+    {
+      "text": "making",
+      "startMs": 5000,
+      "endMs": 5421,
+      "durationMs": 421
+    },
+    {
+      "text": "courage",
+      "startMs": 5503,
+      "endMs": 5911,
+      "durationMs": 408
+    },
+    {
+      "text": "look",
+      "startMs": 5992,
+      "endMs": 6223,
+      "durationMs": 231
+    },
+    {
+      "text": "solitary",
+      "startMs": 6236,
+      "endMs": 6807,
+      "durationMs": 571
+    }
+  ],
+  "audioDurationMs": 7896
+}

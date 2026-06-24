@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8ce12982321c1bfb",
+  "fingerprint": "8ce12982321c1bfb6b53c481cb0208b01e2af55005bd23f0b9f6ae7dc5212b25",
+  "text": "My mother has called four times. I have spent years wanting this conversation and six minutes avoiding it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7650,
+  "words": [
+    {
+      "text": "My",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 335,
+      "endMs": 661,
+      "durationMs": 326
+    },
+    {
+      "text": "has",
+      "startMs": 702,
+      "endMs": 906,
+      "durationMs": 204
+    },
+    {
+      "text": "called",
+      "startMs": 933,
+      "endMs": 1313,
+      "durationMs": 380
+    },
+    {
+      "text": "four",
+      "startMs": 1368,
+      "endMs": 1585,
+      "durationMs": 217
+    },
+    {
+      "text": "times",
+      "startMs": 1612,
+      "endMs": 2128,
+      "durationMs": 516
+    },
+    {
+      "text": "I",
+      "startMs": 3302,
+      "endMs": 3329,
+      "durationMs": 27
+    },
+    {
+      "text": "have",
+      "startMs": 3465,
+      "endMs": 3587,
+      "durationMs": 122
+    },
+    {
+      "text": "spent",
+      "startMs": 3628,
+      "endMs": 3968,
+      "durationMs": 340
+    },
+    {
+      "text": "years",
+      "startMs": 3995,
+      "endMs": 4267,
+      "durationMs": 272
+    },
+    {
+      "text": "wanting",
+      "startMs": 4321,
+      "endMs": 4742,
+      "durationMs": 421
+    },
+    {
+      "text": "this",
+      "startMs": 4769,
+      "endMs": 4905,
+      "durationMs": 136
+    },
+    {
+      "text": "conversation",
+      "startMs": 4918,
+      "endMs": 5720,
+      "durationMs": 802
+    },
+    {
+      "text": "and",
+      "startMs": 5910,
+      "endMs": 6182,
+      "durationMs": 272
+    },
+    {
+      "text": "six",
+      "startMs": 6250,
+      "endMs": 6522,
+      "durationMs": 272
+    },
+    {
+      "text": "minutes",
+      "startMs": 6576,
+      "endMs": 6916,
+      "durationMs": 340
+    },
+    {
+      "text": "avoiding",
+      "startMs": 6970,
+      "endMs": 7459,
+      "durationMs": 489
+    },
+    {
+      "text": "it",
+      "startMs": 7514,
+      "endMs": 7650,
+      "durationMs": 136
+    }
+  ],
+  "audioDurationMs": 8808
+}

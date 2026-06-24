@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5f337b54c794843c",
+  "fingerprint": "5f337b54c794843cb3ae988c7ccf79f4e4a466bd11cb758b1df0cfbc1ee0e52a",
+  "text": "Then let me be equally precise: I love the person you are when no one is asking you to be brave.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6789,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "let",
+      "startMs": 390,
+      "endMs": 607,
+      "durationMs": 217
+    },
+    {
+      "text": "me",
+      "startMs": 661,
+      "endMs": 783,
+      "durationMs": 122
+    },
+    {
+      "text": "be",
+      "startMs": 824,
+      "endMs": 919,
+      "durationMs": 95
+    },
+    {
+      "text": "equally",
+      "startMs": 1015,
+      "endMs": 1450,
+      "durationMs": 435
+    },
+    {
+      "text": "precise",
+      "startMs": 1490,
+      "endMs": 2006,
+      "durationMs": 516
+    },
+    {
+      "text": "I",
+      "startMs": 2740,
+      "endMs": 2985,
+      "durationMs": 245
+    },
+    {
+      "text": "love",
+      "startMs": 3121,
+      "endMs": 3298,
+      "durationMs": 177
+    },
+    {
+      "text": "the",
+      "startMs": 3324,
+      "endMs": 3433,
+      "durationMs": 109
+    },
+    {
+      "text": "person",
+      "startMs": 3447,
+      "endMs": 3909,
+      "durationMs": 462
+    },
+    {
+      "text": "you",
+      "startMs": 3949,
+      "endMs": 4112,
+      "durationMs": 163
+    },
+    {
+      "text": "are",
+      "startMs": 4180,
+      "endMs": 4248,
+      "durationMs": 68
+    },
+    {
+      "text": "when",
+      "startMs": 4357,
+      "endMs": 4534,
+      "durationMs": 177
+    },
+    {
+      "text": "no",
+      "startMs": 4547,
+      "endMs": 4764,
+      "durationMs": 217
+    },
+    {
+      "text": "one",
+      "startMs": 4833,
+      "endMs": 5105,
+      "durationMs": 272
+    },
+    {
+      "text": "is",
+      "startMs": 5199,
+      "endMs": 5389,
+      "durationMs": 190
+    },
+    {
+      "text": "asking",
+      "startMs": 5403,
+      "endMs": 5946,
+      "durationMs": 543
+    },
+    {
+      "text": "you",
+      "startMs": 6001,
+      "endMs": 6137,
+      "durationMs": 136
+    },
+    {
+      "text": "to",
+      "startMs": 6164,
+      "endMs": 6259,
+      "durationMs": 95
+    },
+    {
+      "text": "be",
+      "startMs": 6259,
+      "endMs": 6368,
+      "durationMs": 109
+    },
+    {
+      "text": "brave",
+      "startMs": 6409,
+      "endMs": 6789,
+      "durationMs": 380
+    }
+  ],
+  "audioDurationMs": 7896
+}

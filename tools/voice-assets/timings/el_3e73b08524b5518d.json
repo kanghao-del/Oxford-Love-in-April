@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_3e73b08524b5518d",
+  "fingerprint": "3e73b08524b5518d4c4300a26942358a2d14f42e38f7370604598f8f9c4bdda7",
+  "text": "Good answer.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 866,
+  "words": [
+    {
+      "text": "Good",
+      "startMs": 104,
+      "endMs": 349,
+      "durationMs": 245
+    },
+    {
+      "text": "answer",
+      "startMs": 390,
+      "endMs": 866,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 1992
+}

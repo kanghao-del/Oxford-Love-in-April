@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2660fea262cb18ef",
+  "fingerprint": "2660fea262cb18ef3d03f627c44d07243e1d9647fa371af6e30689e9f368c919",
+  "text": "That question is the support. But yes—sit close, and remind me pauses are not failures.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7432,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "question",
+      "startMs": 335,
+      "endMs": 878,
+      "durationMs": 543
+    },
+    {
+      "text": "is",
+      "startMs": 974,
+      "endMs": 1137,
+      "durationMs": 163
+    },
+    {
+      "text": "the",
+      "startMs": 1151,
+      "endMs": 1300,
+      "durationMs": 149
+    },
+    {
+      "text": "support",
+      "startMs": 1300,
+      "endMs": 1776,
+      "durationMs": 476
+    },
+    {
+      "text": "But",
+      "startMs": 2962,
+      "endMs": 3098,
+      "durationMs": 136
+    },
+    {
+      "text": "yes",
+      "startMs": 3166,
+      "endMs": 3506,
+      "durationMs": 340
+    },
+    {
+      "text": "sit",
+      "startMs": 3886,
+      "endMs": 4321,
+      "durationMs": 435
+    },
+    {
+      "text": "close",
+      "startMs": 4375,
+      "endMs": 4755,
+      "durationMs": 380
+    },
+    {
+      "text": "and",
+      "startMs": 5014,
+      "endMs": 5286,
+      "durationMs": 272
+    },
+    {
+      "text": "remind",
+      "startMs": 5312,
+      "endMs": 5720,
+      "durationMs": 408
+    },
+    {
+      "text": "me",
+      "startMs": 5774,
+      "endMs": 5869,
+      "durationMs": 95
+    },
+    {
+      "text": "pauses",
+      "startMs": 5910,
+      "endMs": 6372,
+      "durationMs": 462
+    },
+    {
+      "text": "are",
+      "startMs": 6399,
+      "endMs": 6508,
+      "durationMs": 109
+    },
+    {
+      "text": "not",
+      "startMs": 6590,
+      "endMs": 6821,
+      "durationMs": 231
+    },
+    {
+      "text": "failures",
+      "startMs": 6889,
+      "endMs": 7432,
+      "durationMs": 543
+    }
+  ],
+  "audioDurationMs": 8568
+}

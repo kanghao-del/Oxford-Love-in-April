@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_85f73964e35b5384",
+  "fingerprint": "85f73964e35b53848102812045d028fe27d71cc9abc68fa7b3447994eb25529d",
+  "text": "contentious",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 811,
+  "words": [
+    {
+      "text": "contentious",
+      "startMs": 104,
+      "endMs": 811,
+      "durationMs": 707
+    }
+  ],
+  "audioDurationMs": 1992
+}

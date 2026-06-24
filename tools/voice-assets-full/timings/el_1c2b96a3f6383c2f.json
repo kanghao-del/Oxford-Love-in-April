@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1c2b96a3f6383c2f",
+  "fingerprint": "1c2b96a3f6383c2fbde071cd8351444b2dbb1b29ad01168ddd8126e097d6f72a",
+  "text": "the duty to explain decisions and accept responsibility",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3773,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "duty",
+      "startMs": 186,
+      "endMs": 634,
+      "durationMs": 448
+    },
+    {
+      "text": "to",
+      "startMs": 702,
+      "endMs": 811,
+      "durationMs": 109
+    },
+    {
+      "text": "explain",
+      "startMs": 865,
+      "endMs": 1354,
+      "durationMs": 489
+    },
+    {
+      "text": "decisions",
+      "startMs": 1368,
+      "endMs": 1979,
+      "durationMs": 611
+    },
+    {
+      "text": "and",
+      "startMs": 2047,
+      "endMs": 2305,
+      "durationMs": 258
+    },
+    {
+      "text": "accept",
+      "startMs": 2333,
+      "endMs": 2768,
+      "durationMs": 435
+    },
+    {
+      "text": "responsibility",
+      "startMs": 2808,
+      "endMs": 3773,
+      "durationMs": 965
+    }
+  ],
+  "audioDurationMs": 4824
+}

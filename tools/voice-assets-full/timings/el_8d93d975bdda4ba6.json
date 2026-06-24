@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8d93d975bdda4ba6",
+  "fingerprint": "8d93d975bdda4ba64590d9fe7c22fdcb4e3f796b17691038e60d5e83ece11e6c",
+  "text": "final, authoritative, or providing a clear answer",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3827,
+  "words": [
+    {
+      "text": "final",
+      "startMs": 104,
+      "endMs": 661,
+      "durationMs": 557
+    },
+    {
+      "text": "authoritative",
+      "startMs": 824,
+      "endMs": 1734,
+      "durationMs": 910
+    },
+    {
+      "text": "or",
+      "startMs": 1993,
+      "endMs": 2292,
+      "durationMs": 299
+    },
+    {
+      "text": "providing",
+      "startMs": 2346,
+      "endMs": 2876,
+      "durationMs": 530
+    },
+    {
+      "text": "a",
+      "startMs": 2930,
+      "endMs": 2971,
+      "durationMs": 41
+    },
+    {
+      "text": "clear",
+      "startMs": 2985,
+      "endMs": 3297,
+      "durationMs": 312
+    },
+    {
+      "text": "answer",
+      "startMs": 3365,
+      "endMs": 3827,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 4896
+}

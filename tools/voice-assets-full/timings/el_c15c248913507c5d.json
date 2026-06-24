@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c15c248913507c5d",
+  "fingerprint": "c15c248913507c5d07b3963fc9b995d9573c85851e161260203c2d53240de4b3",
+  "text": "But I also don’t want caution to become another respectable name for fear.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4411,
+  "words": [
+    {
+      "text": "But",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "I",
+      "startMs": 213,
+      "endMs": 335,
+      "durationMs": 122
+    },
+    {
+      "text": "also",
+      "startMs": 444,
+      "endMs": 838,
+      "durationMs": 394
+    },
+    {
+      "text": "don’t",
+      "startMs": 892,
+      "endMs": 1150,
+      "durationMs": 258
+    },
+    {
+      "text": "want",
+      "startMs": 1191,
+      "endMs": 1422,
+      "durationMs": 231
+    },
+    {
+      "text": "caution",
+      "startMs": 1436,
+      "endMs": 1898,
+      "durationMs": 462
+    },
+    {
+      "text": "to",
+      "startMs": 2034,
+      "endMs": 2279,
+      "durationMs": 245
+    },
+    {
+      "text": "become",
+      "startMs": 2278,
+      "endMs": 2563,
+      "durationMs": 285
+    },
+    {
+      "text": "another",
+      "startMs": 2618,
+      "endMs": 2958,
+      "durationMs": 340
+    },
+    {
+      "text": "respectable",
+      "startMs": 2971,
+      "endMs": 3623,
+      "durationMs": 652
+    },
+    {
+      "text": "name",
+      "startMs": 3623,
+      "endMs": 3922,
+      "durationMs": 299
+    },
+    {
+      "text": "for",
+      "startMs": 3990,
+      "endMs": 4126,
+      "durationMs": 136
+    },
+    {
+      "text": "fear",
+      "startMs": 4126,
+      "endMs": 4411,
+      "durationMs": 285
+    }
+  ],
+  "audioDurationMs": 5592
+}

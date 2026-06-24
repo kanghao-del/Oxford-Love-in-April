@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_94120a6f03314f85",
+  "fingerprint": "94120a6f03314f8505a4a95798f34c2d346a7cc2276ac4d39f0a4bfa420d912f",
+  "text": "a collection of historical records; to store records",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3664,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "collection",
+      "startMs": 186,
+      "endMs": 770,
+      "durationMs": 584
+    },
+    {
+      "text": "of",
+      "startMs": 811,
+      "endMs": 906,
+      "durationMs": 95
+    },
+    {
+      "text": "historical",
+      "startMs": 933,
+      "endMs": 1599,
+      "durationMs": 666
+    },
+    {
+      "text": "records",
+      "startMs": 1599,
+      "endMs": 2183,
+      "durationMs": 584
+    },
+    {
+      "text": "to",
+      "startMs": 2468,
+      "endMs": 2767,
+      "durationMs": 299
+    },
+    {
+      "text": "store",
+      "startMs": 2767,
+      "endMs": 3066,
+      "durationMs": 299
+    },
+    {
+      "text": "records",
+      "startMs": 3107,
+      "endMs": 3664,
+      "durationMs": 557
+    }
+  ],
+  "audioDurationMs": 4824
+}

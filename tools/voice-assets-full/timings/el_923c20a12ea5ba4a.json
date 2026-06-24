@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_923c20a12ea5ba4a",
+  "fingerprint": "923c20a12ea5ba4a1b7fc42fb4734cba0d65058777017c7f236994d9bc9db21d",
+  "text": "Thank you. Romance improves when logistics are invited into the room.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5707,
+  "words": [
+    {
+      "text": "Thank",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "you",
+      "startMs": 471,
+      "endMs": 675,
+      "durationMs": 204
+    },
+    {
+      "text": "Romance",
+      "startMs": 1780,
+      "endMs": 2215,
+      "durationMs": 435
+    },
+    {
+      "text": "improves",
+      "startMs": 2242,
+      "endMs": 2867,
+      "durationMs": 625
+    },
+    {
+      "text": "when",
+      "startMs": 3003,
+      "endMs": 3220,
+      "durationMs": 217
+    },
+    {
+      "text": "logistics",
+      "startMs": 3247,
+      "endMs": 3886,
+      "durationMs": 639
+    },
+    {
+      "text": "are",
+      "startMs": 4022,
+      "endMs": 4253,
+      "durationMs": 231
+    },
+    {
+      "text": "invited",
+      "startMs": 4361,
+      "endMs": 4904,
+      "durationMs": 543
+    },
+    {
+      "text": "into",
+      "startMs": 4946,
+      "endMs": 5272,
+      "durationMs": 326
+    },
+    {
+      "text": "the",
+      "startMs": 5299,
+      "endMs": 5394,
+      "durationMs": 95
+    },
+    {
+      "text": "room",
+      "startMs": 5408,
+      "endMs": 5707,
+      "durationMs": 299
+    }
+  ],
+  "audioDurationMs": 6792
+}

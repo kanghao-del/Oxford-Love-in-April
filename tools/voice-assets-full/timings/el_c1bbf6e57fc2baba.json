@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c1bbf6e57fc2baba",
+  "fingerprint": "c1bbf6e57fc2baba3d1cb218083623d12921ee998692a3658d1c35536528fbfe",
+  "text": "Practical. I like that. The Bodleian archive opens at nine, and I know a librarian who owes me tea.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8736,
+  "words": [
+    {
+      "text": "Practical",
+      "startMs": 104,
+      "endMs": 756,
+      "durationMs": 652
+    },
+    {
+      "text": "I",
+      "startMs": 1861,
+      "endMs": 1888,
+      "durationMs": 27
+    },
+    {
+      "text": "like",
+      "startMs": 2011,
+      "endMs": 2256,
+      "durationMs": 245
+    },
+    {
+      "text": "that",
+      "startMs": 2296,
+      "endMs": 2568,
+      "durationMs": 272
+    },
+    {
+      "text": "The",
+      "startMs": 3682,
+      "endMs": 3777,
+      "durationMs": 95
+    },
+    {
+      "text": "Bodleian",
+      "startMs": 3791,
+      "endMs": 4267,
+      "durationMs": 476
+    },
+    {
+      "text": "archive",
+      "startMs": 4334,
+      "endMs": 4837,
+      "durationMs": 503
+    },
+    {
+      "text": "opens",
+      "startMs": 4891,
+      "endMs": 5353,
+      "durationMs": 462
+    },
+    {
+      "text": "at",
+      "startMs": 5367,
+      "endMs": 5516,
+      "durationMs": 149
+    },
+    {
+      "text": "nine",
+      "startMs": 5530,
+      "endMs": 5951,
+      "durationMs": 421
+    },
+    {
+      "text": "and",
+      "startMs": 6141,
+      "endMs": 6549,
+      "durationMs": 408
+    },
+    {
+      "text": "I",
+      "startMs": 6590,
+      "endMs": 6672,
+      "durationMs": 82
+    },
+    {
+      "text": "know",
+      "startMs": 6766,
+      "endMs": 6956,
+      "durationMs": 190
+    },
+    {
+      "text": "a",
+      "startMs": 7024,
+      "endMs": 7038,
+      "durationMs": 14
+    },
+    {
+      "text": "librarian",
+      "startMs": 7079,
+      "endMs": 7786,
+      "durationMs": 707
+    },
+    {
+      "text": "who",
+      "startMs": 7853,
+      "endMs": 8057,
+      "durationMs": 204
+    },
+    {
+      "text": "owes",
+      "startMs": 8111,
+      "endMs": 8315,
+      "durationMs": 204
+    },
+    {
+      "text": "me",
+      "startMs": 8329,
+      "endMs": 8465,
+      "durationMs": 136
+    },
+    {
+      "text": "tea",
+      "startMs": 8505,
+      "endMs": 8736,
+      "durationMs": 231
+    }
+  ],
+  "audioDurationMs": 9888
+}

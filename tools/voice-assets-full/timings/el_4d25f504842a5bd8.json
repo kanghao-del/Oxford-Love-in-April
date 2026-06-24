@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4d25f504842a5bd8",
+  "fingerprint": "4d25f504842a5bd8ac6c504b6fe762b7542e94fb37d1be4ff8205e0f2c33716d",
+  "text": "You lost deliberately. Your last quotation was checked twice before mine.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5734,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "lost",
+      "startMs": 267,
+      "endMs": 552,
+      "durationMs": 285
+    },
+    {
+      "text": "deliberately",
+      "startMs": 607,
+      "endMs": 1273,
+      "durationMs": 666
+    },
+    {
+      "text": "Your",
+      "startMs": 2405,
+      "endMs": 2541,
+      "durationMs": 136
+    },
+    {
+      "text": "last",
+      "startMs": 2595,
+      "endMs": 2935,
+      "durationMs": 340
+    },
+    {
+      "text": "quotation",
+      "startMs": 3030,
+      "endMs": 3655,
+      "durationMs": 625
+    },
+    {
+      "text": "was",
+      "startMs": 3791,
+      "endMs": 3981,
+      "durationMs": 190
+    },
+    {
+      "text": "checked",
+      "startMs": 3995,
+      "endMs": 4335,
+      "durationMs": 340
+    },
+    {
+      "text": "twice",
+      "startMs": 4361,
+      "endMs": 4769,
+      "durationMs": 408
+    },
+    {
+      "text": "before",
+      "startMs": 4918,
+      "endMs": 5326,
+      "durationMs": 408
+    },
+    {
+      "text": "mine",
+      "startMs": 5340,
+      "endMs": 5734,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 6816
+}

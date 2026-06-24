@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2110bdd2f20f6a7c",
+  "fingerprint": "2110bdd2f20f6a7cdcf1625da618d47366bc095a60755e8cf9bd7f76fd8b8803",
+  "text": "showing sympathy and a desire to help",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2496,
+  "words": [
+    {
+      "text": "showing",
+      "startMs": 104,
+      "endMs": 498,
+      "durationMs": 394
+    },
+    {
+      "text": "sympathy",
+      "startMs": 566,
+      "endMs": 1096,
+      "durationMs": 530
+    },
+    {
+      "text": "and",
+      "startMs": 1232,
+      "endMs": 1395,
+      "durationMs": 163
+    },
+    {
+      "text": "a",
+      "startMs": 1422,
+      "endMs": 1490,
+      "durationMs": 68
+    },
+    {
+      "text": "desire",
+      "startMs": 1490,
+      "endMs": 1966,
+      "durationMs": 476
+    },
+    {
+      "text": "to",
+      "startMs": 2034,
+      "endMs": 2156,
+      "durationMs": 122
+    },
+    {
+      "text": "help",
+      "startMs": 2156,
+      "endMs": 2496,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 3576
+}

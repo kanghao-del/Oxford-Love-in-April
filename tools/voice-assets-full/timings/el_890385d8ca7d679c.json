@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_890385d8ca7d679c",
+  "fingerprint": "890385d8ca7d679c7c230e349ae6eac07b6922df92881761a9ecd4128bb6b1a1",
+  "text": "The donor’s name is sealed, but the restriction expired last month. Convenient timing, isn’t it?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7242,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "donor’s",
+      "startMs": 186,
+      "endMs": 607,
+      "durationMs": 421
+    },
+    {
+      "text": "name",
+      "startMs": 648,
+      "endMs": 947,
+      "durationMs": 299
+    },
+    {
+      "text": "is",
+      "startMs": 1001,
+      "endMs": 1096,
+      "durationMs": 95
+    },
+    {
+      "text": "sealed",
+      "startMs": 1110,
+      "endMs": 1599,
+      "durationMs": 489
+    },
+    {
+      "text": "but",
+      "startMs": 1884,
+      "endMs": 2115,
+      "durationMs": 231
+    },
+    {
+      "text": "the",
+      "startMs": 2115,
+      "endMs": 2237,
+      "durationMs": 122
+    },
+    {
+      "text": "restriction",
+      "startMs": 2251,
+      "endMs": 2835,
+      "durationMs": 584
+    },
+    {
+      "text": "expired",
+      "startMs": 2876,
+      "endMs": 3447,
+      "durationMs": 571
+    },
+    {
+      "text": "last",
+      "startMs": 3488,
+      "endMs": 3800,
+      "durationMs": 312
+    },
+    {
+      "text": "month",
+      "startMs": 3882,
+      "endMs": 4194,
+      "durationMs": 312
+    },
+    {
+      "text": "Convenient",
+      "startMs": 5299,
+      "endMs": 5965,
+      "durationMs": 666
+    },
+    {
+      "text": "timing",
+      "startMs": 5978,
+      "endMs": 6467,
+      "durationMs": 489
+    },
+    {
+      "text": "isn’t",
+      "startMs": 6712,
+      "endMs": 7052,
+      "durationMs": 340
+    },
+    {
+      "text": "it",
+      "startMs": 7065,
+      "endMs": 7242,
+      "durationMs": 177
+    }
+  ],
+  "audioDurationMs": 8376
+}

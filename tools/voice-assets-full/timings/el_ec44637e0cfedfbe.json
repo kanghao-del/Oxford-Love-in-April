@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ec44637e0cfedfbe",
+  "fingerprint": "ec44637e0cfedfbed9612d316503a0cdc606d3829d9e54912f196b0257b5aed3",
+  "text": "a person or group affected by or involved in a decision",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3800,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "person",
+      "startMs": 186,
+      "endMs": 702,
+      "durationMs": 516
+    },
+    {
+      "text": "or",
+      "startMs": 797,
+      "endMs": 933,
+      "durationMs": 136
+    },
+    {
+      "text": "group",
+      "startMs": 988,
+      "endMs": 1273,
+      "durationMs": 285
+    },
+    {
+      "text": "affected",
+      "startMs": 1314,
+      "endMs": 1803,
+      "durationMs": 489
+    },
+    {
+      "text": "by",
+      "startMs": 1857,
+      "endMs": 2088,
+      "durationMs": 231
+    },
+    {
+      "text": "or",
+      "startMs": 2251,
+      "endMs": 2400,
+      "durationMs": 149
+    },
+    {
+      "text": "involved",
+      "startMs": 2496,
+      "endMs": 3026,
+      "durationMs": 530
+    },
+    {
+      "text": "in",
+      "startMs": 3107,
+      "endMs": 3243,
+      "durationMs": 136
+    },
+    {
+      "text": "a",
+      "startMs": 3284,
+      "endMs": 3338,
+      "durationMs": 54
+    },
+    {
+      "text": "decision",
+      "startMs": 3338,
+      "endMs": 3800,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 4896
+}

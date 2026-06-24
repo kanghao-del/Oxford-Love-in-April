@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0540b0b501b8671c",
+  "fingerprint": "0540b0b501b8671c754bd02d41a300c350a1147a79dbf86b1bc4ae51b39476d3",
+  "text": "Noor, this is my visiting accomplice. We need the Greyfriars community collection from 2001.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7867,
+  "words": [
+    {
+      "text": "Noor",
+      "startMs": 104,
+      "endMs": 403,
+      "durationMs": 299
+    },
+    {
+      "text": "this",
+      "startMs": 702,
+      "endMs": 933,
+      "durationMs": 231
+    },
+    {
+      "text": "is",
+      "startMs": 933,
+      "endMs": 1069,
+      "durationMs": 136
+    },
+    {
+      "text": "my",
+      "startMs": 1083,
+      "endMs": 1246,
+      "durationMs": 163
+    },
+    {
+      "text": "visiting",
+      "startMs": 1341,
+      "endMs": 1762,
+      "durationMs": 421
+    },
+    {
+      "text": "accomplice",
+      "startMs": 1816,
+      "endMs": 2373,
+      "durationMs": 557
+    },
+    {
+      "text": "We",
+      "startMs": 3573,
+      "endMs": 3709,
+      "durationMs": 136
+    },
+    {
+      "text": "need",
+      "startMs": 3764,
+      "endMs": 3968,
+      "durationMs": 204
+    },
+    {
+      "text": "the",
+      "startMs": 3981,
+      "endMs": 4076,
+      "durationMs": 95
+    },
+    {
+      "text": "Greyfriars",
+      "startMs": 4090,
+      "endMs": 4824,
+      "durationMs": 734
+    },
+    {
+      "text": "community",
+      "startMs": 4837,
+      "endMs": 5448,
+      "durationMs": 611
+    },
+    {
+      "text": "collection",
+      "startMs": 5530,
+      "endMs": 6046,
+      "durationMs": 516
+    },
+    {
+      "text": "from 2001",
+      "startMs": 6223,
+      "endMs": 7867,
+      "durationMs": 1644
+    }
+  ],
+  "audioDurationMs": 8952
+}

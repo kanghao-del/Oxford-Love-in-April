@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8ff01ceef8402f64",
+  "fingerprint": "8ff01ceef8402f64f7f1fef9a5226928315221ec8203041dfbe89d8769d088ef",
+  "text": "corroborate",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 783,
+  "words": [
+    {
+      "text": "corroborate",
+      "startMs": 104,
+      "endMs": 783,
+      "durationMs": 679
+    }
+  ],
+  "audioDurationMs": 1968
+}

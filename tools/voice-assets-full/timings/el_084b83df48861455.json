@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_084b83df48861455",
+  "fingerprint": "084b83df4886145566a4d7b50c6ada6db1cd0c0fc92652e087503d0f66fa0e02",
+  "text": "Generous. Should I be worried that you’re budgeting for heartbreak already?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5081,
+  "words": [
+    {
+      "text": "Generous",
+      "startMs": 104,
+      "endMs": 647,
+      "durationMs": 543
+    },
+    {
+      "text": "Should",
+      "startMs": 1821,
+      "endMs": 1998,
+      "durationMs": 177
+    },
+    {
+      "text": "I",
+      "startMs": 2024,
+      "endMs": 2119,
+      "durationMs": 95
+    },
+    {
+      "text": "be",
+      "startMs": 2215,
+      "endMs": 2324,
+      "durationMs": 109
+    },
+    {
+      "text": "worried",
+      "startMs": 2378,
+      "endMs": 2758,
+      "durationMs": 380
+    },
+    {
+      "text": "that",
+      "startMs": 2799,
+      "endMs": 2948,
+      "durationMs": 149
+    },
+    {
+      "text": "you’re",
+      "startMs": 2989,
+      "endMs": 3152,
+      "durationMs": 163
+    },
+    {
+      "text": "budgeting",
+      "startMs": 3179,
+      "endMs": 3722,
+      "durationMs": 543
+    },
+    {
+      "text": "for",
+      "startMs": 3804,
+      "endMs": 3913,
+      "durationMs": 109
+    },
+    {
+      "text": "heartbreak",
+      "startMs": 3913,
+      "endMs": 4511,
+      "durationMs": 598
+    },
+    {
+      "text": "already",
+      "startMs": 4565,
+      "endMs": 5081,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 6144
+}

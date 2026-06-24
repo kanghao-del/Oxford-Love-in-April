@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0fb5045bd96ddcbe",
+  "fingerprint": "0fb5045bd96ddcbeda61cc486e16b3d9a7b6b25ac6a7eceaa3a7ab5ebdaffe10",
+  "text": "My mother used to say a forecast is not pessimism; it is a form of care.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4887,
+  "words": [
+    {
+      "text": "My",
+      "startMs": 104,
+      "endMs": 226,
+      "durationMs": 122
+    },
+    {
+      "text": "mother",
+      "startMs": 308,
+      "endMs": 607,
+      "durationMs": 299
+    },
+    {
+      "text": "used",
+      "startMs": 621,
+      "endMs": 933,
+      "durationMs": 312
+    },
+    {
+      "text": "to",
+      "startMs": 960,
+      "endMs": 1109,
+      "durationMs": 149
+    },
+    {
+      "text": "say",
+      "startMs": 1110,
+      "endMs": 1300,
+      "durationMs": 190
+    },
+    {
+      "text": "a",
+      "startMs": 1382,
+      "endMs": 1396,
+      "durationMs": 14
+    },
+    {
+      "text": "forecast",
+      "startMs": 1436,
+      "endMs": 2143,
+      "durationMs": 707
+    },
+    {
+      "text": "is",
+      "startMs": 2238,
+      "endMs": 2401,
+      "durationMs": 163
+    },
+    {
+      "text": "not",
+      "startMs": 2414,
+      "endMs": 2686,
+      "durationMs": 272
+    },
+    {
+      "text": "pessimism",
+      "startMs": 2767,
+      "endMs": 3351,
+      "durationMs": 584
+    },
+    {
+      "text": "it",
+      "startMs": 3610,
+      "endMs": 3895,
+      "durationMs": 285
+    },
+    {
+      "text": "is",
+      "startMs": 3922,
+      "endMs": 4031,
+      "durationMs": 109
+    },
+    {
+      "text": "a",
+      "startMs": 4031,
+      "endMs": 4126,
+      "durationMs": 95
+    },
+    {
+      "text": "form",
+      "startMs": 4140,
+      "endMs": 4425,
+      "durationMs": 285
+    },
+    {
+      "text": "of",
+      "startMs": 4493,
+      "endMs": 4561,
+      "durationMs": 68
+    },
+    {
+      "text": "care",
+      "startMs": 4629,
+      "endMs": 4887,
+      "durationMs": 258
+    }
+  ],
+  "audioDurationMs": 6024
+}

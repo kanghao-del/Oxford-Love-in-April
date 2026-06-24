@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_192eb71f4a309af8",
+  "fingerprint": "192eb71f4a309af8ec53f7f3c14cc07fb7d4debab0a481cfa9b2ad4582a33a24",
+  "text": "Thank you for not rescuing the room from discomfort. Sometimes that is where the truth begins.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6549,
+  "words": [
+    {
+      "text": "Thank",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "you",
+      "startMs": 444,
+      "endMs": 621,
+      "durationMs": 177
+    },
+    {
+      "text": "for",
+      "startMs": 648,
+      "endMs": 757,
+      "durationMs": 109
+    },
+    {
+      "text": "not",
+      "startMs": 770,
+      "endMs": 1001,
+      "durationMs": 231
+    },
+    {
+      "text": "rescuing",
+      "startMs": 1069,
+      "endMs": 1599,
+      "durationMs": 530
+    },
+    {
+      "text": "the",
+      "startMs": 1640,
+      "endMs": 1749,
+      "durationMs": 109
+    },
+    {
+      "text": "room",
+      "startMs": 1762,
+      "endMs": 2047,
+      "durationMs": 285
+    },
+    {
+      "text": "from",
+      "startMs": 2142,
+      "endMs": 2319,
+      "durationMs": 177
+    },
+    {
+      "text": "discomfort",
+      "startMs": 2346,
+      "endMs": 3039,
+      "durationMs": 693
+    },
+    {
+      "text": "Sometimes",
+      "startMs": 4171,
+      "endMs": 4864,
+      "durationMs": 693
+    },
+    {
+      "text": "that",
+      "startMs": 4905,
+      "endMs": 5082,
+      "durationMs": 177
+    },
+    {
+      "text": "is",
+      "startMs": 5095,
+      "endMs": 5217,
+      "durationMs": 122
+    },
+    {
+      "text": "where",
+      "startMs": 5245,
+      "endMs": 5435,
+      "durationMs": 190
+    },
+    {
+      "text": "the",
+      "startMs": 5516,
+      "endMs": 5611,
+      "durationMs": 95
+    },
+    {
+      "text": "truth",
+      "startMs": 5611,
+      "endMs": 5978,
+      "durationMs": 367
+    },
+    {
+      "text": "begins",
+      "startMs": 6060,
+      "endMs": 6549,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 7728
+}

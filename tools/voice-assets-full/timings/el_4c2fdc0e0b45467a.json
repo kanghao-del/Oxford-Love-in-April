@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4c2fdc0e0b45467a",
+  "fingerprint": "4c2fdc0e0b45467a2a2cbc9c2d48019a6168dab11bda371bd9997d7b28406b64",
+  "text": "Put this on. Your noble wet-coat routine is becoming medically unconvincing.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6005,
+  "words": [
+    {
+      "text": "Put",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "this",
+      "startMs": 349,
+      "endMs": 526,
+      "durationMs": 177
+    },
+    {
+      "text": "on",
+      "startMs": 539,
+      "endMs": 824,
+      "durationMs": 285
+    },
+    {
+      "text": "Your",
+      "startMs": 1943,
+      "endMs": 2079,
+      "durationMs": 136
+    },
+    {
+      "text": "noble",
+      "startMs": 2106,
+      "endMs": 2459,
+      "durationMs": 353
+    },
+    {
+      "text": "wet-coat",
+      "startMs": 2459,
+      "endMs": 3043,
+      "durationMs": 584
+    },
+    {
+      "text": "routine",
+      "startMs": 3111,
+      "endMs": 3709,
+      "durationMs": 598
+    },
+    {
+      "text": "is",
+      "startMs": 3859,
+      "endMs": 4131,
+      "durationMs": 272
+    },
+    {
+      "text": "becoming",
+      "startMs": 4130,
+      "endMs": 4578,
+      "durationMs": 448
+    },
+    {
+      "text": "medically",
+      "startMs": 4606,
+      "endMs": 5068,
+      "durationMs": 462
+    },
+    {
+      "text": "unconvincing",
+      "startMs": 5149,
+      "endMs": 6005,
+      "durationMs": 856
+    }
+  ],
+  "audioDurationMs": 7080
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9b2ffe0a4adb5766",
+  "fingerprint": "9b2ffe0a4adb57664be6ef52cc40e6fe35801b75162894a5b8e9a93e13abe952",
+  "text": "not favouring one side",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1721,
+  "words": [
+    {
+      "text": "not",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "favouring",
+      "startMs": 458,
+      "endMs": 934,
+      "durationMs": 476
+    },
+    {
+      "text": "one",
+      "startMs": 1001,
+      "endMs": 1246,
+      "durationMs": 245
+    },
+    {
+      "text": "side",
+      "startMs": 1327,
+      "endMs": 1721,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 2856
+}

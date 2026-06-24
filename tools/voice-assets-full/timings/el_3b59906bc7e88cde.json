@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_3b59906bc7e88cde",
+  "fingerprint": "3b59906bc7e88cde0293417dc2fe9e59b08e0e93d8b648f08c3a5a49e941c0a8",
+  "text": "Thank you for meeting us. We need to understand what happened at the closed meeting in 2001.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7337,
+  "words": [
+    {
+      "text": "Thank",
+      "startMs": 104,
+      "endMs": 416,
+      "durationMs": 312
+    },
+    {
+      "text": "you",
+      "startMs": 430,
+      "endMs": 620,
+      "durationMs": 190
+    },
+    {
+      "text": "for",
+      "startMs": 648,
+      "endMs": 757,
+      "durationMs": 109
+    },
+    {
+      "text": "meeting",
+      "startMs": 770,
+      "endMs": 1150,
+      "durationMs": 380
+    },
+    {
+      "text": "us",
+      "startMs": 1232,
+      "endMs": 1409,
+      "durationMs": 177
+    },
+    {
+      "text": "We",
+      "startMs": 2595,
+      "endMs": 2731,
+      "durationMs": 136
+    },
+    {
+      "text": "need",
+      "startMs": 2785,
+      "endMs": 3002,
+      "durationMs": 217
+    },
+    {
+      "text": "to",
+      "startMs": 3003,
+      "endMs": 3139,
+      "durationMs": 136
+    },
+    {
+      "text": "understand",
+      "startMs": 3179,
+      "endMs": 3899,
+      "durationMs": 720
+    },
+    {
+      "text": "what",
+      "startMs": 3995,
+      "endMs": 4172,
+      "durationMs": 177
+    },
+    {
+      "text": "happened",
+      "startMs": 4212,
+      "endMs": 4728,
+      "durationMs": 516
+    },
+    {
+      "text": "at",
+      "startMs": 4769,
+      "endMs": 4878,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 4878,
+      "endMs": 4987,
+      "durationMs": 109
+    },
+    {
+      "text": "closed",
+      "startMs": 5000,
+      "endMs": 5394,
+      "durationMs": 394
+    },
+    {
+      "text": "meeting",
+      "startMs": 5489,
+      "endMs": 5883,
+      "durationMs": 394
+    },
+    {
+      "text": "in 2001",
+      "startMs": 5992,
+      "endMs": 7337,
+      "durationMs": 1345
+    }
+  ],
+  "audioDurationMs": 8424
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_74bb4aa615064f8d",
+  "fingerprint": "74bb4aa615064f8d08887c85765a9c8d2cc266c52c9d64acc1db34cb7ba4f150",
+  "text": "Whatever happens in there, don’t let me turn certainty into cruelty.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4670,
+  "words": [
+    {
+      "text": "Whatever",
+      "startMs": 104,
+      "endMs": 498,
+      "durationMs": 394
+    },
+    {
+      "text": "happens",
+      "startMs": 512,
+      "endMs": 1001,
+      "durationMs": 489
+    },
+    {
+      "text": "in",
+      "startMs": 1015,
+      "endMs": 1124,
+      "durationMs": 109
+    },
+    {
+      "text": "there",
+      "startMs": 1151,
+      "endMs": 1396,
+      "durationMs": 245
+    },
+    {
+      "text": "don’t",
+      "startMs": 1830,
+      "endMs": 2278,
+      "durationMs": 448
+    },
+    {
+      "text": "let",
+      "startMs": 2305,
+      "endMs": 2495,
+      "durationMs": 190
+    },
+    {
+      "text": "me",
+      "startMs": 2550,
+      "endMs": 2659,
+      "durationMs": 109
+    },
+    {
+      "text": "turn",
+      "startMs": 2699,
+      "endMs": 3011,
+      "durationMs": 312
+    },
+    {
+      "text": "certainty",
+      "startMs": 3107,
+      "endMs": 3664,
+      "durationMs": 557
+    },
+    {
+      "text": "into",
+      "startMs": 3786,
+      "endMs": 4085,
+      "durationMs": 299
+    },
+    {
+      "text": "cruelty",
+      "startMs": 4140,
+      "endMs": 4670,
+      "durationMs": 530
+    }
+  ],
+  "audioDurationMs": 5712
+}

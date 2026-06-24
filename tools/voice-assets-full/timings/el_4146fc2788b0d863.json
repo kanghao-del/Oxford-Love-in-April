@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4146fc2788b0d863",
+  "fingerprint": "4146fc2788b0d863ade2dde811c7990433049e4f1d884bedb8032779e13aea79",
+  "text": "impossible to change back",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1762,
+  "words": [
+    {
+      "text": "impossible",
+      "startMs": 104,
+      "endMs": 797,
+      "durationMs": 693
+    },
+    {
+      "text": "to",
+      "startMs": 811,
+      "endMs": 960,
+      "durationMs": 149
+    },
+    {
+      "text": "change",
+      "startMs": 960,
+      "endMs": 1368,
+      "durationMs": 408
+    },
+    {
+      "text": "back",
+      "startMs": 1436,
+      "endMs": 1762,
+      "durationMs": 326
+    }
+  ],
+  "audioDurationMs": 2904
+}

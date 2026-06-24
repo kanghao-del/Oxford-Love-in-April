@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8cf0bf3506107932",
+  "fingerprint": "8cf0bf3506107932482c595aaf280a5c76b42282ba687b886baa0ad20664b42b",
+  "text": "She agreed. You made the request sound like a safeguard, not a trap.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5530,
+  "words": [
+    {
+      "text": "She",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "agreed",
+      "startMs": 376,
+      "endMs": 865,
+      "durationMs": 489
+    },
+    {
+      "text": "You",
+      "startMs": 2011,
+      "endMs": 2188,
+      "durationMs": 177
+    },
+    {
+      "text": "made",
+      "startMs": 2201,
+      "endMs": 2446,
+      "durationMs": 245
+    },
+    {
+      "text": "the",
+      "startMs": 2473,
+      "endMs": 2582,
+      "durationMs": 109
+    },
+    {
+      "text": "request",
+      "startMs": 2595,
+      "endMs": 3071,
+      "durationMs": 476
+    },
+    {
+      "text": "sound",
+      "startMs": 3111,
+      "endMs": 3437,
+      "durationMs": 326
+    },
+    {
+      "text": "like",
+      "startMs": 3465,
+      "endMs": 3669,
+      "durationMs": 204
+    },
+    {
+      "text": "a",
+      "startMs": 3723,
+      "endMs": 3777,
+      "durationMs": 54
+    },
+    {
+      "text": "safeguard",
+      "startMs": 3791,
+      "endMs": 4484,
+      "durationMs": 693
+    },
+    {
+      "text": "not",
+      "startMs": 4715,
+      "endMs": 5041,
+      "durationMs": 326
+    },
+    {
+      "text": "a",
+      "startMs": 5082,
+      "endMs": 5164,
+      "durationMs": 82
+    },
+    {
+      "text": "trap",
+      "startMs": 5163,
+      "endMs": 5530,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 6576
+}

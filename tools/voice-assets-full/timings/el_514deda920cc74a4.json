@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_514deda920cc74a4",
+  "fingerprint": "514deda920cc74a4528dfb25a41215b9d720701d3151f210c0e2dadc200c3135",
+  "text": "I appreciate your honesty now. I cannot make it arrive twenty-five years earlier.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6277,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "appreciate",
+      "startMs": 281,
+      "endMs": 974,
+      "durationMs": 693
+    },
+    {
+      "text": "your",
+      "startMs": 1028,
+      "endMs": 1177,
+      "durationMs": 149
+    },
+    {
+      "text": "honesty",
+      "startMs": 1246,
+      "endMs": 1708,
+      "durationMs": 462
+    },
+    {
+      "text": "now",
+      "startMs": 1748,
+      "endMs": 1979,
+      "durationMs": 231
+    },
+    {
+      "text": "I",
+      "startMs": 3179,
+      "endMs": 3206,
+      "durationMs": 27
+    },
+    {
+      "text": "cannot",
+      "startMs": 3329,
+      "endMs": 3709,
+      "durationMs": 380
+    },
+    {
+      "text": "make",
+      "startMs": 3804,
+      "endMs": 4049,
+      "durationMs": 245
+    },
+    {
+      "text": "it",
+      "startMs": 4049,
+      "endMs": 4131,
+      "durationMs": 82
+    },
+    {
+      "text": "arrive",
+      "startMs": 4158,
+      "endMs": 4606,
+      "durationMs": 448
+    },
+    {
+      "text": "twenty-five",
+      "startMs": 4674,
+      "endMs": 5448,
+      "durationMs": 774
+    },
+    {
+      "text": "years",
+      "startMs": 5476,
+      "endMs": 5734,
+      "durationMs": 258
+    },
+    {
+      "text": "earlier",
+      "startMs": 5761,
+      "endMs": 6277,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 7392
+}

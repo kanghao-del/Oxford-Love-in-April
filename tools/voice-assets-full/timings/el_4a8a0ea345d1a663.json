@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4a8a0ea345d1a663",
+  "fingerprint": "4a8a0ea345d1a663adb23bc9a155c212eb9411a1a78ea4cdbc1ec4d639c0ae30",
+  "text": "Good answer. Stones perform for cameras; people reveal themselves when they think no one is taking notes.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8071,
+  "words": [
+    {
+      "text": "Good",
+      "startMs": 104,
+      "endMs": 349,
+      "durationMs": 245
+    },
+    {
+      "text": "answer",
+      "startMs": 390,
+      "endMs": 866,
+      "durationMs": 476
+    },
+    {
+      "text": "Stones",
+      "startMs": 1997,
+      "endMs": 2459,
+      "durationMs": 462
+    },
+    {
+      "text": "perform",
+      "startMs": 2486,
+      "endMs": 2948,
+      "durationMs": 462
+    },
+    {
+      "text": "for",
+      "startMs": 3030,
+      "endMs": 3125,
+      "durationMs": 95
+    },
+    {
+      "text": "cameras",
+      "startMs": 3139,
+      "endMs": 3655,
+      "durationMs": 516
+    },
+    {
+      "text": "people",
+      "startMs": 4076,
+      "endMs": 4579,
+      "durationMs": 503
+    },
+    {
+      "text": "reveal",
+      "startMs": 4592,
+      "endMs": 4959,
+      "durationMs": 367
+    },
+    {
+      "text": "themselves",
+      "startMs": 4986,
+      "endMs": 5570,
+      "durationMs": 584
+    },
+    {
+      "text": "when",
+      "startMs": 5720,
+      "endMs": 5910,
+      "durationMs": 190
+    },
+    {
+      "text": "they",
+      "startMs": 5910,
+      "endMs": 6032,
+      "durationMs": 122
+    },
+    {
+      "text": "think",
+      "startMs": 6114,
+      "endMs": 6372,
+      "durationMs": 258
+    },
+    {
+      "text": "no",
+      "startMs": 6427,
+      "endMs": 6617,
+      "durationMs": 190
+    },
+    {
+      "text": "one",
+      "startMs": 6685,
+      "endMs": 6957,
+      "durationMs": 272
+    },
+    {
+      "text": "is",
+      "startMs": 7052,
+      "endMs": 7229,
+      "durationMs": 177
+    },
+    {
+      "text": "taking",
+      "startMs": 7242,
+      "endMs": 7663,
+      "durationMs": 421
+    },
+    {
+      "text": "notes",
+      "startMs": 7704,
+      "endMs": 8071,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 9240
+}

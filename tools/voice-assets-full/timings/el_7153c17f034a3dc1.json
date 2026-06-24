@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7153c17f034a3dc1",
+  "fingerprint": "7153c17f034a3dc195ae13ded0f063d9d632e5f02212891051ef32cc2c4a05ff",
+  "text": "capable of working successfully",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1966,
+  "words": [
+    {
+      "text": "capable",
+      "startMs": 104,
+      "endMs": 593,
+      "durationMs": 489
+    },
+    {
+      "text": "of",
+      "startMs": 607,
+      "endMs": 702,
+      "durationMs": 95
+    },
+    {
+      "text": "working",
+      "startMs": 743,
+      "endMs": 1191,
+      "durationMs": 448
+    },
+    {
+      "text": "successfully",
+      "startMs": 1273,
+      "endMs": 1966,
+      "durationMs": 693
+    }
+  ],
+  "audioDurationMs": 3072
+}

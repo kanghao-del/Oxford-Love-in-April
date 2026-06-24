@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_18f5dc746e55e2a4",
+  "fingerprint": "18f5dc746e55e2a4d422c6625deb61ba88804a3c754d38022f5bea31e91db6eb",
+  "text": "Cautious, but not timid. There’s a useful difference.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4280,
+  "words": [
+    {
+      "text": "Cautious",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    },
+    {
+      "text": "but",
+      "startMs": 838,
+      "endMs": 1083,
+      "durationMs": 245
+    },
+    {
+      "text": "not",
+      "startMs": 1110,
+      "endMs": 1382,
+      "durationMs": 272
+    },
+    {
+      "text": "timid",
+      "startMs": 1395,
+      "endMs": 1803,
+      "durationMs": 408
+    },
+    {
+      "text": "There’s",
+      "startMs": 2894,
+      "endMs": 3111,
+      "durationMs": 217
+    },
+    {
+      "text": "a",
+      "startMs": 3125,
+      "endMs": 3234,
+      "durationMs": 109
+    },
+    {
+      "text": "useful",
+      "startMs": 3247,
+      "endMs": 3777,
+      "durationMs": 530
+    },
+    {
+      "text": "difference",
+      "startMs": 3777,
+      "endMs": 4280,
+      "durationMs": 503
+    }
+  ],
+  "audioDurationMs": 5472
+}

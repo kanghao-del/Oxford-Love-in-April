@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5505842b7650d66f",
+  "fingerprint": "5505842b7650d66f4028b53fe0faab2c25a90de2401ab81519813e7ba56d860d",
+  "text": "That is inconveniently true for both of us. Stay near me while we work out the consequences.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6848,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "is",
+      "startMs": 349,
+      "endMs": 471,
+      "durationMs": 122
+    },
+    {
+      "text": "inconveniently",
+      "startMs": 471,
+      "endMs": 1517,
+      "durationMs": 1046
+    },
+    {
+      "text": "true",
+      "startMs": 1572,
+      "endMs": 1898,
+      "durationMs": 326
+    },
+    {
+      "text": "for",
+      "startMs": 1979,
+      "endMs": 2101,
+      "durationMs": 122
+    },
+    {
+      "text": "both",
+      "startMs": 2115,
+      "endMs": 2387,
+      "durationMs": 272
+    },
+    {
+      "text": "of",
+      "startMs": 2428,
+      "endMs": 2496,
+      "durationMs": 68
+    },
+    {
+      "text": "us",
+      "startMs": 2550,
+      "endMs": 2727,
+      "durationMs": 177
+    },
+    {
+      "text": "Stay",
+      "startMs": 3940,
+      "endMs": 4239,
+      "durationMs": 299
+    },
+    {
+      "text": "near",
+      "startMs": 4348,
+      "endMs": 4565,
+      "durationMs": 217
+    },
+    {
+      "text": "me",
+      "startMs": 4620,
+      "endMs": 4742,
+      "durationMs": 122
+    },
+    {
+      "text": "while",
+      "startMs": 4796,
+      "endMs": 5054,
+      "durationMs": 258
+    },
+    {
+      "text": "we",
+      "startMs": 5068,
+      "endMs": 5190,
+      "durationMs": 122
+    },
+    {
+      "text": "work",
+      "startMs": 5245,
+      "endMs": 5544,
+      "durationMs": 299
+    },
+    {
+      "text": "out",
+      "startMs": 5611,
+      "endMs": 5828,
+      "durationMs": 217
+    },
+    {
+      "text": "the",
+      "startMs": 5842,
+      "endMs": 5951,
+      "durationMs": 109
+    },
+    {
+      "text": "consequences",
+      "startMs": 5965,
+      "endMs": 6848,
+      "durationMs": 883
+    }
+  ],
+  "audioDurationMs": 7992
+}

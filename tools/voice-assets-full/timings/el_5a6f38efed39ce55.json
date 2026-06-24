@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5a6f38efed39ce55",
+  "fingerprint": "5a6f38efed39ce55e36e93e2c94eeb17819d81d450f5dbdda973c06c8bbfffdc",
+  "text": "You’ve been making tea for three hours. At this point, you qualify for honorary citizenship.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6726,
+  "words": [
+    {
+      "text": "You’ve",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "been",
+      "startMs": 322,
+      "endMs": 539,
+      "durationMs": 217
+    },
+    {
+      "text": "making",
+      "startMs": 566,
+      "endMs": 946,
+      "durationMs": 380
+    },
+    {
+      "text": "tea",
+      "startMs": 1015,
+      "endMs": 1205,
+      "durationMs": 190
+    },
+    {
+      "text": "for",
+      "startMs": 1354,
+      "endMs": 1490,
+      "durationMs": 136
+    },
+    {
+      "text": "three",
+      "startMs": 1504,
+      "endMs": 1762,
+      "durationMs": 258
+    },
+    {
+      "text": "hours",
+      "startMs": 1843,
+      "endMs": 2251,
+      "durationMs": 408
+    },
+    {
+      "text": "At",
+      "startMs": 3438,
+      "endMs": 3574,
+      "durationMs": 136
+    },
+    {
+      "text": "this",
+      "startMs": 3601,
+      "endMs": 3791,
+      "durationMs": 190
+    },
+    {
+      "text": "point",
+      "startMs": 3818,
+      "endMs": 4253,
+      "durationMs": 435
+    },
+    {
+      "text": "you",
+      "startMs": 4524,
+      "endMs": 4769,
+      "durationMs": 245
+    },
+    {
+      "text": "qualify",
+      "startMs": 4796,
+      "endMs": 5339,
+      "durationMs": 543
+    },
+    {
+      "text": "for",
+      "startMs": 5462,
+      "endMs": 5544,
+      "durationMs": 82
+    },
+    {
+      "text": "honorary",
+      "startMs": 5557,
+      "endMs": 5978,
+      "durationMs": 421
+    },
+    {
+      "text": "citizenship",
+      "startMs": 6033,
+      "endMs": 6726,
+      "durationMs": 693
+    }
+  ],
+  "audioDurationMs": 7776
+}

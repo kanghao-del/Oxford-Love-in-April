@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0841f05edb6b4c75",
+  "fingerprint": "0841f05edb6b4c75519e333f07b25f46a6e8c9d6eda31a34f801d0b11bf394b9",
+  "text": "I thought confirmation would feel like relief. It feels more like finding the floor is exactly where you feared.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7826,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "thought",
+      "startMs": 267,
+      "endMs": 525,
+      "durationMs": 258
+    },
+    {
+      "text": "confirmation",
+      "startMs": 607,
+      "endMs": 1381,
+      "durationMs": 774
+    },
+    {
+      "text": "would",
+      "startMs": 1477,
+      "endMs": 1667,
+      "durationMs": 190
+    },
+    {
+      "text": "feel",
+      "startMs": 1721,
+      "endMs": 1993,
+      "durationMs": 272
+    },
+    {
+      "text": "like",
+      "startMs": 2034,
+      "endMs": 2265,
+      "durationMs": 231
+    },
+    {
+      "text": "relief",
+      "startMs": 2305,
+      "endMs": 2699,
+      "durationMs": 394
+    },
+    {
+      "text": "It",
+      "startMs": 3859,
+      "endMs": 3968,
+      "durationMs": 109
+    },
+    {
+      "text": "feels",
+      "startMs": 4008,
+      "endMs": 4361,
+      "durationMs": 353
+    },
+    {
+      "text": "more",
+      "startMs": 4402,
+      "endMs": 4660,
+      "durationMs": 258
+    },
+    {
+      "text": "like",
+      "startMs": 4674,
+      "endMs": 4919,
+      "durationMs": 245
+    },
+    {
+      "text": "finding",
+      "startMs": 4959,
+      "endMs": 5421,
+      "durationMs": 462
+    },
+    {
+      "text": "the",
+      "startMs": 5448,
+      "endMs": 5557,
+      "durationMs": 109
+    },
+    {
+      "text": "floor",
+      "startMs": 5571,
+      "endMs": 5979,
+      "durationMs": 408
+    },
+    {
+      "text": "is",
+      "startMs": 6073,
+      "endMs": 6277,
+      "durationMs": 204
+    },
+    {
+      "text": "exactly",
+      "startMs": 6277,
+      "endMs": 6929,
+      "durationMs": 652
+    },
+    {
+      "text": "where",
+      "startMs": 7024,
+      "endMs": 7228,
+      "durationMs": 204
+    },
+    {
+      "text": "you",
+      "startMs": 7283,
+      "endMs": 7446,
+      "durationMs": 163
+    },
+    {
+      "text": "feared",
+      "startMs": 7459,
+      "endMs": 7826,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 8952
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1dfbb989ae97965e",
+  "fingerprint": "1dfbb989ae97965e42b6e6d1ed0e35b7b2b775f95b6be7c2e02bf039e3456e46",
+  "text": "So the catalogue remembers a letter the box no longer has.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3610,
+  "words": [
+    {
+      "text": "So",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "the",
+      "startMs": 376,
+      "endMs": 458,
+      "durationMs": 82
+    },
+    {
+      "text": "catalogue",
+      "startMs": 471,
+      "endMs": 1055,
+      "durationMs": 584
+    },
+    {
+      "text": "remembers",
+      "startMs": 1096,
+      "endMs": 1599,
+      "durationMs": 503
+    },
+    {
+      "text": "a",
+      "startMs": 1626,
+      "endMs": 1735,
+      "durationMs": 109
+    },
+    {
+      "text": "letter",
+      "startMs": 1762,
+      "endMs": 2074,
+      "durationMs": 312
+    },
+    {
+      "text": "the",
+      "startMs": 2074,
+      "endMs": 2169,
+      "durationMs": 95
+    },
+    {
+      "text": "box",
+      "startMs": 2170,
+      "endMs": 2482,
+      "durationMs": 312
+    },
+    {
+      "text": "no",
+      "startMs": 2604,
+      "endMs": 2821,
+      "durationMs": 217
+    },
+    {
+      "text": "longer",
+      "startMs": 2890,
+      "endMs": 3257,
+      "durationMs": 367
+    },
+    {
+      "text": "has",
+      "startMs": 3270,
+      "endMs": 3610,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 4752
+}

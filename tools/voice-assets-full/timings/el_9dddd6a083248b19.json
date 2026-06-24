@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9dddd6a083248b19",
+  "fingerprint": "9dddd6a083248b1984e8cf5350b44fbbe55e95f49dbf783b999520298f935161",
+  "text": "Thomas Reed taught environmental policy here. He retired after a dispute with the college.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6698,
+  "words": [
+    {
+      "text": "Thomas",
+      "startMs": 104,
+      "endMs": 416,
+      "durationMs": 312
+    },
+    {
+      "text": "Reed",
+      "startMs": 485,
+      "endMs": 838,
+      "durationMs": 353
+    },
+    {
+      "text": "taught",
+      "startMs": 906,
+      "endMs": 1273,
+      "durationMs": 367
+    },
+    {
+      "text": "environmental",
+      "startMs": 1327,
+      "endMs": 2237,
+      "durationMs": 910
+    },
+    {
+      "text": "policy",
+      "startMs": 2238,
+      "endMs": 2727,
+      "durationMs": 489
+    },
+    {
+      "text": "here",
+      "startMs": 2781,
+      "endMs": 3026,
+      "durationMs": 245
+    },
+    {
+      "text": "He",
+      "startMs": 4226,
+      "endMs": 4335,
+      "durationMs": 109
+    },
+    {
+      "text": "retired",
+      "startMs": 4416,
+      "endMs": 4959,
+      "durationMs": 543
+    },
+    {
+      "text": "after",
+      "startMs": 5014,
+      "endMs": 5354,
+      "durationMs": 340
+    },
+    {
+      "text": "a",
+      "startMs": 5408,
+      "endMs": 5422,
+      "durationMs": 14
+    },
+    {
+      "text": "dispute",
+      "startMs": 5421,
+      "endMs": 5937,
+      "durationMs": 516
+    },
+    {
+      "text": "with",
+      "startMs": 6005,
+      "endMs": 6141,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 6141,
+      "endMs": 6250,
+      "durationMs": 109
+    },
+    {
+      "text": "college",
+      "startMs": 6250,
+      "endMs": 6698,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 7872
+}

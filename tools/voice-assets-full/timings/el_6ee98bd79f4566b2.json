@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6ee98bd79f4566b2",
+  "fingerprint": "6ee98bd79f4566b24cc7dee8fab8bce5d47bf75c65e5acd713b25ad3400feb84",
+  "text": "Will you come? Not as a reporter. As the person I want beside me when the room becomes complicated.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8017,
+  "words": [
+    {
+      "text": "Will",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "you",
+      "startMs": 254,
+      "endMs": 417,
+      "durationMs": 163
+    },
+    {
+      "text": "come",
+      "startMs": 458,
+      "endMs": 703,
+      "durationMs": 245
+    },
+    {
+      "text": "Not",
+      "startMs": 1821,
+      "endMs": 2120,
+      "durationMs": 299
+    },
+    {
+      "text": "as",
+      "startMs": 2188,
+      "endMs": 2310,
+      "durationMs": 122
+    },
+    {
+      "text": "a",
+      "startMs": 2323,
+      "endMs": 2418,
+      "durationMs": 95
+    },
+    {
+      "text": "reporter",
+      "startMs": 2432,
+      "endMs": 2989,
+      "durationMs": 557
+    },
+    {
+      "text": "As",
+      "startMs": 4130,
+      "endMs": 4293,
+      "durationMs": 163
+    },
+    {
+      "text": "the",
+      "startMs": 4321,
+      "endMs": 4430,
+      "durationMs": 109
+    },
+    {
+      "text": "person",
+      "startMs": 4429,
+      "endMs": 4891,
+      "durationMs": 462
+    },
+    {
+      "text": "I",
+      "startMs": 4932,
+      "endMs": 5041,
+      "durationMs": 109
+    },
+    {
+      "text": "want",
+      "startMs": 5136,
+      "endMs": 5408,
+      "durationMs": 272
+    },
+    {
+      "text": "beside",
+      "startMs": 5462,
+      "endMs": 5897,
+      "durationMs": 435
+    },
+    {
+      "text": "me",
+      "startMs": 5924,
+      "endMs": 6060,
+      "durationMs": 136
+    },
+    {
+      "text": "when",
+      "startMs": 6128,
+      "endMs": 6291,
+      "durationMs": 163
+    },
+    {
+      "text": "the",
+      "startMs": 6291,
+      "endMs": 6413,
+      "durationMs": 122
+    },
+    {
+      "text": "room",
+      "startMs": 6427,
+      "endMs": 6726,
+      "durationMs": 299
+    },
+    {
+      "text": "becomes",
+      "startMs": 6793,
+      "endMs": 7201,
+      "durationMs": 408
+    },
+    {
+      "text": "complicated",
+      "startMs": 7215,
+      "endMs": 8017,
+      "durationMs": 802
+    }
+  ],
+  "audioDurationMs": 9048
+}

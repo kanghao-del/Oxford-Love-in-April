@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_578bdd8b9239661a",
+  "fingerprint": "578bdd8b9239661a5b15e54bbb5ecfb3e4e0539225c9a941a900b82598b6dd17",
+  "text": "the quality of having more than one possible meaning",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2985,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "quality",
+      "startMs": 186,
+      "endMs": 729,
+      "durationMs": 543
+    },
+    {
+      "text": "of",
+      "startMs": 838,
+      "endMs": 906,
+      "durationMs": 68
+    },
+    {
+      "text": "having",
+      "startMs": 933,
+      "endMs": 1259,
+      "durationMs": 326
+    },
+    {
+      "text": "more",
+      "startMs": 1300,
+      "endMs": 1572,
+      "durationMs": 272
+    },
+    {
+      "text": "than",
+      "startMs": 1585,
+      "endMs": 1721,
+      "durationMs": 136
+    },
+    {
+      "text": "one",
+      "startMs": 1762,
+      "endMs": 2020,
+      "durationMs": 258
+    },
+    {
+      "text": "possible",
+      "startMs": 2074,
+      "endMs": 2577,
+      "durationMs": 503
+    },
+    {
+      "text": "meaning",
+      "startMs": 2577,
+      "endMs": 2985,
+      "durationMs": 408
+    }
+  ],
+  "audioDurationMs": 4080
+}

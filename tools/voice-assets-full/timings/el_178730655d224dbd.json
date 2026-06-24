@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_178730655d224dbd",
+  "fingerprint": "178730655d224dbd72e3afc26d57495c41144b542b493e0fc638ba0b3cf6ccd7",
+  "text": "with the name of the person responsible not known",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2971,
+  "words": [
+    {
+      "text": "with",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "the",
+      "startMs": 267,
+      "endMs": 403,
+      "durationMs": 136
+    },
+    {
+      "text": "name",
+      "startMs": 417,
+      "endMs": 689,
+      "durationMs": 272
+    },
+    {
+      "text": "of",
+      "startMs": 743,
+      "endMs": 797,
+      "durationMs": 54
+    },
+    {
+      "text": "the",
+      "startMs": 824,
+      "endMs": 933,
+      "durationMs": 109
+    },
+    {
+      "text": "person",
+      "startMs": 933,
+      "endMs": 1422,
+      "durationMs": 489
+    },
+    {
+      "text": "responsible",
+      "startMs": 1477,
+      "endMs": 2251,
+      "durationMs": 774
+    },
+    {
+      "text": "not",
+      "startMs": 2265,
+      "endMs": 2550,
+      "durationMs": 285
+    },
+    {
+      "text": "known",
+      "startMs": 2618,
+      "endMs": 2971,
+      "durationMs": 353
+    }
+  ],
+  "audioDurationMs": 4032
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_cea7236722e6cb83",
+  "fingerprint": "cea7236722e6cb830283a81f10516183056b6be5fc62ebce926f8e359a6afb02",
+  "text": "The water stopped below the sockets. That is the sort of sentence people call lucky when they’re exhausted.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7120,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "water",
+      "startMs": 199,
+      "endMs": 607,
+      "durationMs": 408
+    },
+    {
+      "text": "stopped",
+      "startMs": 621,
+      "endMs": 1015,
+      "durationMs": 394
+    },
+    {
+      "text": "below",
+      "startMs": 1069,
+      "endMs": 1354,
+      "durationMs": 285
+    },
+    {
+      "text": "the",
+      "startMs": 1436,
+      "endMs": 1518,
+      "durationMs": 82
+    },
+    {
+      "text": "sockets",
+      "startMs": 1517,
+      "endMs": 2033,
+      "durationMs": 516
+    },
+    {
+      "text": "That",
+      "startMs": 3220,
+      "endMs": 3437,
+      "durationMs": 217
+    },
+    {
+      "text": "is",
+      "startMs": 3465,
+      "endMs": 3587,
+      "durationMs": 122
+    },
+    {
+      "text": "the",
+      "startMs": 3601,
+      "endMs": 3750,
+      "durationMs": 149
+    },
+    {
+      "text": "sort",
+      "startMs": 3750,
+      "endMs": 4008,
+      "durationMs": 258
+    },
+    {
+      "text": "of",
+      "startMs": 4035,
+      "endMs": 4144,
+      "durationMs": 109
+    },
+    {
+      "text": "sentence",
+      "startMs": 4185,
+      "endMs": 4633,
+      "durationMs": 448
+    },
+    {
+      "text": "people",
+      "startMs": 4688,
+      "endMs": 5041,
+      "durationMs": 353
+    },
+    {
+      "text": "call",
+      "startMs": 5054,
+      "endMs": 5380,
+      "durationMs": 326
+    },
+    {
+      "text": "lucky",
+      "startMs": 5380,
+      "endMs": 5774,
+      "durationMs": 394
+    },
+    {
+      "text": "when",
+      "startMs": 5978,
+      "endMs": 6250,
+      "durationMs": 272
+    },
+    {
+      "text": "they’re",
+      "startMs": 6264,
+      "endMs": 6495,
+      "durationMs": 231
+    },
+    {
+      "text": "exhausted",
+      "startMs": 6522,
+      "endMs": 7120,
+      "durationMs": 598
+    }
+  ],
+  "audioDurationMs": 8184
+}

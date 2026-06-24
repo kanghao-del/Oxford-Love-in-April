@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a165f5467a86db6e",
+  "fingerprint": "a165f5467a86db6e5e1c9d2a1de782a981eebd61579088d2a65f23f096d6c4de",
+  "text": "You realise unpaid journalism is how Oxford tests romantic judgement?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5335,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "realise",
+      "startMs": 295,
+      "endMs": 825,
+      "durationMs": 530
+    },
+    {
+      "text": "unpaid",
+      "startMs": 865,
+      "endMs": 1517,
+      "durationMs": 652
+    },
+    {
+      "text": "journalism",
+      "startMs": 1572,
+      "endMs": 2279,
+      "durationMs": 707
+    },
+    {
+      "text": "is",
+      "startMs": 2468,
+      "endMs": 2794,
+      "durationMs": 326
+    },
+    {
+      "text": "how",
+      "startMs": 2808,
+      "endMs": 2985,
+      "durationMs": 177
+    },
+    {
+      "text": "Oxford",
+      "startMs": 3080,
+      "endMs": 3528,
+      "durationMs": 448
+    },
+    {
+      "text": "tests",
+      "startMs": 3569,
+      "endMs": 3990,
+      "durationMs": 421
+    },
+    {
+      "text": "romantic",
+      "startMs": 4140,
+      "endMs": 4751,
+      "durationMs": 611
+    },
+    {
+      "text": "judgement",
+      "startMs": 4778,
+      "endMs": 5335,
+      "durationMs": 557
+    }
+  ],
+  "audioDurationMs": 6408
+}

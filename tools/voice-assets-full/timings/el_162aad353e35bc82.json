@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_162aad353e35bc82",
+  "fingerprint": "162aad353e35bc82902dcde36e80fa046bfd5d91208eaa960b9800fd14d54fd8",
+  "text": "And my mother was the research assistant who refused to alter the figures.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4330,
+  "words": [
+    {
+      "text": "And",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "my",
+      "startMs": 281,
+      "endMs": 417,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 498,
+      "endMs": 810,
+      "durationMs": 312
+    },
+    {
+      "text": "was",
+      "startMs": 865,
+      "endMs": 1042,
+      "durationMs": 177
+    },
+    {
+      "text": "the",
+      "startMs": 1055,
+      "endMs": 1177,
+      "durationMs": 122
+    },
+    {
+      "text": "research",
+      "startMs": 1191,
+      "endMs": 1734,
+      "durationMs": 543
+    },
+    {
+      "text": "assistant",
+      "startMs": 1816,
+      "endMs": 2359,
+      "durationMs": 543
+    },
+    {
+      "text": "who",
+      "startMs": 2482,
+      "endMs": 2754,
+      "durationMs": 272
+    },
+    {
+      "text": "refused",
+      "startMs": 2781,
+      "endMs": 3284,
+      "durationMs": 503
+    },
+    {
+      "text": "to",
+      "startMs": 3324,
+      "endMs": 3433,
+      "durationMs": 109
+    },
+    {
+      "text": "alter",
+      "startMs": 3474,
+      "endMs": 3800,
+      "durationMs": 326
+    },
+    {
+      "text": "the",
+      "startMs": 3800,
+      "endMs": 3895,
+      "durationMs": 95
+    },
+    {
+      "text": "figures",
+      "startMs": 3909,
+      "endMs": 4330,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 5472
+}

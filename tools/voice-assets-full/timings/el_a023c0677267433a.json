@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a023c0677267433a",
+  "fingerprint": "a023c0677267433ac725d301bf7df3631daffd174351b087dd42c37d396853d7",
+  "text": "to defeat someone by thinking more cleverly",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2509,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "defeat",
+      "startMs": 199,
+      "endMs": 593,
+      "durationMs": 394
+    },
+    {
+      "text": "someone",
+      "startMs": 648,
+      "endMs": 1069,
+      "durationMs": 421
+    },
+    {
+      "text": "by",
+      "startMs": 1123,
+      "endMs": 1245,
+      "durationMs": 122
+    },
+    {
+      "text": "thinking",
+      "startMs": 1354,
+      "endMs": 1748,
+      "durationMs": 394
+    },
+    {
+      "text": "more",
+      "startMs": 1789,
+      "endMs": 2047,
+      "durationMs": 258
+    },
+    {
+      "text": "cleverly",
+      "startMs": 2061,
+      "endMs": 2509,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 3600
+}

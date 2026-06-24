@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_65bab4e023455fcc",
+  "fingerprint": "65bab4e023455fcc5e52e3902eae9c391b6741a5bae5a3059223c5b7344e38e9",
+  "text": "Did my mother write the letter mentioned in the archive catalogue?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3637,
+  "words": [
+    {
+      "text": "Did",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "my",
+      "startMs": 295,
+      "endMs": 431,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 512,
+      "endMs": 824,
+      "durationMs": 312
+    },
+    {
+      "text": "write",
+      "startMs": 852,
+      "endMs": 1151,
+      "durationMs": 299
+    },
+    {
+      "text": "the",
+      "startMs": 1191,
+      "endMs": 1286,
+      "durationMs": 95
+    },
+    {
+      "text": "letter",
+      "startMs": 1314,
+      "endMs": 1599,
+      "durationMs": 285
+    },
+    {
+      "text": "mentioned",
+      "startMs": 1599,
+      "endMs": 2142,
+      "durationMs": 543
+    },
+    {
+      "text": "in",
+      "startMs": 2170,
+      "endMs": 2333,
+      "durationMs": 163
+    },
+    {
+      "text": "the",
+      "startMs": 2346,
+      "endMs": 2441,
+      "durationMs": 95
+    },
+    {
+      "text": "archive",
+      "startMs": 2523,
+      "endMs": 2999,
+      "durationMs": 476
+    },
+    {
+      "text": "catalogue",
+      "startMs": 3053,
+      "endMs": 3637,
+      "durationMs": 584
+    }
+  ],
+  "audioDurationMs": 4728
+}

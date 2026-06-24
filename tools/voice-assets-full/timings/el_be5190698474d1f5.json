@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_be5190698474d1f5",
+  "fingerprint": "be5190698474d1f516a0334e49466e529a84b61300f98fddeccc3c200bfd7366",
+  "text": "You’re right. Publication is an event; consequences are a weather system.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5937,
+  "words": [
+    {
+      "text": "You’re",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "right",
+      "startMs": 335,
+      "endMs": 675,
+      "durationMs": 340
+    },
+    {
+      "text": "Publication",
+      "startMs": 1834,
+      "endMs": 2608,
+      "durationMs": 774
+    },
+    {
+      "text": "is",
+      "startMs": 2677,
+      "endMs": 2826,
+      "durationMs": 149
+    },
+    {
+      "text": "an",
+      "startMs": 2826,
+      "endMs": 2935,
+      "durationMs": 109
+    },
+    {
+      "text": "event",
+      "startMs": 2976,
+      "endMs": 3397,
+      "durationMs": 421
+    },
+    {
+      "text": "consequences",
+      "startMs": 3682,
+      "endMs": 4783,
+      "durationMs": 1101
+    },
+    {
+      "text": "are",
+      "startMs": 4891,
+      "endMs": 5027,
+      "durationMs": 136
+    },
+    {
+      "text": "a",
+      "startMs": 5163,
+      "endMs": 5177,
+      "durationMs": 14
+    },
+    {
+      "text": "weather",
+      "startMs": 5204,
+      "endMs": 5503,
+      "durationMs": 299
+    },
+    {
+      "text": "system",
+      "startMs": 5516,
+      "endMs": 5937,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 7008
+}

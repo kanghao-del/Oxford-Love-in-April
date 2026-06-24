@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_453002c3a7dbc427",
+  "fingerprint": "453002c3a7dbc427fa5029ae9c90343d7b4cb11ff16f0cacc8816519d7be874a",
+  "text": "Yes. Let’s follow the stories that refuse to stay buried—and come home to each other between trains.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7310,
+  "words": [
+    {
+      "text": "Yes",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "Let’s",
+      "startMs": 1603,
+      "endMs": 1834,
+      "durationMs": 231
+    },
+    {
+      "text": "follow",
+      "startMs": 1861,
+      "endMs": 2201,
+      "durationMs": 340
+    },
+    {
+      "text": "the",
+      "startMs": 2269,
+      "endMs": 2364,
+      "durationMs": 95
+    },
+    {
+      "text": "stories",
+      "startMs": 2378,
+      "endMs": 2894,
+      "durationMs": 516
+    },
+    {
+      "text": "that",
+      "startMs": 2948,
+      "endMs": 3111,
+      "durationMs": 163
+    },
+    {
+      "text": "refuse",
+      "startMs": 3125,
+      "endMs": 3601,
+      "durationMs": 476
+    },
+    {
+      "text": "to",
+      "startMs": 3601,
+      "endMs": 3778,
+      "durationMs": 177
+    },
+    {
+      "text": "stay",
+      "startMs": 3777,
+      "endMs": 3994,
+      "durationMs": 217
+    },
+    {
+      "text": "buried",
+      "startMs": 4076,
+      "endMs": 4484,
+      "durationMs": 408
+    },
+    {
+      "text": "and",
+      "startMs": 4810,
+      "endMs": 5027,
+      "durationMs": 217
+    },
+    {
+      "text": "come",
+      "startMs": 5082,
+      "endMs": 5286,
+      "durationMs": 204
+    },
+    {
+      "text": "home",
+      "startMs": 5353,
+      "endMs": 5611,
+      "durationMs": 258
+    },
+    {
+      "text": "to",
+      "startMs": 5693,
+      "endMs": 5829,
+      "durationMs": 136
+    },
+    {
+      "text": "each",
+      "startMs": 5856,
+      "endMs": 6060,
+      "durationMs": 204
+    },
+    {
+      "text": "other",
+      "startMs": 6101,
+      "endMs": 6386,
+      "durationMs": 285
+    },
+    {
+      "text": "between",
+      "startMs": 6399,
+      "endMs": 6793,
+      "durationMs": 394
+    },
+    {
+      "text": "trains",
+      "startMs": 6834,
+      "endMs": 7310,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 8496
+}

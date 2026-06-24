@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f86c1cf3fd6e4e45",
+  "fingerprint": "f86c1cf3fd6e4e455e770d7a34970f33ac16538b435b2ece0e6ca880c2c7196b",
+  "text": "permission given freely and knowingly",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2251,
+  "words": [
+    {
+      "text": "permission",
+      "startMs": 104,
+      "endMs": 539,
+      "durationMs": 435
+    },
+    {
+      "text": "given",
+      "startMs": 593,
+      "endMs": 892,
+      "durationMs": 299
+    },
+    {
+      "text": "freely",
+      "startMs": 947,
+      "endMs": 1409,
+      "durationMs": 462
+    },
+    {
+      "text": "and",
+      "startMs": 1517,
+      "endMs": 1666,
+      "durationMs": 149
+    },
+    {
+      "text": "knowingly",
+      "startMs": 1694,
+      "endMs": 2251,
+      "durationMs": 557
+    }
+  ],
+  "audioDurationMs": 3360
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ba25c4a1ef0fe7e7",
+  "fingerprint": "ba25c4a1ef0fe7e758160eb34f299be89f93252c1912f439220723986ba5ef02",
+  "text": "The famous terrible soup was lentil, over-salted, and apparently served with revolutionary confidence.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6571,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "famous",
+      "startMs": 213,
+      "endMs": 607,
+      "durationMs": 394
+    },
+    {
+      "text": "terrible",
+      "startMs": 648,
+      "endMs": 1110,
+      "durationMs": 462
+    },
+    {
+      "text": "soup",
+      "startMs": 1110,
+      "endMs": 1409,
+      "durationMs": 299
+    },
+    {
+      "text": "was",
+      "startMs": 1463,
+      "endMs": 1599,
+      "durationMs": 136
+    },
+    {
+      "text": "lentil",
+      "startMs": 1626,
+      "endMs": 2115,
+      "durationMs": 489
+    },
+    {
+      "text": "over-salted",
+      "startMs": 2468,
+      "endMs": 3256,
+      "durationMs": 788
+    },
+    {
+      "text": "and",
+      "startMs": 3474,
+      "endMs": 3746,
+      "durationMs": 272
+    },
+    {
+      "text": "apparently",
+      "startMs": 3786,
+      "endMs": 4384,
+      "durationMs": 598
+    },
+    {
+      "text": "served",
+      "startMs": 4439,
+      "endMs": 4860,
+      "durationMs": 421
+    },
+    {
+      "text": "with",
+      "startMs": 4928,
+      "endMs": 5050,
+      "durationMs": 122
+    },
+    {
+      "text": "revolutionary",
+      "startMs": 5091,
+      "endMs": 5906,
+      "durationMs": 815
+    },
+    {
+      "text": "confidence",
+      "startMs": 5960,
+      "endMs": 6571,
+      "durationMs": 611
+    }
+  ],
+  "audioDurationMs": 7752
+}

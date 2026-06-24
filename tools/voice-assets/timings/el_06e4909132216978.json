@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_06e4909132216978",
+  "fingerprint": "06e4909132216978374178c5896f7b8fea6c9079f60372cadee6628646ba5c99",
+  "text": "We call this atmosphere, then charge visitors extra for it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3759,
+  "words": [
+    {
+      "text": "We",
+      "startMs": 104,
+      "endMs": 213,
+      "durationMs": 109
+    },
+    {
+      "text": "call",
+      "startMs": 267,
+      "endMs": 539,
+      "durationMs": 272
+    },
+    {
+      "text": "this",
+      "startMs": 539,
+      "endMs": 661,
+      "durationMs": 122
+    },
+    {
+      "text": "atmosphere",
+      "startMs": 661,
+      "endMs": 1340,
+      "durationMs": 679
+    },
+    {
+      "text": "then",
+      "startMs": 1735,
+      "endMs": 2007,
+      "durationMs": 272
+    },
+    {
+      "text": "charge",
+      "startMs": 2047,
+      "endMs": 2414,
+      "durationMs": 367
+    },
+    {
+      "text": "visitors",
+      "startMs": 2496,
+      "endMs": 2917,
+      "durationMs": 421
+    },
+    {
+      "text": "extra",
+      "startMs": 2958,
+      "endMs": 3434,
+      "durationMs": 476
+    },
+    {
+      "text": "for",
+      "startMs": 3447,
+      "endMs": 3569,
+      "durationMs": 122
+    },
+    {
+      "text": "it",
+      "startMs": 3623,
+      "endMs": 3759,
+      "durationMs": 136
+    }
+  ],
+  "audioDurationMs": 4872
+}

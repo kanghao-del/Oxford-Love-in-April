@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_67b8e6d71939e99c",
+  "fingerprint": "67b8e6d71939e99cbb159d0a9ae14d3491ddde37820bdbcedc296e2810c612bc",
+  "text": "Look at the marks. The river has exceeded the supposed once-in-a-century line four times since 1998.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8478,
+  "words": [
+    {
+      "text": "Look",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "at",
+      "startMs": 362,
+      "endMs": 471,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 471,
+      "endMs": 593,
+      "durationMs": 122
+    },
+    {
+      "text": "marks",
+      "startMs": 607,
+      "endMs": 1028,
+      "durationMs": 421
+    },
+    {
+      "text": "The",
+      "startMs": 2188,
+      "endMs": 2270,
+      "durationMs": 82
+    },
+    {
+      "text": "river",
+      "startMs": 2296,
+      "endMs": 2608,
+      "durationMs": 312
+    },
+    {
+      "text": "has",
+      "startMs": 2636,
+      "endMs": 2881,
+      "durationMs": 245
+    },
+    {
+      "text": "exceeded",
+      "startMs": 2894,
+      "endMs": 3451,
+      "durationMs": 557
+    },
+    {
+      "text": "the",
+      "startMs": 3465,
+      "endMs": 3601,
+      "durationMs": 136
+    },
+    {
+      "text": "supposed",
+      "startMs": 3601,
+      "endMs": 4104,
+      "durationMs": 503
+    },
+    {
+      "text": "once-in-a-century",
+      "startMs": 4198,
+      "endMs": 5217,
+      "durationMs": 1019
+    },
+    {
+      "text": "line",
+      "startMs": 5272,
+      "endMs": 5612,
+      "durationMs": 340
+    },
+    {
+      "text": "four",
+      "startMs": 5693,
+      "endMs": 6005,
+      "durationMs": 312
+    },
+    {
+      "text": "times",
+      "startMs": 6019,
+      "endMs": 6522,
+      "durationMs": 503
+    },
+    {
+      "text": "since 1998",
+      "startMs": 6630,
+      "endMs": 8478,
+      "durationMs": 1848
+    }
+  ],
+  "audioDurationMs": 9624
+}

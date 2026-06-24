@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_af38ea15efd44b08",
+  "fingerprint": "af38ea15efd44b08e6f568eda45859b1a4ccd0986dd999830d0c8699413ea0bd",
+  "text": "never known or experienced before",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2428,
+  "words": [
+    {
+      "text": "never",
+      "startMs": 104,
+      "endMs": 457,
+      "durationMs": 353
+    },
+    {
+      "text": "known",
+      "startMs": 471,
+      "endMs": 851,
+      "durationMs": 380
+    },
+    {
+      "text": "or",
+      "startMs": 960,
+      "endMs": 1082,
+      "durationMs": 122
+    },
+    {
+      "text": "experienced",
+      "startMs": 1164,
+      "endMs": 1938,
+      "durationMs": 774
+    },
+    {
+      "text": "before",
+      "startMs": 2020,
+      "endMs": 2428,
+      "durationMs": 408
+    }
+  ],
+  "audioDurationMs": 3624
+}

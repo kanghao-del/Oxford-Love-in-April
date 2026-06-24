@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4ad2177c08958b6e",
+  "fingerprint": "4ad2177c08958b6e0eef84fbbe7c92b8d0f894c92e9b7083104af7e5d3b9d3b8",
+  "text": "I have never claimed impartiality where you’re concerned.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3474,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "have",
+      "startMs": 267,
+      "endMs": 376,
+      "durationMs": 109
+    },
+    {
+      "text": "never",
+      "startMs": 430,
+      "endMs": 702,
+      "durationMs": 272
+    },
+    {
+      "text": "claimed",
+      "startMs": 716,
+      "endMs": 1124,
+      "durationMs": 408
+    },
+    {
+      "text": "impartiality",
+      "startMs": 1178,
+      "endMs": 2156,
+      "durationMs": 978
+    },
+    {
+      "text": "where",
+      "startMs": 2305,
+      "endMs": 2536,
+      "durationMs": 231
+    },
+    {
+      "text": "you’re",
+      "startMs": 2604,
+      "endMs": 2794,
+      "durationMs": 190
+    },
+    {
+      "text": "concerned",
+      "startMs": 2849,
+      "endMs": 3474,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 4560
+}

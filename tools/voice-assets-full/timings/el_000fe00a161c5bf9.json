@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_000fe00a161c5bf9",
+  "fingerprint": "000fe00a161c5bf9e834cfb8685c8ca2d577c29ced089373924c9e0343ce760b",
+  "text": "Practical even in retreat. Good—the story should keep moving while I learn how to breathe.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6699,
+  "words": [
+    {
+      "text": "Practical",
+      "startMs": 104,
+      "endMs": 688,
+      "durationMs": 584
+    },
+    {
+      "text": "even",
+      "startMs": 729,
+      "endMs": 1082,
+      "durationMs": 353
+    },
+    {
+      "text": "in",
+      "startMs": 1110,
+      "endMs": 1259,
+      "durationMs": 149
+    },
+    {
+      "text": "retreat",
+      "startMs": 1300,
+      "endMs": 1830,
+      "durationMs": 530
+    },
+    {
+      "text": "Good",
+      "startMs": 2989,
+      "endMs": 3274,
+      "durationMs": 285
+    },
+    {
+      "text": "the",
+      "startMs": 3601,
+      "endMs": 3750,
+      "durationMs": 149
+    },
+    {
+      "text": "story",
+      "startMs": 3764,
+      "endMs": 4199,
+      "durationMs": 435
+    },
+    {
+      "text": "should",
+      "startMs": 4280,
+      "endMs": 4443,
+      "durationMs": 163
+    },
+    {
+      "text": "keep",
+      "startMs": 4470,
+      "endMs": 4769,
+      "durationMs": 299
+    },
+    {
+      "text": "moving",
+      "startMs": 4783,
+      "endMs": 5150,
+      "durationMs": 367
+    },
+    {
+      "text": "while",
+      "startMs": 5204,
+      "endMs": 5408,
+      "durationMs": 204
+    },
+    {
+      "text": "I",
+      "startMs": 5476,
+      "endMs": 5503,
+      "durationMs": 27
+    },
+    {
+      "text": "learn",
+      "startMs": 5625,
+      "endMs": 5883,
+      "durationMs": 258
+    },
+    {
+      "text": "how",
+      "startMs": 5924,
+      "endMs": 6114,
+      "durationMs": 190
+    },
+    {
+      "text": "to",
+      "startMs": 6196,
+      "endMs": 6318,
+      "durationMs": 122
+    },
+    {
+      "text": "breathe",
+      "startMs": 6332,
+      "endMs": 6699,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 7752
+}

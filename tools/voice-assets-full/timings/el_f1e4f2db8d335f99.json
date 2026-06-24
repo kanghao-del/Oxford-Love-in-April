@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f1e4f2db8d335f99",
+  "fingerprint": "f1e4f2db8d335f99a1ef9bf1e03452b6eef09b5dc7b744aa243f8b571097e776",
+  "text": "Write that down. Not for the article—for yourself.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4416,
+  "words": [
+    {
+      "text": "Write",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "that",
+      "startMs": 498,
+      "endMs": 715,
+      "durationMs": 217
+    },
+    {
+      "text": "down",
+      "startMs": 729,
+      "endMs": 1150,
+      "durationMs": 421
+    },
+    {
+      "text": "Not",
+      "startMs": 2296,
+      "endMs": 2581,
+      "durationMs": 285
+    },
+    {
+      "text": "for",
+      "startMs": 2649,
+      "endMs": 2785,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 2799,
+      "endMs": 2894,
+      "durationMs": 95
+    },
+    {
+      "text": "article",
+      "startMs": 2962,
+      "endMs": 3505,
+      "durationMs": 543
+    },
+    {
+      "text": "for",
+      "startMs": 3628,
+      "endMs": 3873,
+      "durationMs": 245
+    },
+    {
+      "text": "yourself",
+      "startMs": 3886,
+      "endMs": 4416,
+      "durationMs": 530
+    }
+  ],
+  "audioDurationMs": 5520
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_52a499f1189d932d",
+  "fingerprint": "52a499f1189d932d962b52ba91ad6584fe5788a8a429c128c84bb3b8fc156a88",
+  "text": "Photographs are selective. That’s why cities look dignified and people look prepared.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6318,
+  "words": [
+    {
+      "text": "Photographs",
+      "startMs": 104,
+      "endMs": 878,
+      "durationMs": 774
+    },
+    {
+      "text": "are",
+      "startMs": 933,
+      "endMs": 1042,
+      "durationMs": 109
+    },
+    {
+      "text": "selective",
+      "startMs": 1151,
+      "endMs": 1776,
+      "durationMs": 625
+    },
+    {
+      "text": "That’s",
+      "startMs": 2840,
+      "endMs": 3125,
+      "durationMs": 285
+    },
+    {
+      "text": "why",
+      "startMs": 3166,
+      "endMs": 3343,
+      "durationMs": 177
+    },
+    {
+      "text": "cities",
+      "startMs": 3438,
+      "endMs": 3818,
+      "durationMs": 380
+    },
+    {
+      "text": "look",
+      "startMs": 3899,
+      "endMs": 4144,
+      "durationMs": 245
+    },
+    {
+      "text": "dignified",
+      "startMs": 4171,
+      "endMs": 4905,
+      "durationMs": 734
+    },
+    {
+      "text": "and",
+      "startMs": 4973,
+      "endMs": 5150,
+      "durationMs": 177
+    },
+    {
+      "text": "people",
+      "startMs": 5190,
+      "endMs": 5570,
+      "durationMs": 380
+    },
+    {
+      "text": "look",
+      "startMs": 5571,
+      "endMs": 5788,
+      "durationMs": 217
+    },
+    {
+      "text": "prepared",
+      "startMs": 5815,
+      "endMs": 6318,
+      "durationMs": 503
+    }
+  ],
+  "audioDurationMs": 7392
+}

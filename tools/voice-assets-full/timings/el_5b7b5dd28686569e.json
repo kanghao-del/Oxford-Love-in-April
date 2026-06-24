@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5b7b5dd28686569e",
+  "fingerprint": "5b7b5dd28686569e23ad64c57285c92605c10b50a967819ad0689c7060e8cc9f",
+  "text": "Side by side feels right. Not because I need credit—because I want the record to show I wasn’t alone.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7690,
+  "words": [
+    {
+      "text": "Side",
+      "startMs": 104,
+      "endMs": 498,
+      "durationMs": 394
+    },
+    {
+      "text": "by",
+      "startMs": 566,
+      "endMs": 688,
+      "durationMs": 122
+    },
+    {
+      "text": "side",
+      "startMs": 784,
+      "endMs": 1110,
+      "durationMs": 326
+    },
+    {
+      "text": "feels",
+      "startMs": 1164,
+      "endMs": 1531,
+      "durationMs": 367
+    },
+    {
+      "text": "right",
+      "startMs": 1572,
+      "endMs": 1925,
+      "durationMs": 353
+    },
+    {
+      "text": "Not",
+      "startMs": 3098,
+      "endMs": 3370,
+      "durationMs": 272
+    },
+    {
+      "text": "because",
+      "startMs": 3465,
+      "endMs": 3710,
+      "durationMs": 245
+    },
+    {
+      "text": "I",
+      "startMs": 3709,
+      "endMs": 3831,
+      "durationMs": 122
+    },
+    {
+      "text": "need",
+      "startMs": 3927,
+      "endMs": 4117,
+      "durationMs": 190
+    },
+    {
+      "text": "credit",
+      "startMs": 4158,
+      "endMs": 4566,
+      "durationMs": 408
+    },
+    {
+      "text": "because",
+      "startMs": 4946,
+      "endMs": 5354,
+      "durationMs": 408
+    },
+    {
+      "text": "I",
+      "startMs": 5353,
+      "endMs": 5462,
+      "durationMs": 109
+    },
+    {
+      "text": "want",
+      "startMs": 5543,
+      "endMs": 5747,
+      "durationMs": 204
+    },
+    {
+      "text": "the",
+      "startMs": 5747,
+      "endMs": 5842,
+      "durationMs": 95
+    },
+    {
+      "text": "record",
+      "startMs": 5870,
+      "endMs": 6332,
+      "durationMs": 462
+    },
+    {
+      "text": "to",
+      "startMs": 6399,
+      "endMs": 6548,
+      "durationMs": 149
+    },
+    {
+      "text": "show",
+      "startMs": 6549,
+      "endMs": 6780,
+      "durationMs": 231
+    },
+    {
+      "text": "I",
+      "startMs": 6875,
+      "endMs": 6889,
+      "durationMs": 14
+    },
+    {
+      "text": "wasn’t",
+      "startMs": 6984,
+      "endMs": 7296,
+      "durationMs": 312
+    },
+    {
+      "text": "alone",
+      "startMs": 7296,
+      "endMs": 7690,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 8736
+}

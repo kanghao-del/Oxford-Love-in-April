@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_df637b6a2393ef2c",
+  "fingerprint": "df637b6a2393ef2cd557912ed06fc9cb2b2eef2d23f31652535073497287e836",
+  "text": "You always give hope a job description. I love that about you.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4796,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "always",
+      "startMs": 295,
+      "endMs": 757,
+      "durationMs": 462
+    },
+    {
+      "text": "give",
+      "startMs": 784,
+      "endMs": 1001,
+      "durationMs": 217
+    },
+    {
+      "text": "hope",
+      "startMs": 1042,
+      "endMs": 1300,
+      "durationMs": 258
+    },
+    {
+      "text": "a",
+      "startMs": 1354,
+      "endMs": 1408,
+      "durationMs": 54
+    },
+    {
+      "text": "job",
+      "startMs": 1422,
+      "endMs": 1707,
+      "durationMs": 285
+    },
+    {
+      "text": "description",
+      "startMs": 1776,
+      "endMs": 2455,
+      "durationMs": 679
+    },
+    {
+      "text": "I",
+      "startMs": 3546,
+      "endMs": 3573,
+      "durationMs": 27
+    },
+    {
+      "text": "love",
+      "startMs": 3709,
+      "endMs": 3940,
+      "durationMs": 231
+    },
+    {
+      "text": "that",
+      "startMs": 3981,
+      "endMs": 4171,
+      "durationMs": 190
+    },
+    {
+      "text": "about",
+      "startMs": 4198,
+      "endMs": 4524,
+      "durationMs": 326
+    },
+    {
+      "text": "you",
+      "startMs": 4579,
+      "endMs": 4796,
+      "durationMs": 217
+    }
+  ],
+  "audioDurationMs": 5880
+}

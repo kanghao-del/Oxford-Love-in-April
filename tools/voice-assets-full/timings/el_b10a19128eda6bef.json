@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b10a19128eda6bef",
+  "fingerprint": "b10a19128eda6befb08a892eb9a4c5d8c2f65c8bbe6b0c92964fb6319713a28c",
+  "text": "Direct and slightly reckless. I approve more than I should.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4661,
+  "words": [
+    {
+      "text": "Direct",
+      "startMs": 104,
+      "endMs": 593,
+      "durationMs": 489
+    },
+    {
+      "text": "and",
+      "startMs": 661,
+      "endMs": 838,
+      "durationMs": 177
+    },
+    {
+      "text": "slightly",
+      "startMs": 920,
+      "endMs": 1423,
+      "durationMs": 503
+    },
+    {
+      "text": "reckless",
+      "startMs": 1463,
+      "endMs": 1925,
+      "durationMs": 462
+    },
+    {
+      "text": "I",
+      "startMs": 3139,
+      "endMs": 3166,
+      "durationMs": 27
+    },
+    {
+      "text": "approve",
+      "startMs": 3315,
+      "endMs": 3695,
+      "durationMs": 380
+    },
+    {
+      "text": "more",
+      "startMs": 3736,
+      "endMs": 3981,
+      "durationMs": 245
+    },
+    {
+      "text": "than",
+      "startMs": 4008,
+      "endMs": 4130,
+      "durationMs": 122
+    },
+    {
+      "text": "I",
+      "startMs": 4171,
+      "endMs": 4266,
+      "durationMs": 95
+    },
+    {
+      "text": "should",
+      "startMs": 4389,
+      "endMs": 4661,
+      "durationMs": 272
+    }
+  ],
+  "audioDurationMs": 5784
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_d92662f3df6e587a",
+  "fingerprint": "d92662f3df6e587abe4d528ae83769935304d95c973b76f8d2d3e1445736dcaf",
+  "text": "My mother laughed at that. I had forgotten how young she sounds when she laughs without caution.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6712,
+  "words": [
+    {
+      "text": "My",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 322,
+      "endMs": 634,
+      "durationMs": 312
+    },
+    {
+      "text": "laughed",
+      "startMs": 661,
+      "endMs": 1082,
+      "durationMs": 421
+    },
+    {
+      "text": "at",
+      "startMs": 1137,
+      "endMs": 1232,
+      "durationMs": 95
+    },
+    {
+      "text": "that",
+      "startMs": 1246,
+      "endMs": 1558,
+      "durationMs": 312
+    },
+    {
+      "text": "I",
+      "startMs": 2690,
+      "endMs": 2717,
+      "durationMs": 27
+    },
+    {
+      "text": "had",
+      "startMs": 2853,
+      "endMs": 2989,
+      "durationMs": 136
+    },
+    {
+      "text": "forgotten",
+      "startMs": 3043,
+      "endMs": 3491,
+      "durationMs": 448
+    },
+    {
+      "text": "how",
+      "startMs": 3546,
+      "endMs": 3736,
+      "durationMs": 190
+    },
+    {
+      "text": "young",
+      "startMs": 3818,
+      "endMs": 4090,
+      "durationMs": 272
+    },
+    {
+      "text": "she",
+      "startMs": 4212,
+      "endMs": 4375,
+      "durationMs": 163
+    },
+    {
+      "text": "sounds",
+      "startMs": 4429,
+      "endMs": 4877,
+      "durationMs": 448
+    },
+    {
+      "text": "when",
+      "startMs": 5000,
+      "endMs": 5177,
+      "durationMs": 177
+    },
+    {
+      "text": "she",
+      "startMs": 5204,
+      "endMs": 5340,
+      "durationMs": 136
+    },
+    {
+      "text": "laughs",
+      "startMs": 5394,
+      "endMs": 5761,
+      "durationMs": 367
+    },
+    {
+      "text": "without",
+      "startMs": 5815,
+      "endMs": 6182,
+      "durationMs": 367
+    },
+    {
+      "text": "caution",
+      "startMs": 6223,
+      "endMs": 6712,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 7824
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1aef8b25c13d1fbc",
+  "fingerprint": "1aef8b25c13d1fbc048adf1b55b5d84df7c4dfd64faa3d422178083811716ac4",
+  "text": "You’re good at seeing the whole room. I’ll text you when stubbornness becomes a medical emergency.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6563,
+  "words": [
+    {
+      "text": "You’re",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "good",
+      "startMs": 295,
+      "endMs": 567,
+      "durationMs": 272
+    },
+    {
+      "text": "at",
+      "startMs": 607,
+      "endMs": 729,
+      "durationMs": 122
+    },
+    {
+      "text": "seeing",
+      "startMs": 797,
+      "endMs": 1096,
+      "durationMs": 299
+    },
+    {
+      "text": "the",
+      "startMs": 1151,
+      "endMs": 1246,
+      "durationMs": 95
+    },
+    {
+      "text": "whole",
+      "startMs": 1259,
+      "endMs": 1585,
+      "durationMs": 326
+    },
+    {
+      "text": "room",
+      "startMs": 1585,
+      "endMs": 1911,
+      "durationMs": 326
+    },
+    {
+      "text": "I’ll",
+      "startMs": 3016,
+      "endMs": 3138,
+      "durationMs": 122
+    },
+    {
+      "text": "text",
+      "startMs": 3193,
+      "endMs": 3533,
+      "durationMs": 340
+    },
+    {
+      "text": "you",
+      "startMs": 3614,
+      "endMs": 3750,
+      "durationMs": 136
+    },
+    {
+      "text": "when",
+      "startMs": 3764,
+      "endMs": 3886,
+      "durationMs": 122
+    },
+    {
+      "text": "stubbornness",
+      "startMs": 3954,
+      "endMs": 4579,
+      "durationMs": 625
+    },
+    {
+      "text": "becomes",
+      "startMs": 4783,
+      "endMs": 5272,
+      "durationMs": 489
+    },
+    {
+      "text": "a",
+      "startMs": 5285,
+      "endMs": 5380,
+      "durationMs": 95
+    },
+    {
+      "text": "medical",
+      "startMs": 5394,
+      "endMs": 5829,
+      "durationMs": 435
+    },
+    {
+      "text": "emergency",
+      "startMs": 5856,
+      "endMs": 6563,
+      "durationMs": 707
+    }
+  ],
+  "audioDurationMs": 7608
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_cce7467894488e60",
+  "fingerprint": "cce7467894488e6062565f95a9eafbb2c2f049b5cac095d12596613e046d4370",
+  "text": "Mrs Evans says the eastern flats need blankets, batteries, and someone who can make Mr Khan accept help.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7292,
+  "words": [
+    {
+      "text": "Mrs",
+      "startMs": 104,
+      "endMs": 471,
+      "durationMs": 367
+    },
+    {
+      "text": "Evans",
+      "startMs": 485,
+      "endMs": 947,
+      "durationMs": 462
+    },
+    {
+      "text": "says",
+      "startMs": 988,
+      "endMs": 1233,
+      "durationMs": 245
+    },
+    {
+      "text": "the",
+      "startMs": 1246,
+      "endMs": 1341,
+      "durationMs": 95
+    },
+    {
+      "text": "eastern",
+      "startMs": 1409,
+      "endMs": 1776,
+      "durationMs": 367
+    },
+    {
+      "text": "flats",
+      "startMs": 1843,
+      "endMs": 2264,
+      "durationMs": 421
+    },
+    {
+      "text": "need",
+      "startMs": 2360,
+      "endMs": 2577,
+      "durationMs": 217
+    },
+    {
+      "text": "blankets",
+      "startMs": 2618,
+      "endMs": 3243,
+      "durationMs": 625
+    },
+    {
+      "text": "batteries",
+      "startMs": 3786,
+      "endMs": 4316,
+      "durationMs": 530
+    },
+    {
+      "text": "and",
+      "startMs": 4561,
+      "endMs": 4765,
+      "durationMs": 204
+    },
+    {
+      "text": "someone",
+      "startMs": 4833,
+      "endMs": 5227,
+      "durationMs": 394
+    },
+    {
+      "text": "who",
+      "startMs": 5267,
+      "endMs": 5416,
+      "durationMs": 149
+    },
+    {
+      "text": "can",
+      "startMs": 5458,
+      "endMs": 5567,
+      "durationMs": 109
+    },
+    {
+      "text": "make",
+      "startMs": 5593,
+      "endMs": 5838,
+      "durationMs": 245
+    },
+    {
+      "text": "Mr",
+      "startMs": 5865,
+      "endMs": 6177,
+      "durationMs": 312
+    },
+    {
+      "text": "Khan",
+      "startMs": 6178,
+      "endMs": 6490,
+      "durationMs": 312
+    },
+    {
+      "text": "accept",
+      "startMs": 6531,
+      "endMs": 6939,
+      "durationMs": 408
+    },
+    {
+      "text": "help",
+      "startMs": 6966,
+      "endMs": 7292,
+      "durationMs": 326
+    }
+  ],
+  "audioDurationMs": 8328
+}

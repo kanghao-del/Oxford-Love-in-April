@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a9241c60188b14e8",
+  "fingerprint": "a9241c60188b14e8034f955d95e58f6a849c1ee22fa53d3b9719251d91f9ba78",
+  "text": "Your first joint byline appeared above a story from the coast; beneath it, in pencil, she wrote: next stop, wherever you are.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8420,
+  "words": [
+    {
+      "text": "Your",
+      "startMs": 104,
+      "endMs": 240,
+      "durationMs": 136
+    },
+    {
+      "text": "first",
+      "startMs": 295,
+      "endMs": 648,
+      "durationMs": 353
+    },
+    {
+      "text": "joint",
+      "startMs": 702,
+      "endMs": 1042,
+      "durationMs": 340
+    },
+    {
+      "text": "byline",
+      "startMs": 1083,
+      "endMs": 1586,
+      "durationMs": 503
+    },
+    {
+      "text": "appeared",
+      "startMs": 1626,
+      "endMs": 1993,
+      "durationMs": 367
+    },
+    {
+      "text": "above",
+      "startMs": 1993,
+      "endMs": 2292,
+      "durationMs": 299
+    },
+    {
+      "text": "a",
+      "startMs": 2333,
+      "endMs": 2387,
+      "durationMs": 54
+    },
+    {
+      "text": "story",
+      "startMs": 2414,
+      "endMs": 2835,
+      "durationMs": 421
+    },
+    {
+      "text": "from",
+      "startMs": 2903,
+      "endMs": 3039,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 3066,
+      "endMs": 3161,
+      "durationMs": 95
+    },
+    {
+      "text": "coast",
+      "startMs": 3175,
+      "endMs": 3651,
+      "durationMs": 476
+    },
+    {
+      "text": "beneath",
+      "startMs": 4017,
+      "endMs": 4357,
+      "durationMs": 340
+    },
+    {
+      "text": "it",
+      "startMs": 4384,
+      "endMs": 4547,
+      "durationMs": 163
+    },
+    {
+      "text": "in",
+      "startMs": 4738,
+      "endMs": 4874,
+      "durationMs": 136
+    },
+    {
+      "text": "pencil",
+      "startMs": 4928,
+      "endMs": 5431,
+      "durationMs": 503
+    },
+    {
+      "text": "she",
+      "startMs": 5580,
+      "endMs": 5920,
+      "durationMs": 340
+    },
+    {
+      "text": "wrote",
+      "startMs": 5974,
+      "endMs": 6286,
+      "durationMs": 312
+    },
+    {
+      "text": "next",
+      "startMs": 6585,
+      "endMs": 6938,
+      "durationMs": 353
+    },
+    {
+      "text": "stop",
+      "startMs": 6979,
+      "endMs": 7332,
+      "durationMs": 353
+    },
+    {
+      "text": "wherever",
+      "startMs": 7686,
+      "endMs": 8107,
+      "durationMs": 421
+    },
+    {
+      "text": "you",
+      "startMs": 8121,
+      "endMs": 8270,
+      "durationMs": 149
+    },
+    {
+      "text": "are",
+      "startMs": 8338,
+      "endMs": 8420,
+      "durationMs": 82
+    }
+  ],
+  "audioDurationMs": 9552
+}

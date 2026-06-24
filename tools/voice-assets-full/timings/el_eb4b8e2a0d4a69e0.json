@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_eb4b8e2a0d4a69e0",
+  "fingerprint": "eb4b8e2a0d4a69e0c6dc8353d6d538e3a5910a6e6ea43d62c6b0d84ba066e8bb",
+  "text": "Yes. No. Perhaps I want to stop rehearsing a perfect question first.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6848,
+  "words": [
+    {
+      "text": "Yes",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "No.",
+      "startMs": 1603,
+      "endMs": 1888,
+      "durationMs": 285
+    },
+    {
+      "text": "Perhaps",
+      "startMs": 3084,
+      "endMs": 3505,
+      "durationMs": 421
+    },
+    {
+      "text": "I",
+      "startMs": 3560,
+      "endMs": 3696,
+      "durationMs": 136
+    },
+    {
+      "text": "want",
+      "startMs": 3791,
+      "endMs": 4036,
+      "durationMs": 245
+    },
+    {
+      "text": "to",
+      "startMs": 4035,
+      "endMs": 4184,
+      "durationMs": 149
+    },
+    {
+      "text": "stop",
+      "startMs": 4185,
+      "endMs": 4470,
+      "durationMs": 285
+    },
+    {
+      "text": "rehearsing",
+      "startMs": 4524,
+      "endMs": 5054,
+      "durationMs": 530
+    },
+    {
+      "text": "a",
+      "startMs": 5122,
+      "endMs": 5163,
+      "durationMs": 41
+    },
+    {
+      "text": "perfect",
+      "startMs": 5177,
+      "endMs": 5720,
+      "durationMs": 543
+    },
+    {
+      "text": "question",
+      "startMs": 5788,
+      "endMs": 6264,
+      "durationMs": 476
+    },
+    {
+      "text": "first",
+      "startMs": 6318,
+      "endMs": 6848,
+      "durationMs": 530
+    }
+  ],
+  "audioDurationMs": 7896
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9e2e988ff549be1b",
+  "fingerprint": "9e2e988ff549be1be0dd7e007dfe4bc72599bcec7379476e22e37a8bfb509738",
+  "text": "to pass information from person to person",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2863,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "pass",
+      "startMs": 213,
+      "endMs": 580,
+      "durationMs": 367
+    },
+    {
+      "text": "information",
+      "startMs": 607,
+      "endMs": 1409,
+      "durationMs": 802
+    },
+    {
+      "text": "from",
+      "startMs": 1517,
+      "endMs": 1734,
+      "durationMs": 217
+    },
+    {
+      "text": "person",
+      "startMs": 1789,
+      "endMs": 2224,
+      "durationMs": 435
+    },
+    {
+      "text": "to",
+      "startMs": 2251,
+      "endMs": 2387,
+      "durationMs": 136
+    },
+    {
+      "text": "person",
+      "startMs": 2387,
+      "endMs": 2863,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 3960
+}

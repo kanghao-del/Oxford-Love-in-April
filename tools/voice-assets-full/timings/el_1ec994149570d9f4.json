@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1ec994149570d9f4",
+  "fingerprint": "1ec994149570d9f41a44f9431f074b424ec9c879b6bf47e918450be29035afd9",
+  "text": "A division of labour. Responsible, efficient, and disappointingly difficult to flirt with.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6589,
+  "words": [
+    {
+      "text": "A",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "division",
+      "startMs": 186,
+      "endMs": 648,
+      "durationMs": 462
+    },
+    {
+      "text": "of",
+      "startMs": 702,
+      "endMs": 797,
+      "durationMs": 95
+    },
+    {
+      "text": "labour",
+      "startMs": 852,
+      "endMs": 1273,
+      "durationMs": 421
+    },
+    {
+      "text": "Responsible",
+      "startMs": 2391,
+      "endMs": 3179,
+      "durationMs": 788
+    },
+    {
+      "text": "efficient",
+      "startMs": 3288,
+      "endMs": 3940,
+      "durationMs": 652
+    },
+    {
+      "text": "and",
+      "startMs": 4239,
+      "endMs": 4402,
+      "durationMs": 163
+    },
+    {
+      "text": "disappointingly",
+      "startMs": 4429,
+      "endMs": 5258,
+      "durationMs": 829
+    },
+    {
+      "text": "difficult",
+      "startMs": 5312,
+      "endMs": 5788,
+      "durationMs": 476
+    },
+    {
+      "text": "to",
+      "startMs": 5802,
+      "endMs": 5951,
+      "durationMs": 149
+    },
+    {
+      "text": "flirt",
+      "startMs": 5965,
+      "endMs": 6318,
+      "durationMs": 353
+    },
+    {
+      "text": "with",
+      "startMs": 6399,
+      "endMs": 6589,
+      "durationMs": 190
+    }
+  ],
+  "audioDurationMs": 7608
+}

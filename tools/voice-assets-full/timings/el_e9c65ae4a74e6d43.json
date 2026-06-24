@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e9c65ae4a74e6d43",
+  "fingerprint": "e9c65ae4a74e6d432212c9db07d67cde2233dbed9e7eb0a92aff3ee9989e9793",
+  "text": "What if publishing the letter turns her into a symbol and takes the person away again?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5064,
+  "words": [
+    {
+      "text": "What",
+      "startMs": 104,
+      "endMs": 294,
+      "durationMs": 190
+    },
+    {
+      "text": "if",
+      "startMs": 322,
+      "endMs": 444,
+      "durationMs": 122
+    },
+    {
+      "text": "publishing",
+      "startMs": 526,
+      "endMs": 1083,
+      "durationMs": 557
+    },
+    {
+      "text": "the",
+      "startMs": 1137,
+      "endMs": 1246,
+      "durationMs": 109
+    },
+    {
+      "text": "letter",
+      "startMs": 1259,
+      "endMs": 1571,
+      "durationMs": 312
+    },
+    {
+      "text": "turns",
+      "startMs": 1585,
+      "endMs": 2061,
+      "durationMs": 476
+    },
+    {
+      "text": "her",
+      "startMs": 2102,
+      "endMs": 2251,
+      "durationMs": 149
+    },
+    {
+      "text": "into",
+      "startMs": 2265,
+      "endMs": 2605,
+      "durationMs": 340
+    },
+    {
+      "text": "a",
+      "startMs": 2659,
+      "endMs": 2686,
+      "durationMs": 27
+    },
+    {
+      "text": "symbol",
+      "startMs": 2713,
+      "endMs": 3189,
+      "durationMs": 476
+    },
+    {
+      "text": "and",
+      "startMs": 3257,
+      "endMs": 3529,
+      "durationMs": 272
+    },
+    {
+      "text": "takes",
+      "startMs": 3583,
+      "endMs": 3855,
+      "durationMs": 272
+    },
+    {
+      "text": "the",
+      "startMs": 3895,
+      "endMs": 3990,
+      "durationMs": 95
+    },
+    {
+      "text": "person",
+      "startMs": 3990,
+      "endMs": 4411,
+      "durationMs": 421
+    },
+    {
+      "text": "away",
+      "startMs": 4439,
+      "endMs": 4670,
+      "durationMs": 231
+    },
+    {
+      "text": "again",
+      "startMs": 4765,
+      "endMs": 5064,
+      "durationMs": 299
+    }
+  ],
+  "audioDurationMs": 6168
+}

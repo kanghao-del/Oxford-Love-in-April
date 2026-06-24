@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_40d4bb541c99735a",
+  "fingerprint": "40d4bb541c99735a60a8cb313653d0ec4aac734026316d4eb3af6c8968e1a617",
+  "text": "I would write about what the city edits out: cleaners at dawn, kitchens after midnight, promises made under bad umbrellas.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8501,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "would",
+      "startMs": 267,
+      "endMs": 389,
+      "durationMs": 122
+    },
+    {
+      "text": "write",
+      "startMs": 430,
+      "endMs": 702,
+      "durationMs": 272
+    },
+    {
+      "text": "about",
+      "startMs": 743,
+      "endMs": 1055,
+      "durationMs": 312
+    },
+    {
+      "text": "what",
+      "startMs": 1110,
+      "endMs": 1300,
+      "durationMs": 190
+    },
+    {
+      "text": "the",
+      "startMs": 1300,
+      "endMs": 1422,
+      "durationMs": 122
+    },
+    {
+      "text": "city",
+      "startMs": 1422,
+      "endMs": 1707,
+      "durationMs": 285
+    },
+    {
+      "text": "edits",
+      "startMs": 1789,
+      "endMs": 2034,
+      "durationMs": 245
+    },
+    {
+      "text": "out",
+      "startMs": 2074,
+      "endMs": 2373,
+      "durationMs": 299
+    },
+    {
+      "text": "cleaners",
+      "startMs": 2713,
+      "endMs": 3324,
+      "durationMs": 611
+    },
+    {
+      "text": "at",
+      "startMs": 3338,
+      "endMs": 3487,
+      "durationMs": 149
+    },
+    {
+      "text": "dawn",
+      "startMs": 3501,
+      "endMs": 3881,
+      "durationMs": 380
+    },
+    {
+      "text": "kitchens",
+      "startMs": 4343,
+      "endMs": 4819,
+      "durationMs": 476
+    },
+    {
+      "text": "after",
+      "startMs": 4846,
+      "endMs": 5226,
+      "durationMs": 380
+    },
+    {
+      "text": "midnight",
+      "startMs": 5240,
+      "endMs": 5770,
+      "durationMs": 530
+    },
+    {
+      "text": "promises",
+      "startMs": 6164,
+      "endMs": 6843,
+      "durationMs": 679
+    },
+    {
+      "text": "made",
+      "startMs": 6911,
+      "endMs": 7169,
+      "durationMs": 258
+    },
+    {
+      "text": "under",
+      "startMs": 7210,
+      "endMs": 7509,
+      "durationMs": 299
+    },
+    {
+      "text": "bad",
+      "startMs": 7509,
+      "endMs": 7821,
+      "durationMs": 312
+    },
+    {
+      "text": "umbrellas",
+      "startMs": 7862,
+      "endMs": 8501,
+      "durationMs": 639
+    }
+  ],
+  "audioDurationMs": 9672
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_fa7167885f53b4dd",
+  "fingerprint": "fa7167885f53b4dd51e0904f6c48766683c5d8a5691db0ee9859a53fb63b61ab",
+  "text": "Share it with me. I refuse to begin our acquaintance as a weather casualty.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5666,
+  "words": [
+    {
+      "text": "Share",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "it",
+      "startMs": 485,
+      "endMs": 567,
+      "durationMs": 82
+    },
+    {
+      "text": "with",
+      "startMs": 607,
+      "endMs": 770,
+      "durationMs": 163
+    },
+    {
+      "text": "me",
+      "startMs": 811,
+      "endMs": 974,
+      "durationMs": 163
+    },
+    {
+      "text": "I",
+      "startMs": 2120,
+      "endMs": 2147,
+      "durationMs": 27
+    },
+    {
+      "text": "refuse",
+      "startMs": 2296,
+      "endMs": 2758,
+      "durationMs": 462
+    },
+    {
+      "text": "to",
+      "startMs": 2772,
+      "endMs": 2908,
+      "durationMs": 136
+    },
+    {
+      "text": "begin",
+      "startMs": 2908,
+      "endMs": 3234,
+      "durationMs": 326
+    },
+    {
+      "text": "our",
+      "startMs": 3288,
+      "endMs": 3478,
+      "durationMs": 190
+    },
+    {
+      "text": "acquaintance",
+      "startMs": 3533,
+      "endMs": 4199,
+      "durationMs": 666
+    },
+    {
+      "text": "as",
+      "startMs": 4321,
+      "endMs": 4593,
+      "durationMs": 272
+    },
+    {
+      "text": "a",
+      "startMs": 4592,
+      "endMs": 4674,
+      "durationMs": 82
+    },
+    {
+      "text": "weather",
+      "startMs": 4688,
+      "endMs": 4960,
+      "durationMs": 272
+    },
+    {
+      "text": "casualty",
+      "startMs": 4973,
+      "endMs": 5666,
+      "durationMs": 693
+    }
+  ],
+  "audioDurationMs": 6744
+}

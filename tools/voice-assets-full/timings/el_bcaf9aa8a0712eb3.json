@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_bcaf9aa8a0712eb3",
+  "fingerprint": "bcaf9aa8a0712eb3aa51ef5cf06330b7f10b998e84143e97cf4a28b4d3375e98",
+  "text": "Thank you. The silence felt different this time—not sealed, just unfinished.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6032,
+  "words": [
+    {
+      "text": "Thank",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "you",
+      "startMs": 471,
+      "endMs": 675,
+      "durationMs": 204
+    },
+    {
+      "text": "The",
+      "startMs": 1780,
+      "endMs": 1862,
+      "durationMs": 82
+    },
+    {
+      "text": "silence",
+      "startMs": 1875,
+      "endMs": 2378,
+      "durationMs": 503
+    },
+    {
+      "text": "felt",
+      "startMs": 2418,
+      "endMs": 2717,
+      "durationMs": 299
+    },
+    {
+      "text": "different",
+      "startMs": 2745,
+      "endMs": 3153,
+      "durationMs": 408
+    },
+    {
+      "text": "this",
+      "startMs": 3152,
+      "endMs": 3301,
+      "durationMs": 149
+    },
+    {
+      "text": "time",
+      "startMs": 3315,
+      "endMs": 3709,
+      "durationMs": 394
+    },
+    {
+      "text": "not",
+      "startMs": 3927,
+      "endMs": 4239,
+      "durationMs": 312
+    },
+    {
+      "text": "sealed",
+      "startMs": 4307,
+      "endMs": 4742,
+      "durationMs": 435
+    },
+    {
+      "text": "just",
+      "startMs": 5014,
+      "endMs": 5326,
+      "durationMs": 312
+    },
+    {
+      "text": "unfinished",
+      "startMs": 5380,
+      "endMs": 6032,
+      "durationMs": 652
+    }
+  ],
+  "audioDurationMs": 7128
+}

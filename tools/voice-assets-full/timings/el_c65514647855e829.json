@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c65514647855e829",
+  "fingerprint": "c65514647855e829efc08476e34dde8bfe42eaf605ec0e0e1bcbb219a796712e",
+  "text": "Maya edits the paper with compassion, caffeine, and threats arranged in that order.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5158,
+  "words": [
+    {
+      "text": "Maya",
+      "startMs": 104,
+      "endMs": 444,
+      "durationMs": 340
+    },
+    {
+      "text": "edits",
+      "startMs": 471,
+      "endMs": 811,
+      "durationMs": 340
+    },
+    {
+      "text": "the",
+      "startMs": 838,
+      "endMs": 947,
+      "durationMs": 109
+    },
+    {
+      "text": "paper",
+      "startMs": 947,
+      "endMs": 1327,
+      "durationMs": 380
+    },
+    {
+      "text": "with",
+      "startMs": 1382,
+      "endMs": 1518,
+      "durationMs": 136
+    },
+    {
+      "text": "compassion",
+      "startMs": 1558,
+      "endMs": 2169,
+      "durationMs": 611
+    },
+    {
+      "text": "caffeine",
+      "startMs": 2496,
+      "endMs": 3039,
+      "durationMs": 543
+    },
+    {
+      "text": "and",
+      "startMs": 3243,
+      "endMs": 3488,
+      "durationMs": 245
+    },
+    {
+      "text": "threats",
+      "startMs": 3555,
+      "endMs": 3908,
+      "durationMs": 353
+    },
+    {
+      "text": "arranged",
+      "startMs": 3936,
+      "endMs": 4425,
+      "durationMs": 489
+    },
+    {
+      "text": "in",
+      "startMs": 4466,
+      "endMs": 4588,
+      "durationMs": 122
+    },
+    {
+      "text": "that",
+      "startMs": 4602,
+      "endMs": 4806,
+      "durationMs": 204
+    },
+    {
+      "text": "order",
+      "startMs": 4846,
+      "endMs": 5158,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 6216
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_39d713c0e4b19a1a",
+  "fingerprint": "39d713c0e4b19a1aab741a6ecb5618318dc4a206d232587ac621dd0cf2060ff2",
+  "text": "transparency",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1055,
+  "words": [
+    {
+      "text": "transparency",
+      "startMs": 104,
+      "endMs": 1055,
+      "durationMs": 951
+    }
+  ],
+  "audioDurationMs": 2160
+}

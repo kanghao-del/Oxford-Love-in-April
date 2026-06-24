@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_389b139febc5390f",
+  "fingerprint": "389b139febc5390f6e2e4b23b0ad2d3781c525b2d0eae304822847fc9517df15",
+  "text": "I brought breakfast, two pens, and a refusal to behave tragically before ten.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5349,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "brought",
+      "startMs": 267,
+      "endMs": 552,
+      "durationMs": 285
+    },
+    {
+      "text": "breakfast",
+      "startMs": 621,
+      "endMs": 1192,
+      "durationMs": 571
+    },
+    {
+      "text": "two",
+      "startMs": 1395,
+      "endMs": 1748,
+      "durationMs": 353
+    },
+    {
+      "text": "pens",
+      "startMs": 1816,
+      "endMs": 2237,
+      "durationMs": 421
+    },
+    {
+      "text": "and",
+      "startMs": 2482,
+      "endMs": 2822,
+      "durationMs": 340
+    },
+    {
+      "text": "a",
+      "startMs": 2849,
+      "endMs": 2903,
+      "durationMs": 54
+    },
+    {
+      "text": "refusal",
+      "startMs": 2917,
+      "endMs": 3460,
+      "durationMs": 543
+    },
+    {
+      "text": "to",
+      "startMs": 3460,
+      "endMs": 3582,
+      "durationMs": 122
+    },
+    {
+      "text": "behave",
+      "startMs": 3583,
+      "endMs": 3950,
+      "durationMs": 367
+    },
+    {
+      "text": "tragically",
+      "startMs": 3990,
+      "endMs": 4547,
+      "durationMs": 557
+    },
+    {
+      "text": "before",
+      "startMs": 4615,
+      "endMs": 4982,
+      "durationMs": 367
+    },
+    {
+      "text": "ten",
+      "startMs": 4996,
+      "endMs": 5349,
+      "durationMs": 353
+    }
+  ],
+  "audioDurationMs": 6456
+}

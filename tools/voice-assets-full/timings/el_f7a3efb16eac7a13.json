@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f7a3efb16eac7a13",
+  "fingerprint": "f7a3efb16eac7a130c1be13aa9fbad67f9821abc9c8323ff1b0c1ae33f71a4e1",
+  "text": "That frightens me, which is probably why I should consider it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3745,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "frightens",
+      "startMs": 362,
+      "endMs": 905,
+      "durationMs": 543
+    },
+    {
+      "text": "me",
+      "startMs": 933,
+      "endMs": 1110,
+      "durationMs": 177
+    },
+    {
+      "text": "which",
+      "startMs": 1463,
+      "endMs": 1680,
+      "durationMs": 217
+    },
+    {
+      "text": "is",
+      "startMs": 1721,
+      "endMs": 1830,
+      "durationMs": 109
+    },
+    {
+      "text": "probably",
+      "startMs": 1843,
+      "endMs": 2386,
+      "durationMs": 543
+    },
+    {
+      "text": "why",
+      "startMs": 2441,
+      "endMs": 2672,
+      "durationMs": 231
+    },
+    {
+      "text": "I",
+      "startMs": 2781,
+      "endMs": 2795,
+      "durationMs": 14
+    },
+    {
+      "text": "should",
+      "startMs": 2917,
+      "endMs": 3080,
+      "durationMs": 163
+    },
+    {
+      "text": "consider",
+      "startMs": 3107,
+      "endMs": 3569,
+      "durationMs": 462
+    },
+    {
+      "text": "it",
+      "startMs": 3623,
+      "endMs": 3745,
+      "durationMs": 122
+    }
+  ],
+  "audioDurationMs": 4872
+}

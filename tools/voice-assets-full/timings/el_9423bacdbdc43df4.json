@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9423bacdbdc43df4",
+  "fingerprint": "9423bacdbdc43df4ff92e90a955f46369a97e01be543b3a8bfa683017c9a6068",
+  "text": "the ability to recover from difficulty or change",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3569,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "ability",
+      "startMs": 281,
+      "endMs": 784,
+      "durationMs": 503
+    },
+    {
+      "text": "to",
+      "startMs": 892,
+      "endMs": 1069,
+      "durationMs": 177
+    },
+    {
+      "text": "recover",
+      "startMs": 1069,
+      "endMs": 1545,
+      "durationMs": 476
+    },
+    {
+      "text": "from",
+      "startMs": 1667,
+      "endMs": 1898,
+      "durationMs": 231
+    },
+    {
+      "text": "difficulty",
+      "startMs": 1939,
+      "endMs": 2591,
+      "durationMs": 652
+    },
+    {
+      "text": "or",
+      "startMs": 2767,
+      "endMs": 2957,
+      "durationMs": 190
+    },
+    {
+      "text": "change",
+      "startMs": 3026,
+      "endMs": 3569,
+      "durationMs": 543
+    }
+  ],
+  "audioDurationMs": 4728
+}

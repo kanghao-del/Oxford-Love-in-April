@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ae6033090d3e1710",
+  "fingerprint": "ae6033090d3e171052a65fb7d1b3d3ddcd2aa239a0120b2b00d334166e82567d",
+  "text": "Stay. If it is dreadful, I’ll need a witness. If it is dull, I’ll need entertainment.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7826,
+  "words": [
+    {
+      "text": "Stay",
+      "startMs": 104,
+      "endMs": 457,
+      "durationMs": 353
+    },
+    {
+      "text": "If",
+      "startMs": 1685,
+      "endMs": 1807,
+      "durationMs": 122
+    },
+    {
+      "text": "it",
+      "startMs": 1807,
+      "endMs": 1929,
+      "durationMs": 122
+    },
+    {
+      "text": "is",
+      "startMs": 1970,
+      "endMs": 2065,
+      "durationMs": 95
+    },
+    {
+      "text": "dreadful",
+      "startMs": 2079,
+      "endMs": 2690,
+      "durationMs": 611
+    },
+    {
+      "text": "I’ll",
+      "startMs": 2989,
+      "endMs": 3220,
+      "durationMs": 231
+    },
+    {
+      "text": "need",
+      "startMs": 3247,
+      "endMs": 3505,
+      "durationMs": 258
+    },
+    {
+      "text": "a",
+      "startMs": 3519,
+      "endMs": 3587,
+      "durationMs": 68
+    },
+    {
+      "text": "witness",
+      "startMs": 3601,
+      "endMs": 4063,
+      "durationMs": 462
+    },
+    {
+      "text": "If",
+      "startMs": 5258,
+      "endMs": 5380,
+      "durationMs": 122
+    },
+    {
+      "text": "it",
+      "startMs": 5394,
+      "endMs": 5503,
+      "durationMs": 109
+    },
+    {
+      "text": "is",
+      "startMs": 5543,
+      "endMs": 5652,
+      "durationMs": 109
+    },
+    {
+      "text": "dull",
+      "startMs": 5679,
+      "endMs": 6046,
+      "durationMs": 367
+    },
+    {
+      "text": "I’ll",
+      "startMs": 6399,
+      "endMs": 6657,
+      "durationMs": 258
+    },
+    {
+      "text": "need",
+      "startMs": 6685,
+      "endMs": 6970,
+      "durationMs": 285
+    },
+    {
+      "text": "entertainment",
+      "startMs": 6997,
+      "endMs": 7826,
+      "durationMs": 829
+    }
+  ],
+  "audioDurationMs": 8928
+}

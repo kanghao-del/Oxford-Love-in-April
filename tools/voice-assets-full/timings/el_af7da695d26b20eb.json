@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_af7da695d26b20eb",
+  "fingerprint": "af7da695d26b20eb3b5f3d568a60aba623f2e7a9c3f762508f377696248546ef",
+  "text": "With us, perhaps. You kept reaching for the weight before I could hide it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5394,
+  "words": [
+    {
+      "text": "With",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "us",
+      "startMs": 308,
+      "endMs": 539,
+      "durationMs": 231
+    },
+    {
+      "text": "perhaps",
+      "startMs": 729,
+      "endMs": 1272,
+      "durationMs": 543
+    },
+    {
+      "text": "You",
+      "startMs": 2405,
+      "endMs": 2554,
+      "durationMs": 149
+    },
+    {
+      "text": "kept",
+      "startMs": 2582,
+      "endMs": 2894,
+      "durationMs": 312
+    },
+    {
+      "text": "reaching",
+      "startMs": 2948,
+      "endMs": 3383,
+      "durationMs": 435
+    },
+    {
+      "text": "for",
+      "startMs": 3478,
+      "endMs": 3587,
+      "durationMs": 109
+    },
+    {
+      "text": "the",
+      "startMs": 3587,
+      "endMs": 3682,
+      "durationMs": 95
+    },
+    {
+      "text": "weight",
+      "startMs": 3696,
+      "endMs": 4008,
+      "durationMs": 312
+    },
+    {
+      "text": "before",
+      "startMs": 4171,
+      "endMs": 4551,
+      "durationMs": 380
+    },
+    {
+      "text": "I",
+      "startMs": 4565,
+      "endMs": 4647,
+      "durationMs": 82
+    },
+    {
+      "text": "could",
+      "startMs": 4742,
+      "endMs": 4864,
+      "durationMs": 122
+    },
+    {
+      "text": "hide",
+      "startMs": 4878,
+      "endMs": 5218,
+      "durationMs": 340
+    },
+    {
+      "text": "it",
+      "startMs": 5231,
+      "endMs": 5394,
+      "durationMs": 163
+    }
+  ],
+  "audioDurationMs": 6480
+}

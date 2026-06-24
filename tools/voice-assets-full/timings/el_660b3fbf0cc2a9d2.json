@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_660b3fbf0cc2a9d2",
+  "fingerprint": "660b3fbf0cc2a9d23c81c1d76c7af9a4430fa0e1fe8f8b8b287d92ce1839086c",
+  "text": "Excellent. You pass the first test, which I invented three seconds ago.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5692,
+  "words": [
+    {
+      "text": "Excellent",
+      "startMs": 104,
+      "endMs": 688,
+      "durationMs": 584
+    },
+    {
+      "text": "You",
+      "startMs": 1834,
+      "endMs": 1997,
+      "durationMs": 163
+    },
+    {
+      "text": "pass",
+      "startMs": 2011,
+      "endMs": 2337,
+      "durationMs": 326
+    },
+    {
+      "text": "the",
+      "startMs": 2378,
+      "endMs": 2500,
+      "durationMs": 122
+    },
+    {
+      "text": "first",
+      "startMs": 2514,
+      "endMs": 2867,
+      "durationMs": 353
+    },
+    {
+      "text": "test",
+      "startMs": 2908,
+      "endMs": 3343,
+      "durationMs": 435
+    },
+    {
+      "text": "which",
+      "startMs": 3723,
+      "endMs": 3900,
+      "durationMs": 177
+    },
+    {
+      "text": "I",
+      "startMs": 3940,
+      "endMs": 4035,
+      "durationMs": 95
+    },
+    {
+      "text": "invented",
+      "startMs": 4144,
+      "endMs": 4579,
+      "durationMs": 435
+    },
+    {
+      "text": "three",
+      "startMs": 4620,
+      "endMs": 4865,
+      "durationMs": 245
+    },
+    {
+      "text": "seconds",
+      "startMs": 4946,
+      "endMs": 5354,
+      "durationMs": 408
+    },
+    {
+      "text": "ago",
+      "startMs": 5380,
+      "endMs": 5692,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 6816
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a58b8120ec3d438d",
+  "fingerprint": "a58b8120ec3d438df1bcbea670d7ca30f159c216ed37835f048c141209a8f158",
+  "text": "Groundwater, insurance refusals, the week a damp house takes to smell normal again. Maps prefer clean edges.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8695,
+  "words": [
+    {
+      "text": "Groundwater",
+      "startMs": 104,
+      "endMs": 919,
+      "durationMs": 815
+    },
+    {
+      "text": "insurance",
+      "startMs": 1123,
+      "endMs": 1870,
+      "durationMs": 747
+    },
+    {
+      "text": "refusals",
+      "startMs": 1925,
+      "endMs": 2577,
+      "durationMs": 652
+    },
+    {
+      "text": "the",
+      "startMs": 2985,
+      "endMs": 3134,
+      "durationMs": 149
+    },
+    {
+      "text": "week",
+      "startMs": 3148,
+      "endMs": 3420,
+      "durationMs": 272
+    },
+    {
+      "text": "a",
+      "startMs": 3433,
+      "endMs": 3487,
+      "durationMs": 54
+    },
+    {
+      "text": "damp",
+      "startMs": 3501,
+      "endMs": 3841,
+      "durationMs": 340
+    },
+    {
+      "text": "house",
+      "startMs": 3882,
+      "endMs": 4167,
+      "durationMs": 285
+    },
+    {
+      "text": "takes",
+      "startMs": 4262,
+      "endMs": 4561,
+      "durationMs": 299
+    },
+    {
+      "text": "to",
+      "startMs": 4629,
+      "endMs": 4778,
+      "durationMs": 149
+    },
+    {
+      "text": "smell",
+      "startMs": 4778,
+      "endMs": 5104,
+      "durationMs": 326
+    },
+    {
+      "text": "normal",
+      "startMs": 5118,
+      "endMs": 5458,
+      "durationMs": 340
+    },
+    {
+      "text": "again",
+      "startMs": 5498,
+      "endMs": 5824,
+      "durationMs": 326
+    },
+    {
+      "text": "Maps",
+      "startMs": 6929,
+      "endMs": 7296,
+      "durationMs": 367
+    },
+    {
+      "text": "prefer",
+      "startMs": 7351,
+      "endMs": 7772,
+      "durationMs": 421
+    },
+    {
+      "text": "clean",
+      "startMs": 7853,
+      "endMs": 8206,
+      "durationMs": 353
+    },
+    {
+      "text": "edges",
+      "startMs": 8274,
+      "endMs": 8695,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 9864
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_54f82e9118b95602",
+  "fingerprint": "54f82e9118b95602d5d5aeb75317c67eba0e9a5a2183f3bda97d6b3d7abe714f",
+  "text": "You always know when presence is more useful than a speech.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3624,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "always",
+      "startMs": 281,
+      "endMs": 743,
+      "durationMs": 462
+    },
+    {
+      "text": "know",
+      "startMs": 784,
+      "endMs": 1042,
+      "durationMs": 258
+    },
+    {
+      "text": "when",
+      "startMs": 1123,
+      "endMs": 1300,
+      "durationMs": 177
+    },
+    {
+      "text": "presence",
+      "startMs": 1327,
+      "endMs": 1830,
+      "durationMs": 503
+    },
+    {
+      "text": "is",
+      "startMs": 1911,
+      "endMs": 2115,
+      "durationMs": 204
+    },
+    {
+      "text": "more",
+      "startMs": 2129,
+      "endMs": 2387,
+      "durationMs": 258
+    },
+    {
+      "text": "useful",
+      "startMs": 2401,
+      "endMs": 2944,
+      "durationMs": 543
+    },
+    {
+      "text": "than",
+      "startMs": 2971,
+      "endMs": 3093,
+      "durationMs": 122
+    },
+    {
+      "text": "a",
+      "startMs": 3134,
+      "endMs": 3202,
+      "durationMs": 68
+    },
+    {
+      "text": "speech",
+      "startMs": 3216,
+      "endMs": 3624,
+      "durationMs": 408
+    }
+  ],
+  "audioDurationMs": 4872
+}

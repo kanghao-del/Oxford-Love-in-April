@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0e189fd967488cb0",
+  "fingerprint": "0e189fd967488cb0fcdcc51eefe8119993c28865f54e4b210dc5fcd3b4b6e6ea",
+  "text": "There’s a clipping inside—from the Cherwell flood protests, twenty-five years ago.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5362,
+  "words": [
+    {
+      "text": "There’s",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "a",
+      "startMs": 281,
+      "endMs": 376,
+      "durationMs": 95
+    },
+    {
+      "text": "clipping",
+      "startMs": 376,
+      "endMs": 770,
+      "durationMs": 394
+    },
+    {
+      "text": "inside",
+      "startMs": 838,
+      "endMs": 1368,
+      "durationMs": 530
+    },
+    {
+      "text": "from",
+      "startMs": 1612,
+      "endMs": 1924,
+      "durationMs": 312
+    },
+    {
+      "text": "the",
+      "startMs": 1952,
+      "endMs": 2061,
+      "durationMs": 109
+    },
+    {
+      "text": "Cherwell",
+      "startMs": 2074,
+      "endMs": 2631,
+      "durationMs": 557
+    },
+    {
+      "text": "flood",
+      "startMs": 2672,
+      "endMs": 2957,
+      "durationMs": 285
+    },
+    {
+      "text": "protests",
+      "startMs": 3012,
+      "endMs": 3664,
+      "durationMs": 652
+    },
+    {
+      "text": "twenty-five",
+      "startMs": 3922,
+      "endMs": 4805,
+      "durationMs": 883
+    },
+    {
+      "text": "years",
+      "startMs": 4819,
+      "endMs": 5050,
+      "durationMs": 231
+    },
+    {
+      "text": "ago",
+      "startMs": 5050,
+      "endMs": 5362,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 6480
+}

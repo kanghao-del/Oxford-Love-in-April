@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0adfbeceef1a0d23",
+  "fingerprint": "0adfbeceef1a0d23fa5a4b95b5e5209050f2b6e911a41f13b9a4a16bd95eb08c",
+  "text": "Mrs Evans has invited everyone to tea. Apparently historical repair requires several cakes.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7310,
+  "words": [
+    {
+      "text": "Mrs",
+      "startMs": 104,
+      "endMs": 484,
+      "durationMs": 380
+    },
+    {
+      "text": "Evans",
+      "startMs": 498,
+      "endMs": 960,
+      "durationMs": 462
+    },
+    {
+      "text": "has",
+      "startMs": 1001,
+      "endMs": 1205,
+      "durationMs": 204
+    },
+    {
+      "text": "invited",
+      "startMs": 1205,
+      "endMs": 1830,
+      "durationMs": 625
+    },
+    {
+      "text": "everyone",
+      "startMs": 1884,
+      "endMs": 2414,
+      "durationMs": 530
+    },
+    {
+      "text": "to",
+      "startMs": 2468,
+      "endMs": 2604,
+      "durationMs": 136
+    },
+    {
+      "text": "tea",
+      "startMs": 2604,
+      "endMs": 2835,
+      "durationMs": 231
+    },
+    {
+      "text": "Apparently",
+      "startMs": 3967,
+      "endMs": 4606,
+      "durationMs": 639
+    },
+    {
+      "text": "historical",
+      "startMs": 4674,
+      "endMs": 5353,
+      "durationMs": 679
+    },
+    {
+      "text": "repair",
+      "startMs": 5367,
+      "endMs": 5788,
+      "durationMs": 421
+    },
+    {
+      "text": "requires",
+      "startMs": 5897,
+      "endMs": 6522,
+      "durationMs": 625
+    },
+    {
+      "text": "several",
+      "startMs": 6549,
+      "endMs": 6929,
+      "durationMs": 380
+    },
+    {
+      "text": "cakes",
+      "startMs": 6943,
+      "endMs": 7310,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 8544
+}

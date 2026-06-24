@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9c0ca4f60b7144c1",
+  "fingerprint": "9c0ca4f60b7144c1c92f92f27367c4522f4bac7f6269197d70af660d89384725",
+  "text": "a difference between statements that cannot both be true",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3351,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "difference",
+      "startMs": 172,
+      "endMs": 661,
+      "durationMs": 489
+    },
+    {
+      "text": "between",
+      "startMs": 729,
+      "endMs": 1109,
+      "durationMs": 380
+    },
+    {
+      "text": "statements",
+      "startMs": 1178,
+      "endMs": 1749,
+      "durationMs": 571
+    },
+    {
+      "text": "that",
+      "startMs": 1884,
+      "endMs": 2074,
+      "durationMs": 190
+    },
+    {
+      "text": "cannot",
+      "startMs": 2102,
+      "endMs": 2469,
+      "durationMs": 367
+    },
+    {
+      "text": "both",
+      "startMs": 2550,
+      "endMs": 2808,
+      "durationMs": 258
+    },
+    {
+      "text": "be",
+      "startMs": 2876,
+      "endMs": 2985,
+      "durationMs": 109
+    },
+    {
+      "text": "true",
+      "startMs": 3039,
+      "endMs": 3351,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 4464
+}

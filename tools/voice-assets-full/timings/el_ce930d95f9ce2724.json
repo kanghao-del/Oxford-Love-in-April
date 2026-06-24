@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ce930d95f9ce2724",
+  "fingerprint": "ce930d95f9ce27249d8f61b702f4f8c02512423a276e694f444c58e77030c1f1",
+  "text": "Come with me. If I stay, I’ll either forgive too quickly or say something designed only to wound.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7758,
+  "words": [
+    {
+      "text": "Come",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "with",
+      "startMs": 376,
+      "endMs": 539,
+      "durationMs": 163
+    },
+    {
+      "text": "me",
+      "startMs": 580,
+      "endMs": 743,
+      "durationMs": 163
+    },
+    {
+      "text": "If",
+      "startMs": 1875,
+      "endMs": 1997,
+      "durationMs": 122
+    },
+    {
+      "text": "I",
+      "startMs": 2065,
+      "endMs": 2160,
+      "durationMs": 95
+    },
+    {
+      "text": "stay",
+      "startMs": 2269,
+      "endMs": 2568,
+      "durationMs": 299
+    },
+    {
+      "text": "I’ll",
+      "startMs": 3111,
+      "endMs": 3505,
+      "durationMs": 394
+    },
+    {
+      "text": "either",
+      "startMs": 3587,
+      "endMs": 3899,
+      "durationMs": 312
+    },
+    {
+      "text": "forgive",
+      "startMs": 3913,
+      "endMs": 4225,
+      "durationMs": 312
+    },
+    {
+      "text": "too",
+      "startMs": 4280,
+      "endMs": 4484,
+      "durationMs": 204
+    },
+    {
+      "text": "quickly",
+      "startMs": 4552,
+      "endMs": 5000,
+      "durationMs": 448
+    },
+    {
+      "text": "or",
+      "startMs": 5163,
+      "endMs": 5448,
+      "durationMs": 285
+    },
+    {
+      "text": "say",
+      "startMs": 5516,
+      "endMs": 5720,
+      "durationMs": 204
+    },
+    {
+      "text": "something",
+      "startMs": 5802,
+      "endMs": 6196,
+      "durationMs": 394
+    },
+    {
+      "text": "designed",
+      "startMs": 6223,
+      "endMs": 6726,
+      "durationMs": 503
+    },
+    {
+      "text": "only",
+      "startMs": 6793,
+      "endMs": 7105,
+      "durationMs": 312
+    },
+    {
+      "text": "to",
+      "startMs": 7147,
+      "endMs": 7269,
+      "durationMs": 122
+    },
+    {
+      "text": "wound",
+      "startMs": 7269,
+      "endMs": 7758,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 8832
+}

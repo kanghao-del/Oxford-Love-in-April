@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_57da151536b54f04",
+  "fingerprint": "57da151536b54f04f7a6bb3b3116f4c2286b95d8603af9635f605075cca7297d",
+  "text": "Noor placed it at the front. Not hidden in correspondence. Not buried beneath rowing.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7500,
+  "words": [
+    {
+      "text": "Noor",
+      "startMs": 104,
+      "endMs": 349,
+      "durationMs": 245
+    },
+    {
+      "text": "placed",
+      "startMs": 390,
+      "endMs": 757,
+      "durationMs": 367
+    },
+    {
+      "text": "it",
+      "startMs": 797,
+      "endMs": 919,
+      "durationMs": 122
+    },
+    {
+      "text": "at",
+      "startMs": 960,
+      "endMs": 1082,
+      "durationMs": 122
+    },
+    {
+      "text": "the",
+      "startMs": 1083,
+      "endMs": 1205,
+      "durationMs": 122
+    },
+    {
+      "text": "front",
+      "startMs": 1218,
+      "endMs": 1639,
+      "durationMs": 421
+    },
+    {
+      "text": "Not",
+      "startMs": 2785,
+      "endMs": 3070,
+      "durationMs": 285
+    },
+    {
+      "text": "hidden",
+      "startMs": 3139,
+      "endMs": 3451,
+      "durationMs": 312
+    },
+    {
+      "text": "in",
+      "startMs": 3519,
+      "endMs": 3682,
+      "durationMs": 163
+    },
+    {
+      "text": "correspondence",
+      "startMs": 3723,
+      "endMs": 4606,
+      "durationMs": 883
+    },
+    {
+      "text": "Not",
+      "startMs": 5802,
+      "endMs": 6087,
+      "durationMs": 285
+    },
+    {
+      "text": "buried",
+      "startMs": 6182,
+      "endMs": 6549,
+      "durationMs": 367
+    },
+    {
+      "text": "beneath",
+      "startMs": 6617,
+      "endMs": 7011,
+      "durationMs": 394
+    },
+    {
+      "text": "rowing",
+      "startMs": 7092,
+      "endMs": 7500,
+      "durationMs": 408
+    }
+  ],
+  "audioDurationMs": 8640
+}

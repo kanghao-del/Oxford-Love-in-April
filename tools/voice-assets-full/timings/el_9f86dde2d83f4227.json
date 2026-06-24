@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_9f86dde2d83f4227",
+  "fingerprint": "9f86dde2d83f4227b3555e8ba4602d310c90da790df4ee615d05c02f1999b7d8",
+  "text": "Then your aunt has already outwitted Oxford. Come on—the city is prettier before your socks surrender.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7309,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "your",
+      "startMs": 349,
+      "endMs": 471,
+      "durationMs": 122
+    },
+    {
+      "text": "aunt",
+      "startMs": 539,
+      "endMs": 784,
+      "durationMs": 245
+    },
+    {
+      "text": "has",
+      "startMs": 865,
+      "endMs": 1042,
+      "durationMs": 177
+    },
+    {
+      "text": "already",
+      "startMs": 1055,
+      "endMs": 1571,
+      "durationMs": 516
+    },
+    {
+      "text": "outwitted",
+      "startMs": 1653,
+      "endMs": 2196,
+      "durationMs": 543
+    },
+    {
+      "text": "Oxford",
+      "startMs": 2224,
+      "endMs": 2767,
+      "durationMs": 543
+    },
+    {
+      "text": "Come",
+      "startMs": 3859,
+      "endMs": 4036,
+      "durationMs": 177
+    },
+    {
+      "text": "on",
+      "startMs": 4117,
+      "endMs": 4280,
+      "durationMs": 163
+    },
+    {
+      "text": "the",
+      "startMs": 4552,
+      "endMs": 4701,
+      "durationMs": 149
+    },
+    {
+      "text": "city",
+      "startMs": 4715,
+      "endMs": 5068,
+      "durationMs": 353
+    },
+    {
+      "text": "is",
+      "startMs": 5163,
+      "endMs": 5231,
+      "durationMs": 68
+    },
+    {
+      "text": "prettier",
+      "startMs": 5245,
+      "endMs": 5721,
+      "durationMs": 476
+    },
+    {
+      "text": "before",
+      "startMs": 5829,
+      "endMs": 6277,
+      "durationMs": 448
+    },
+    {
+      "text": "your",
+      "startMs": 6291,
+      "endMs": 6400,
+      "durationMs": 109
+    },
+    {
+      "text": "socks",
+      "startMs": 6454,
+      "endMs": 6753,
+      "durationMs": 299
+    },
+    {
+      "text": "surrender",
+      "startMs": 6793,
+      "endMs": 7309,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 8352
+}

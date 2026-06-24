@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a5e5455ed159be0c",
+  "fingerprint": "a5e5455ed159be0c86d79881349a203c0f14ef8253631b7e9de66cdcdc167794",
+  "text": "I’m Eleanor Vale, second-year history student, occasional guide, chronic over-committer.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6191,
+  "words": [
+    {
+      "text": "I’m",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "Eleanor",
+      "startMs": 322,
+      "endMs": 770,
+      "durationMs": 448
+    },
+    {
+      "text": "Vale",
+      "startMs": 784,
+      "endMs": 1110,
+      "durationMs": 326
+    },
+    {
+      "text": "second-year",
+      "startMs": 1422,
+      "endMs": 2237,
+      "durationMs": 815
+    },
+    {
+      "text": "history",
+      "startMs": 2292,
+      "endMs": 2659,
+      "durationMs": 367
+    },
+    {
+      "text": "student",
+      "startMs": 2727,
+      "endMs": 3216,
+      "durationMs": 489
+    },
+    {
+      "text": "occasional",
+      "startMs": 3718,
+      "endMs": 4302,
+      "durationMs": 584
+    },
+    {
+      "text": "guide",
+      "startMs": 4303,
+      "endMs": 4711,
+      "durationMs": 408
+    },
+    {
+      "text": "chronic",
+      "startMs": 4982,
+      "endMs": 5485,
+      "durationMs": 503
+    },
+    {
+      "text": "over-committer",
+      "startMs": 5539,
+      "endMs": 6191,
+      "durationMs": 652
+    }
+  ],
+  "audioDurationMs": 7272
+}

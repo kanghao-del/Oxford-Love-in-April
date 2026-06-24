@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_bcd369d8302a4a1b",
+  "fingerprint": "bcd369d8302a4a1b1b25792b22967575008686583be56b78f57494a23898f14d",
+  "text": "language intended to persuade, sometimes without enough substance",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4412,
+  "words": [
+    {
+      "text": "language",
+      "startMs": 104,
+      "endMs": 566,
+      "durationMs": 462
+    },
+    {
+      "text": "intended",
+      "startMs": 621,
+      "endMs": 1151,
+      "durationMs": 530
+    },
+    {
+      "text": "to",
+      "startMs": 1164,
+      "endMs": 1300,
+      "durationMs": 136
+    },
+    {
+      "text": "persuade",
+      "startMs": 1300,
+      "endMs": 1843,
+      "durationMs": 543
+    },
+    {
+      "text": "sometimes",
+      "startMs": 2088,
+      "endMs": 3026,
+      "durationMs": 938
+    },
+    {
+      "text": "without",
+      "startMs": 3066,
+      "endMs": 3446,
+      "durationMs": 380
+    },
+    {
+      "text": "enough",
+      "startMs": 3474,
+      "endMs": 3759,
+      "durationMs": 285
+    },
+    {
+      "text": "substance",
+      "startMs": 3814,
+      "endMs": 4412,
+      "durationMs": 598
+    }
+  ],
+  "audioDurationMs": 5592
+}

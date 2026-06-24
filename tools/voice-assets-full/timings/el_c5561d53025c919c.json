@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c5561d53025c919c",
+  "fingerprint": "c5561d53025c919c94f45a3e32f000b222259c9dab7a1e71c1d3495fa9f29bba",
+  "text": "Exactly. News is often a contest over which pattern becomes visible.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5558,
+  "words": [
+    {
+      "text": "Exactly",
+      "startMs": 104,
+      "endMs": 756,
+      "durationMs": 652
+    },
+    {
+      "text": "News",
+      "startMs": 1875,
+      "endMs": 2255,
+      "durationMs": 380
+    },
+    {
+      "text": "is",
+      "startMs": 2255,
+      "endMs": 2377,
+      "durationMs": 122
+    },
+    {
+      "text": "often",
+      "startMs": 2391,
+      "endMs": 2785,
+      "durationMs": 394
+    },
+    {
+      "text": "a",
+      "startMs": 2812,
+      "endMs": 2866,
+      "durationMs": 54
+    },
+    {
+      "text": "contest",
+      "startMs": 2880,
+      "endMs": 3478,
+      "durationMs": 598
+    },
+    {
+      "text": "over",
+      "startMs": 3573,
+      "endMs": 3885,
+      "durationMs": 312
+    },
+    {
+      "text": "which",
+      "startMs": 3899,
+      "endMs": 4089,
+      "durationMs": 190
+    },
+    {
+      "text": "pattern",
+      "startMs": 4158,
+      "endMs": 4538,
+      "durationMs": 380
+    },
+    {
+      "text": "becomes",
+      "startMs": 4647,
+      "endMs": 5068,
+      "durationMs": 421
+    },
+    {
+      "text": "visible",
+      "startMs": 5082,
+      "endMs": 5558,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 6600
+}

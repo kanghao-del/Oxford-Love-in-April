@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c9bbd433917bc6de",
+  "fingerprint": "c9bbd433917bc6de413d9aeb6ca50283dded31b7fac1d2a4e675004f08776cdb",
+  "text": "attractively unusual or old-fashioned",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2876,
+  "words": [
+    {
+      "text": "attractively",
+      "startMs": 104,
+      "endMs": 838,
+      "durationMs": 734
+    },
+    {
+      "text": "unusual",
+      "startMs": 933,
+      "endMs": 1653,
+      "durationMs": 720
+    },
+    {
+      "text": "or",
+      "startMs": 1721,
+      "endMs": 1938,
+      "durationMs": 217
+    },
+    {
+      "text": "old-fashioned",
+      "startMs": 1966,
+      "endMs": 2876,
+      "durationMs": 910
+    }
+  ],
+  "audioDurationMs": 3936
+}

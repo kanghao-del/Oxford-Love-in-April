@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_fee08d37a99adfa4",
+  "fingerprint": "fee08d37a99adfa45f889f0bc5c65b2fb9116d95cd55b91464d46e26d0542fef",
+  "text": "Oxford rarely distinguishes between the two. Here—the old protest made the front page for one day, then vanished.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8519,
+  "words": [
+    {
+      "text": "Oxford",
+      "startMs": 104,
+      "endMs": 552,
+      "durationMs": 448
+    },
+    {
+      "text": "rarely",
+      "startMs": 607,
+      "endMs": 987,
+      "durationMs": 380
+    },
+    {
+      "text": "distinguishes",
+      "startMs": 1028,
+      "endMs": 1870,
+      "durationMs": 842
+    },
+    {
+      "text": "between",
+      "startMs": 1925,
+      "endMs": 2333,
+      "durationMs": 408
+    },
+    {
+      "text": "the",
+      "startMs": 2346,
+      "endMs": 2441,
+      "durationMs": 95
+    },
+    {
+      "text": "two",
+      "startMs": 2441,
+      "endMs": 2726,
+      "durationMs": 285
+    },
+    {
+      "text": "Here",
+      "startMs": 3845,
+      "endMs": 4076,
+      "durationMs": 231
+    },
+    {
+      "text": "the",
+      "startMs": 4470,
+      "endMs": 4633,
+      "durationMs": 163
+    },
+    {
+      "text": "old",
+      "startMs": 4715,
+      "endMs": 4960,
+      "durationMs": 245
+    },
+    {
+      "text": "protest",
+      "startMs": 5027,
+      "endMs": 5543,
+      "durationMs": 516
+    },
+    {
+      "text": "made",
+      "startMs": 5652,
+      "endMs": 5869,
+      "durationMs": 217
+    },
+    {
+      "text": "the",
+      "startMs": 5870,
+      "endMs": 5992,
+      "durationMs": 122
+    },
+    {
+      "text": "front",
+      "startMs": 6005,
+      "endMs": 6317,
+      "durationMs": 312
+    },
+    {
+      "text": "page",
+      "startMs": 6359,
+      "endMs": 6699,
+      "durationMs": 340
+    },
+    {
+      "text": "for",
+      "startMs": 6766,
+      "endMs": 6902,
+      "durationMs": 136
+    },
+    {
+      "text": "one",
+      "startMs": 6916,
+      "endMs": 7147,
+      "durationMs": 231
+    },
+    {
+      "text": "day",
+      "startMs": 7201,
+      "endMs": 7446,
+      "durationMs": 245
+    },
+    {
+      "text": "then",
+      "startMs": 7745,
+      "endMs": 7976,
+      "durationMs": 231
+    },
+    {
+      "text": "vanished",
+      "startMs": 8030,
+      "endMs": 8519,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 9600
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e6d0bffe78dac2ed",
+  "fingerprint": "e6d0bffe78dac2ed18059b0eb0bded82af6794cd43fe79e2d51cfbe459262671",
+  "text": "outwit",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 634,
+  "words": [
+    {
+      "text": "outwit",
+      "startMs": 104,
+      "endMs": 634,
+      "durationMs": 530
+    }
+  ],
+  "audioDurationMs": 1800
+}

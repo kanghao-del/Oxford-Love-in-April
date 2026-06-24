@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ad7276cb0a3e3bee",
+  "fingerprint": "ad7276cb0a3e3bee4c1f66b2fae56790783896cf88c33ee642ead8ae8db55c37",
+  "text": "The official Oxford fragrance. The unofficial one is wet wool in a library.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5693,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "official",
+      "startMs": 267,
+      "endMs": 675,
+      "durationMs": 408
+    },
+    {
+      "text": "Oxford",
+      "startMs": 729,
+      "endMs": 1218,
+      "durationMs": 489
+    },
+    {
+      "text": "fragrance",
+      "startMs": 1273,
+      "endMs": 1871,
+      "durationMs": 598
+    },
+    {
+      "text": "The",
+      "startMs": 3057,
+      "endMs": 3125,
+      "durationMs": 68
+    },
+    {
+      "text": "unofficial",
+      "startMs": 3220,
+      "endMs": 3804,
+      "durationMs": 584
+    },
+    {
+      "text": "one",
+      "startMs": 3804,
+      "endMs": 4076,
+      "durationMs": 272
+    },
+    {
+      "text": "is",
+      "startMs": 4212,
+      "endMs": 4484,
+      "durationMs": 272
+    },
+    {
+      "text": "wet",
+      "startMs": 4497,
+      "endMs": 4728,
+      "durationMs": 231
+    },
+    {
+      "text": "wool",
+      "startMs": 4783,
+      "endMs": 4987,
+      "durationMs": 204
+    },
+    {
+      "text": "in",
+      "startMs": 5000,
+      "endMs": 5082,
+      "durationMs": 82
+    },
+    {
+      "text": "a",
+      "startMs": 5122,
+      "endMs": 5176,
+      "durationMs": 54
+    },
+    {
+      "text": "library",
+      "startMs": 5190,
+      "endMs": 5693,
+      "durationMs": 503
+    }
+  ],
+  "audioDurationMs": 6768
+}

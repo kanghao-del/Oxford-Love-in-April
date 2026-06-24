@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4f74ab614464a35d",
+  "fingerprint": "4f74ab614464a35dfaf7d289f2e8f554e682d62d6c0fd7eeb0719fbe72a5f391",
+  "text": "Only details: burnt toast, a blue bicycle, bells at two in the morning. Never the reason she came home.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8260,
+  "words": [
+    {
+      "text": "Only",
+      "startMs": 104,
+      "endMs": 416,
+      "durationMs": 312
+    },
+    {
+      "text": "details",
+      "startMs": 458,
+      "endMs": 1083,
+      "durationMs": 625
+    },
+    {
+      "text": "burnt",
+      "startMs": 1517,
+      "endMs": 1911,
+      "durationMs": 394
+    },
+    {
+      "text": "toast",
+      "startMs": 1925,
+      "endMs": 2360,
+      "durationMs": 435
+    },
+    {
+      "text": "a",
+      "startMs": 2645,
+      "endMs": 2686,
+      "durationMs": 41
+    },
+    {
+      "text": "blue",
+      "startMs": 2740,
+      "endMs": 2998,
+      "durationMs": 258
+    },
+    {
+      "text": "bicycle",
+      "startMs": 3026,
+      "endMs": 3624,
+      "durationMs": 598
+    },
+    {
+      "text": "bells",
+      "startMs": 3895,
+      "endMs": 4221,
+      "durationMs": 326
+    },
+    {
+      "text": "at",
+      "startMs": 4235,
+      "endMs": 4371,
+      "durationMs": 136
+    },
+    {
+      "text": "two",
+      "startMs": 4398,
+      "endMs": 4643,
+      "durationMs": 245
+    },
+    {
+      "text": "in",
+      "startMs": 4751,
+      "endMs": 4805,
+      "durationMs": 54
+    },
+    {
+      "text": "the",
+      "startMs": 4819,
+      "endMs": 4928,
+      "durationMs": 109
+    },
+    {
+      "text": "morning",
+      "startMs": 4941,
+      "endMs": 5376,
+      "durationMs": 435
+    },
+    {
+      "text": "Never",
+      "startMs": 6454,
+      "endMs": 6794,
+      "durationMs": 340
+    },
+    {
+      "text": "the",
+      "startMs": 6807,
+      "endMs": 6929,
+      "durationMs": 122
+    },
+    {
+      "text": "reason",
+      "startMs": 6943,
+      "endMs": 7323,
+      "durationMs": 380
+    },
+    {
+      "text": "she",
+      "startMs": 7391,
+      "endMs": 7554,
+      "durationMs": 163
+    },
+    {
+      "text": "came",
+      "startMs": 7609,
+      "endMs": 7881,
+      "durationMs": 272
+    },
+    {
+      "text": "home",
+      "startMs": 7948,
+      "endMs": 8260,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 9360
+}

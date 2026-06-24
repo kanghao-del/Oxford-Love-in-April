@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_67fcae2699181762",
+  "fingerprint": "67fcae2699181762c934cff3120e87a401c2e0092941265f38d10d5518450a62",
+  "text": "You arrived twelve minutes ago and already my family history has recruited you.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5471,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "arrived",
+      "startMs": 295,
+      "endMs": 757,
+      "durationMs": 462
+    },
+    {
+      "text": "twelve",
+      "startMs": 865,
+      "endMs": 1245,
+      "durationMs": 380
+    },
+    {
+      "text": "minutes",
+      "startMs": 1273,
+      "endMs": 1585,
+      "durationMs": 312
+    },
+    {
+      "text": "ago",
+      "startMs": 1626,
+      "endMs": 1938,
+      "durationMs": 312
+    },
+    {
+      "text": "and",
+      "startMs": 2115,
+      "endMs": 2604,
+      "durationMs": 489
+    },
+    {
+      "text": "already",
+      "startMs": 2645,
+      "endMs": 3161,
+      "durationMs": 516
+    },
+    {
+      "text": "my",
+      "startMs": 3189,
+      "endMs": 3298,
+      "durationMs": 109
+    },
+    {
+      "text": "family",
+      "startMs": 3379,
+      "endMs": 3773,
+      "durationMs": 394
+    },
+    {
+      "text": "history",
+      "startMs": 3827,
+      "endMs": 4221,
+      "durationMs": 394
+    },
+    {
+      "text": "has",
+      "startMs": 4371,
+      "endMs": 4670,
+      "durationMs": 299
+    },
+    {
+      "text": "recruited",
+      "startMs": 4697,
+      "endMs": 5227,
+      "durationMs": 530
+    },
+    {
+      "text": "you",
+      "startMs": 5254,
+      "endMs": 5471,
+      "durationMs": 217
+    }
+  ],
+  "audioDurationMs": 6528
+}

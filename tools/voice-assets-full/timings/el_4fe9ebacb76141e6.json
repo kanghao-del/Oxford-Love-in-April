@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_4fe9ebacb76141e6",
+  "fingerprint": "4fe9ebacb76141e6000b5ed9a4df8e94110bbdcb719fb1f824987195e4499502",
+  "text": "an estimate of a future situation based on current information",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4181,
+  "words": [
+    {
+      "text": "an",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "estimate",
+      "startMs": 240,
+      "endMs": 783,
+      "durationMs": 543
+    },
+    {
+      "text": "of",
+      "startMs": 852,
+      "endMs": 961,
+      "durationMs": 109
+    },
+    {
+      "text": "a",
+      "startMs": 1001,
+      "endMs": 1055,
+      "durationMs": 54
+    },
+    {
+      "text": "future",
+      "startMs": 1069,
+      "endMs": 1504,
+      "durationMs": 435
+    },
+    {
+      "text": "situation",
+      "startMs": 1517,
+      "endMs": 2196,
+      "durationMs": 679
+    },
+    {
+      "text": "based",
+      "startMs": 2401,
+      "endMs": 2741,
+      "durationMs": 340
+    },
+    {
+      "text": "on",
+      "startMs": 2822,
+      "endMs": 2944,
+      "durationMs": 122
+    },
+    {
+      "text": "current",
+      "startMs": 2985,
+      "endMs": 3406,
+      "durationMs": 421
+    },
+    {
+      "text": "information",
+      "startMs": 3420,
+      "endMs": 4181,
+      "durationMs": 761
+    }
+  ],
+  "audioDurationMs": 5280
+}

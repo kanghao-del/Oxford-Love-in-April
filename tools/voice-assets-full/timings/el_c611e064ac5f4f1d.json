@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c611e064ac5f4f1d",
+  "fingerprint": "c611e064ac5f4f1d5ff94fe601945e055758f4e66163ce53865dc68288216867",
+  "text": "It’s dreadful. You look like a very earnest sofa, and somehow I adore it.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5693,
+  "words": [
+    {
+      "text": "It’s",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "dreadful",
+      "startMs": 322,
+      "endMs": 920,
+      "durationMs": 598
+    },
+    {
+      "text": "You",
+      "startMs": 2024,
+      "endMs": 2187,
+      "durationMs": 163
+    },
+    {
+      "text": "look",
+      "startMs": 2201,
+      "endMs": 2391,
+      "durationMs": 190
+    },
+    {
+      "text": "like",
+      "startMs": 2405,
+      "endMs": 2609,
+      "durationMs": 204
+    },
+    {
+      "text": "a",
+      "startMs": 2663,
+      "endMs": 2717,
+      "durationMs": 54
+    },
+    {
+      "text": "very",
+      "startMs": 2731,
+      "endMs": 3016,
+      "durationMs": 285
+    },
+    {
+      "text": "earnest",
+      "startMs": 3098,
+      "endMs": 3424,
+      "durationMs": 326
+    },
+    {
+      "text": "sofa",
+      "startMs": 3438,
+      "endMs": 3886,
+      "durationMs": 448
+    },
+    {
+      "text": "and",
+      "startMs": 4185,
+      "endMs": 4457,
+      "durationMs": 272
+    },
+    {
+      "text": "somehow",
+      "startMs": 4524,
+      "endMs": 4959,
+      "durationMs": 435
+    },
+    {
+      "text": "I",
+      "startMs": 5054,
+      "endMs": 5095,
+      "durationMs": 41
+    },
+    {
+      "text": "adore",
+      "startMs": 5217,
+      "endMs": 5502,
+      "durationMs": 285
+    },
+    {
+      "text": "it",
+      "startMs": 5557,
+      "endMs": 5693,
+      "durationMs": 136
+    }
+  ],
+  "audioDurationMs": 6792
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b37bdc8ce2e5d37a",
+  "fingerprint": "b37bdc8ce2e5d37a7b63f76bd8f7bbf82027d9e8bbcffff9345a6c3da7fc3e63",
+  "text": "Dr Shaw replied. She will speak off the record at five, in the Botanic Garden.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6128,
+  "words": [
+    {
+      "text": "Dr",
+      "startMs": 104,
+      "endMs": 539,
+      "durationMs": 435
+    },
+    {
+      "text": "Shaw",
+      "startMs": 566,
+      "endMs": 797,
+      "durationMs": 231
+    },
+    {
+      "text": "replied",
+      "startMs": 865,
+      "endMs": 1449,
+      "durationMs": 584
+    },
+    {
+      "text": "She",
+      "startMs": 2568,
+      "endMs": 2745,
+      "durationMs": 177
+    },
+    {
+      "text": "will",
+      "startMs": 2799,
+      "endMs": 2935,
+      "durationMs": 136
+    },
+    {
+      "text": "speak",
+      "startMs": 2948,
+      "endMs": 3288,
+      "durationMs": 340
+    },
+    {
+      "text": "off",
+      "startMs": 3315,
+      "endMs": 3464,
+      "durationMs": 149
+    },
+    {
+      "text": "the",
+      "startMs": 3505,
+      "endMs": 3614,
+      "durationMs": 109
+    },
+    {
+      "text": "record",
+      "startMs": 3641,
+      "endMs": 4062,
+      "durationMs": 421
+    },
+    {
+      "text": "at",
+      "startMs": 4076,
+      "endMs": 4171,
+      "durationMs": 95
+    },
+    {
+      "text": "five",
+      "startMs": 4212,
+      "endMs": 4660,
+      "durationMs": 448
+    },
+    {
+      "text": "in",
+      "startMs": 4810,
+      "endMs": 5068,
+      "durationMs": 258
+    },
+    {
+      "text": "the",
+      "startMs": 5068,
+      "endMs": 5177,
+      "durationMs": 109
+    },
+    {
+      "text": "Botanic",
+      "startMs": 5177,
+      "endMs": 5707,
+      "durationMs": 530
+    },
+    {
+      "text": "Garden",
+      "startMs": 5734,
+      "endMs": 6128,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 7224
+}

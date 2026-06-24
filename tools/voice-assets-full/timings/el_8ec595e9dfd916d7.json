@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8ec595e9dfd916d7",
+  "fingerprint": "8ec595e9dfd916d70df9a75409ac4381a84591a9f5be485f390f20799c1cc008",
+  "text": "I promised not to investigate during our walk, so naturally I brought a map of historic flood levels.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6857,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "promised",
+      "startMs": 240,
+      "endMs": 634,
+      "durationMs": 394
+    },
+    {
+      "text": "not",
+      "startMs": 743,
+      "endMs": 988,
+      "durationMs": 245
+    },
+    {
+      "text": "to",
+      "startMs": 1001,
+      "endMs": 1150,
+      "durationMs": 149
+    },
+    {
+      "text": "investigate",
+      "startMs": 1205,
+      "endMs": 1939,
+      "durationMs": 734
+    },
+    {
+      "text": "during",
+      "startMs": 2007,
+      "endMs": 2401,
+      "durationMs": 394
+    },
+    {
+      "text": "our",
+      "startMs": 2455,
+      "endMs": 2604,
+      "durationMs": 149
+    },
+    {
+      "text": "walk",
+      "startMs": 2618,
+      "endMs": 2985,
+      "durationMs": 367
+    },
+    {
+      "text": "so",
+      "startMs": 3297,
+      "endMs": 3773,
+      "durationMs": 476
+    },
+    {
+      "text": "naturally",
+      "startMs": 3841,
+      "endMs": 4344,
+      "durationMs": 503
+    },
+    {
+      "text": "I",
+      "startMs": 4507,
+      "endMs": 4684,
+      "durationMs": 177
+    },
+    {
+      "text": "brought",
+      "startMs": 4792,
+      "endMs": 5037,
+      "durationMs": 245
+    },
+    {
+      "text": "a",
+      "startMs": 5064,
+      "endMs": 5146,
+      "durationMs": 82
+    },
+    {
+      "text": "map",
+      "startMs": 5159,
+      "endMs": 5390,
+      "durationMs": 231
+    },
+    {
+      "text": "of",
+      "startMs": 5444,
+      "endMs": 5512,
+      "durationMs": 68
+    },
+    {
+      "text": "historic",
+      "startMs": 5539,
+      "endMs": 6082,
+      "durationMs": 543
+    },
+    {
+      "text": "flood",
+      "startMs": 6096,
+      "endMs": 6381,
+      "durationMs": 285
+    },
+    {
+      "text": "levels",
+      "startMs": 6409,
+      "endMs": 6857,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 8040
+}

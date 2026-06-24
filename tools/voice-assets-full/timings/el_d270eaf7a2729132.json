@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_d270eaf7a2729132",
+  "fingerprint": "d270eaf7a27291323bdb8551415c882754e2c0e7d4b69c8a900d6eebf1a97d6d",
+  "text": "First local rule: never conduct a serious conversation on an empty stomach.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5430,
+  "words": [
+    {
+      "text": "First",
+      "startMs": 104,
+      "endMs": 471,
+      "durationMs": 367
+    },
+    {
+      "text": "local",
+      "startMs": 553,
+      "endMs": 961,
+      "durationMs": 408
+    },
+    {
+      "text": "rule",
+      "startMs": 960,
+      "endMs": 1327,
+      "durationMs": 367
+    },
+    {
+      "text": "never",
+      "startMs": 1572,
+      "endMs": 2102,
+      "durationMs": 530
+    },
+    {
+      "text": "conduct",
+      "startMs": 2115,
+      "endMs": 2604,
+      "durationMs": 489
+    },
+    {
+      "text": "a",
+      "startMs": 2645,
+      "endMs": 2727,
+      "durationMs": 82
+    },
+    {
+      "text": "serious",
+      "startMs": 2740,
+      "endMs": 3188,
+      "durationMs": 448
+    },
+    {
+      "text": "conversation",
+      "startMs": 3202,
+      "endMs": 4004,
+      "durationMs": 802
+    },
+    {
+      "text": "on",
+      "startMs": 4167,
+      "endMs": 4425,
+      "durationMs": 258
+    },
+    {
+      "text": "an",
+      "startMs": 4452,
+      "endMs": 4534,
+      "durationMs": 82
+    },
+    {
+      "text": "empty",
+      "startMs": 4602,
+      "endMs": 4942,
+      "durationMs": 340
+    },
+    {
+      "text": "stomach",
+      "startMs": 5009,
+      "endMs": 5430,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 6528
+}

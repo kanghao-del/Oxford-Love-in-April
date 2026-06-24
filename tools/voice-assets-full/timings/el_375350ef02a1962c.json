@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_375350ef02a1962c",
+  "fingerprint": "375350ef02a1962cf04051ab1a22d9117e134737f17580740de0ae879f1d4f8e",
+  "text": "Kind, but take mine then. I’m not letting generosity turn into hypothermia.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6305,
+  "words": [
+    {
+      "text": "Kind",
+      "startMs": 104,
+      "endMs": 525,
+      "durationMs": 421
+    },
+    {
+      "text": "but",
+      "startMs": 770,
+      "endMs": 974,
+      "durationMs": 204
+    },
+    {
+      "text": "take",
+      "startMs": 988,
+      "endMs": 1273,
+      "durationMs": 285
+    },
+    {
+      "text": "mine",
+      "startMs": 1286,
+      "endMs": 1558,
+      "durationMs": 272
+    },
+    {
+      "text": "then",
+      "startMs": 1612,
+      "endMs": 1870,
+      "durationMs": 258
+    },
+    {
+      "text": "I’m",
+      "startMs": 2989,
+      "endMs": 3125,
+      "durationMs": 136
+    },
+    {
+      "text": "not",
+      "startMs": 3166,
+      "endMs": 3411,
+      "durationMs": 245
+    },
+    {
+      "text": "letting",
+      "startMs": 3465,
+      "endMs": 3791,
+      "durationMs": 326
+    },
+    {
+      "text": "generosity",
+      "startMs": 3818,
+      "endMs": 4565,
+      "durationMs": 747
+    },
+    {
+      "text": "turn",
+      "startMs": 4647,
+      "endMs": 5000,
+      "durationMs": 353
+    },
+    {
+      "text": "into",
+      "startMs": 5054,
+      "endMs": 5434,
+      "durationMs": 380
+    },
+    {
+      "text": "hypothermia",
+      "startMs": 5476,
+      "endMs": 6305,
+      "durationMs": 829
+    }
+  ],
+  "audioDurationMs": 7392
+}

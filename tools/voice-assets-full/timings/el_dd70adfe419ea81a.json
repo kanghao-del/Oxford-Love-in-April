@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_dd70adfe419ea81a",
+  "fingerprint": "dd70adfe419ea81a3ab38d2c6d78f951ab5122fea957720e3610452497cdc208",
+  "text": "Listen to you building a case beside a lock gate. Oxford has corrupted you efficiently.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6196,
+  "words": [
+    {
+      "text": "Listen",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "to",
+      "startMs": 485,
+      "endMs": 607,
+      "durationMs": 122
+    },
+    {
+      "text": "you",
+      "startMs": 607,
+      "endMs": 756,
+      "durationMs": 149
+    },
+    {
+      "text": "building",
+      "startMs": 757,
+      "endMs": 1151,
+      "durationMs": 394
+    },
+    {
+      "text": "a",
+      "startMs": 1218,
+      "endMs": 1259,
+      "durationMs": 41
+    },
+    {
+      "text": "case",
+      "startMs": 1286,
+      "endMs": 1653,
+      "durationMs": 367
+    },
+    {
+      "text": "beside",
+      "startMs": 1762,
+      "endMs": 2238,
+      "durationMs": 476
+    },
+    {
+      "text": "a",
+      "startMs": 2251,
+      "endMs": 2305,
+      "durationMs": 54
+    },
+    {
+      "text": "lock",
+      "startMs": 2333,
+      "endMs": 2591,
+      "durationMs": 258
+    },
+    {
+      "text": "gate",
+      "startMs": 2618,
+      "endMs": 2930,
+      "durationMs": 312
+    },
+    {
+      "text": "Oxford",
+      "startMs": 4076,
+      "endMs": 4552,
+      "durationMs": 476
+    },
+    {
+      "text": "has",
+      "startMs": 4606,
+      "endMs": 4783,
+      "durationMs": 177
+    },
+    {
+      "text": "corrupted",
+      "startMs": 4796,
+      "endMs": 5367,
+      "durationMs": 571
+    },
+    {
+      "text": "you",
+      "startMs": 5408,
+      "endMs": 5544,
+      "durationMs": 136
+    },
+    {
+      "text": "efficiently",
+      "startMs": 5598,
+      "endMs": 6196,
+      "durationMs": 598
+    }
+  ],
+  "audioDurationMs": 7272
+}

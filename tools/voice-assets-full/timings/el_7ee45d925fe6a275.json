@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7ee45d925fe6a275",
+  "fingerprint": "7ee45d925fe6a27549bf50eb618a65cf2d95f0928f734c4cbb8acbb8c12cf2c1",
+  "text": "to become accustomed to a new place or situation",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3189,
+  "words": [
+    {
+      "text": "to",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "become",
+      "startMs": 213,
+      "endMs": 512,
+      "durationMs": 299
+    },
+    {
+      "text": "accustomed",
+      "startMs": 566,
+      "endMs": 1177,
+      "durationMs": 611
+    },
+    {
+      "text": "to",
+      "startMs": 1232,
+      "endMs": 1381,
+      "durationMs": 149
+    },
+    {
+      "text": "a",
+      "startMs": 1436,
+      "endMs": 1463,
+      "durationMs": 27
+    },
+    {
+      "text": "new",
+      "startMs": 1490,
+      "endMs": 1721,
+      "durationMs": 231
+    },
+    {
+      "text": "place",
+      "startMs": 1762,
+      "endMs": 2129,
+      "durationMs": 367
+    },
+    {
+      "text": "or",
+      "startMs": 2265,
+      "endMs": 2428,
+      "durationMs": 163
+    },
+    {
+      "text": "situation",
+      "startMs": 2482,
+      "endMs": 3189,
+      "durationMs": 707
+    }
+  ],
+  "audioDurationMs": 4296
+}

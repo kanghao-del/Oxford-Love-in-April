@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1682e7d76d496190",
+  "fingerprint": "1682e7d76d4961905fa104e36e1c6af7f605f59f21e0ac5f2a749fc4a3f3b2a8",
+  "text": "She said Thomas Reed lives in Iffley and still keeps every letter that mattered.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4751,
+  "words": [
+    {
+      "text": "She",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "said",
+      "startMs": 335,
+      "endMs": 552,
+      "durationMs": 217
+    },
+    {
+      "text": "Thomas",
+      "startMs": 566,
+      "endMs": 946,
+      "durationMs": 380
+    },
+    {
+      "text": "Reed",
+      "startMs": 1015,
+      "endMs": 1327,
+      "durationMs": 312
+    },
+    {
+      "text": "lives",
+      "startMs": 1382,
+      "endMs": 1640,
+      "durationMs": 258
+    },
+    {
+      "text": "in",
+      "startMs": 1667,
+      "endMs": 1789,
+      "durationMs": 122
+    },
+    {
+      "text": "Iffley",
+      "startMs": 1830,
+      "endMs": 2224,
+      "durationMs": 394
+    },
+    {
+      "text": "and",
+      "startMs": 2346,
+      "endMs": 2482,
+      "durationMs": 136
+    },
+    {
+      "text": "still",
+      "startMs": 2550,
+      "endMs": 2835,
+      "durationMs": 285
+    },
+    {
+      "text": "keeps",
+      "startMs": 2876,
+      "endMs": 3256,
+      "durationMs": 380
+    },
+    {
+      "text": "every",
+      "startMs": 3352,
+      "endMs": 3732,
+      "durationMs": 380
+    },
+    {
+      "text": "letter",
+      "startMs": 3773,
+      "endMs": 4058,
+      "durationMs": 285
+    },
+    {
+      "text": "that",
+      "startMs": 4072,
+      "endMs": 4276,
+      "durationMs": 204
+    },
+    {
+      "text": "mattered",
+      "startMs": 4289,
+      "endMs": 4751,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 5832
+}

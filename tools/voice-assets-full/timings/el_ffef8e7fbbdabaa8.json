@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ffef8e7fbbdabaa8",
+  "fingerprint": "ffef8e7fbbdabaa86f0e0afc3804112c4794697959c4e5a97f8865fbfe2aa0b2",
+  "text": "the state of keeping private information secret",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2957,
+  "words": [
+    {
+      "text": "the",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "state",
+      "startMs": 213,
+      "endMs": 553,
+      "durationMs": 340
+    },
+    {
+      "text": "of",
+      "startMs": 593,
+      "endMs": 675,
+      "durationMs": 82
+    },
+    {
+      "text": "keeping",
+      "startMs": 729,
+      "endMs": 1123,
+      "durationMs": 394
+    },
+    {
+      "text": "private",
+      "startMs": 1178,
+      "endMs": 1613,
+      "durationMs": 435
+    },
+    {
+      "text": "information",
+      "startMs": 1653,
+      "endMs": 2360,
+      "durationMs": 707
+    },
+    {
+      "text": "secret",
+      "startMs": 2441,
+      "endMs": 2957,
+      "durationMs": 516
+    }
+  ],
+  "audioDurationMs": 4128
+}

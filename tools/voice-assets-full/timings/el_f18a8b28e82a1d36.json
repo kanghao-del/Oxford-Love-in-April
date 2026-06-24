@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f18a8b28e82a1d36",
+  "fingerprint": "f18a8b28e82a1d3682d64d9828d8573d630043b64b1b7a36332b8cd4e50d68d8",
+  "text": "clear and real enough to be noticed or touched",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2971,
+  "words": [
+    {
+      "text": "clear",
+      "startMs": 104,
+      "endMs": 389,
+      "durationMs": 285
+    },
+    {
+      "text": "and",
+      "startMs": 471,
+      "endMs": 648,
+      "durationMs": 177
+    },
+    {
+      "text": "real",
+      "startMs": 702,
+      "endMs": 974,
+      "durationMs": 272
+    },
+    {
+      "text": "enough",
+      "startMs": 1015,
+      "endMs": 1314,
+      "durationMs": 299
+    },
+    {
+      "text": "to",
+      "startMs": 1409,
+      "endMs": 1545,
+      "durationMs": 136
+    },
+    {
+      "text": "be",
+      "startMs": 1545,
+      "endMs": 1654,
+      "durationMs": 109
+    },
+    {
+      "text": "noticed",
+      "startMs": 1694,
+      "endMs": 2183,
+      "durationMs": 489
+    },
+    {
+      "text": "or",
+      "startMs": 2292,
+      "endMs": 2414,
+      "durationMs": 122
+    },
+    {
+      "text": "touched",
+      "startMs": 2482,
+      "endMs": 2971,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 4104
+}

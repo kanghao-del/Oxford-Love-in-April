@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c50707f7942267fb",
+  "fingerprint": "c50707f7942267fb9f71e40def2fb68679fcd7593ed06087fd3360e3f27efcfe",
+  "text": "Then we publish both, link the documents, and let readers see the conflict rather than hiding it in adjectives.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6789,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 294,
+      "durationMs": 190
+    },
+    {
+      "text": "we",
+      "startMs": 335,
+      "endMs": 444,
+      "durationMs": 109
+    },
+    {
+      "text": "publish",
+      "startMs": 485,
+      "endMs": 865,
+      "durationMs": 380
+    },
+    {
+      "text": "both",
+      "startMs": 920,
+      "endMs": 1246,
+      "durationMs": 326
+    },
+    {
+      "text": "link",
+      "startMs": 1612,
+      "endMs": 1911,
+      "durationMs": 299
+    },
+    {
+      "text": "the",
+      "startMs": 1925,
+      "endMs": 2020,
+      "durationMs": 95
+    },
+    {
+      "text": "documents",
+      "startMs": 2020,
+      "endMs": 2618,
+      "durationMs": 598
+    },
+    {
+      "text": "and",
+      "startMs": 2876,
+      "endMs": 3188,
+      "durationMs": 312
+    },
+    {
+      "text": "let",
+      "startMs": 3243,
+      "endMs": 3447,
+      "durationMs": 204
+    },
+    {
+      "text": "readers",
+      "startMs": 3501,
+      "endMs": 3881,
+      "durationMs": 380
+    },
+    {
+      "text": "see",
+      "startMs": 3922,
+      "endMs": 4085,
+      "durationMs": 163
+    },
+    {
+      "text": "the",
+      "startMs": 4153,
+      "endMs": 4221,
+      "durationMs": 68
+    },
+    {
+      "text": "conflict",
+      "startMs": 4235,
+      "endMs": 4860,
+      "durationMs": 625
+    },
+    {
+      "text": "rather",
+      "startMs": 4928,
+      "endMs": 5295,
+      "durationMs": 367
+    },
+    {
+      "text": "than",
+      "startMs": 5295,
+      "endMs": 5404,
+      "durationMs": 109
+    },
+    {
+      "text": "hiding",
+      "startMs": 5444,
+      "endMs": 5865,
+      "durationMs": 421
+    },
+    {
+      "text": "it",
+      "startMs": 5920,
+      "endMs": 5988,
+      "durationMs": 68
+    },
+    {
+      "text": "in",
+      "startMs": 6015,
+      "endMs": 6110,
+      "durationMs": 95
+    },
+    {
+      "text": "adjectives",
+      "startMs": 6164,
+      "endMs": 6789,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 7920
+}

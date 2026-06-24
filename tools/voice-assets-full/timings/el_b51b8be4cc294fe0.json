@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b51b8be4cc294fe0",
+  "fingerprint": "b51b8be4cc294fe0d5fc0e2e6fbb3f14b71843920266667d017dfc87e8d48f13",
+  "text": "honesty and strong moral principles",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2346,
+  "words": [
+    {
+      "text": "honesty",
+      "startMs": 104,
+      "endMs": 580,
+      "durationMs": 476
+    },
+    {
+      "text": "and",
+      "startMs": 716,
+      "endMs": 852,
+      "durationMs": 136
+    },
+    {
+      "text": "strong",
+      "startMs": 920,
+      "endMs": 1273,
+      "durationMs": 353
+    },
+    {
+      "text": "moral",
+      "startMs": 1327,
+      "endMs": 1667,
+      "durationMs": 340
+    },
+    {
+      "text": "principles",
+      "startMs": 1667,
+      "endMs": 2346,
+      "durationMs": 679
+    }
+  ],
+  "audioDurationMs": 3504
+}

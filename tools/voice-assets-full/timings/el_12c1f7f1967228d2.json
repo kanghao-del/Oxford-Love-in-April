@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_12c1f7f1967228d2",
+  "fingerprint": "12c1f7f1967228d2c5fbd22e26275afee3ba97b9be49e5fc858fe0600454dd58",
+  "text": "Seven days ago, you arrived with a yellow ribbon. Now tell me which tomorrow you want us to try.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7133,
+  "words": [
+    {
+      "text": "Seven",
+      "startMs": 104,
+      "endMs": 457,
+      "durationMs": 353
+    },
+    {
+      "text": "days",
+      "startMs": 485,
+      "endMs": 757,
+      "durationMs": 272
+    },
+    {
+      "text": "ago",
+      "startMs": 770,
+      "endMs": 1082,
+      "durationMs": 312
+    },
+    {
+      "text": "you",
+      "startMs": 1368,
+      "endMs": 1694,
+      "durationMs": 326
+    },
+    {
+      "text": "arrived",
+      "startMs": 1735,
+      "endMs": 2183,
+      "durationMs": 448
+    },
+    {
+      "text": "with",
+      "startMs": 2251,
+      "endMs": 2373,
+      "durationMs": 122
+    },
+    {
+      "text": "a",
+      "startMs": 2414,
+      "endMs": 2468,
+      "durationMs": 54
+    },
+    {
+      "text": "yellow",
+      "startMs": 2482,
+      "endMs": 2822,
+      "durationMs": 340
+    },
+    {
+      "text": "ribbon",
+      "startMs": 2876,
+      "endMs": 3229,
+      "durationMs": 353
+    },
+    {
+      "text": "Now",
+      "startMs": 4348,
+      "endMs": 4565,
+      "durationMs": 217
+    },
+    {
+      "text": "tell",
+      "startMs": 4660,
+      "endMs": 4905,
+      "durationMs": 245
+    },
+    {
+      "text": "me",
+      "startMs": 4918,
+      "endMs": 5040,
+      "durationMs": 122
+    },
+    {
+      "text": "which",
+      "startMs": 5095,
+      "endMs": 5258,
+      "durationMs": 163
+    },
+    {
+      "text": "tomorrow",
+      "startMs": 5326,
+      "endMs": 5842,
+      "durationMs": 516
+    },
+    {
+      "text": "you",
+      "startMs": 5978,
+      "endMs": 6223,
+      "durationMs": 245
+    },
+    {
+      "text": "want",
+      "startMs": 6236,
+      "endMs": 6467,
+      "durationMs": 231
+    },
+    {
+      "text": "us",
+      "startMs": 6481,
+      "endMs": 6617,
+      "durationMs": 136
+    },
+    {
+      "text": "to",
+      "startMs": 6644,
+      "endMs": 6780,
+      "durationMs": 136
+    },
+    {
+      "text": "try",
+      "startMs": 6780,
+      "endMs": 7133,
+      "durationMs": 353
+    }
+  ],
+  "audioDurationMs": 8328
+}

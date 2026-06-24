@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a7d0cc0e411af950",
+  "fingerprint": "a7d0cc0e411af950abf0a59849c5e96a466e93caaef2464db9a6671efc8aef45",
+  "text": "Then why was Marianne blamed for causing panic instead of credited with preventing harm?",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5444,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "why",
+      "startMs": 362,
+      "endMs": 566,
+      "durationMs": 204
+    },
+    {
+      "text": "was",
+      "startMs": 689,
+      "endMs": 811,
+      "durationMs": 122
+    },
+    {
+      "text": "Marianne",
+      "startMs": 838,
+      "endMs": 1354,
+      "durationMs": 516
+    },
+    {
+      "text": "blamed",
+      "startMs": 1422,
+      "endMs": 1857,
+      "durationMs": 435
+    },
+    {
+      "text": "for",
+      "startMs": 1925,
+      "endMs": 2020,
+      "durationMs": 95
+    },
+    {
+      "text": "causing",
+      "startMs": 2020,
+      "endMs": 2455,
+      "durationMs": 435
+    },
+    {
+      "text": "panic",
+      "startMs": 2509,
+      "endMs": 2917,
+      "durationMs": 408
+    },
+    {
+      "text": "instead",
+      "startMs": 3066,
+      "endMs": 3609,
+      "durationMs": 543
+    },
+    {
+      "text": "of",
+      "startMs": 3623,
+      "endMs": 3705,
+      "durationMs": 82
+    },
+    {
+      "text": "credited",
+      "startMs": 3773,
+      "endMs": 4289,
+      "durationMs": 516
+    },
+    {
+      "text": "with",
+      "startMs": 4371,
+      "endMs": 4507,
+      "durationMs": 136
+    },
+    {
+      "text": "preventing",
+      "startMs": 4547,
+      "endMs": 5063,
+      "durationMs": 516
+    },
+    {
+      "text": "harm",
+      "startMs": 5118,
+      "endMs": 5444,
+      "durationMs": 326
+    }
+  ],
+  "audioDurationMs": 6504
+}

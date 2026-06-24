@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_0a7bfc07cd02cb5f",
+  "fingerprint": "0a7bfc07cd02cb5f7d187cd854e77ca1435cfa5997776162bdc5febead36c7b0",
+  "text": "unprecedented",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1109,
+  "words": [
+    {
+      "text": "unprecedented",
+      "startMs": 104,
+      "endMs": 1109,
+      "durationMs": 1005
+    }
+  ],
+  "audioDurationMs": 2208
+}

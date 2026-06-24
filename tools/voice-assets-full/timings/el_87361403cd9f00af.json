@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_87361403cd9f00af",
+  "fingerprint": "87361403cd9f00afd67a79d235b56e00f768995a0cf7b3f63e652fab5425a246",
+  "text": "That is infuriatingly kind. I was prepared to argue with urgency.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5543,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "is",
+      "startMs": 349,
+      "endMs": 458,
+      "durationMs": 109
+    },
+    {
+      "text": "infuriatingly",
+      "startMs": 458,
+      "endMs": 1463,
+      "durationMs": 1005
+    },
+    {
+      "text": "kind",
+      "startMs": 1545,
+      "endMs": 2007,
+      "durationMs": 462
+    },
+    {
+      "text": "I",
+      "startMs": 3125,
+      "endMs": 3152,
+      "durationMs": 27
+    },
+    {
+      "text": "was",
+      "startMs": 3288,
+      "endMs": 3410,
+      "durationMs": 122
+    },
+    {
+      "text": "prepared",
+      "startMs": 3438,
+      "endMs": 3954,
+      "durationMs": 516
+    },
+    {
+      "text": "to",
+      "startMs": 3967,
+      "endMs": 4116,
+      "durationMs": 149
+    },
+    {
+      "text": "argue",
+      "startMs": 4171,
+      "endMs": 4660,
+      "durationMs": 489
+    },
+    {
+      "text": "with",
+      "startMs": 4701,
+      "endMs": 4837,
+      "durationMs": 136
+    },
+    {
+      "text": "urgency",
+      "startMs": 4891,
+      "endMs": 5543,
+      "durationMs": 652
+    }
+  ],
+  "audioDurationMs": 6600
+}

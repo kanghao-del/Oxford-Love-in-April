@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2af89418fb58bffe",
+  "fingerprint": "2af89418fb58bffe331d3803c31cf23d011cce96556b7cd542d11c302eca714a",
+  "text": "Good morning. I ordered you coffee and reserved the right to judge how much sugar you add.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6237,
+  "words": [
+    {
+      "text": "Good",
+      "startMs": 104,
+      "endMs": 321,
+      "durationMs": 217
+    },
+    {
+      "text": "morning",
+      "startMs": 376,
+      "endMs": 838,
+      "durationMs": 462
+    },
+    {
+      "text": "I",
+      "startMs": 2011,
+      "endMs": 2038,
+      "durationMs": 27
+    },
+    {
+      "text": "ordered",
+      "startMs": 2174,
+      "endMs": 2473,
+      "durationMs": 299
+    },
+    {
+      "text": "you",
+      "startMs": 2500,
+      "endMs": 2636,
+      "durationMs": 136
+    },
+    {
+      "text": "coffee",
+      "startMs": 2649,
+      "endMs": 3002,
+      "durationMs": 353
+    },
+    {
+      "text": "and",
+      "startMs": 3166,
+      "endMs": 3356,
+      "durationMs": 190
+    },
+    {
+      "text": "reserved",
+      "startMs": 3383,
+      "endMs": 3845,
+      "durationMs": 462
+    },
+    {
+      "text": "the",
+      "startMs": 3886,
+      "endMs": 3981,
+      "durationMs": 95
+    },
+    {
+      "text": "right",
+      "startMs": 3995,
+      "endMs": 4321,
+      "durationMs": 326
+    },
+    {
+      "text": "to",
+      "startMs": 4375,
+      "endMs": 4552,
+      "durationMs": 177
+    },
+    {
+      "text": "judge",
+      "startMs": 4552,
+      "endMs": 4824,
+      "durationMs": 272
+    },
+    {
+      "text": "how",
+      "startMs": 4905,
+      "endMs": 5082,
+      "durationMs": 177
+    },
+    {
+      "text": "much",
+      "startMs": 5149,
+      "endMs": 5366,
+      "durationMs": 217
+    },
+    {
+      "text": "sugar",
+      "startMs": 5421,
+      "endMs": 5733,
+      "durationMs": 312
+    },
+    {
+      "text": "you",
+      "startMs": 5747,
+      "endMs": 5896,
+      "durationMs": 149
+    },
+    {
+      "text": "add",
+      "startMs": 5965,
+      "endMs": 6237,
+      "durationMs": 272
+    }
+  ],
+  "audioDurationMs": 7368
+}

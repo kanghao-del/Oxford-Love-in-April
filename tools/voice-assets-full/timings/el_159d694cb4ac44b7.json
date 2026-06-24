@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_159d694cb4ac44b7",
+  "fingerprint": "159d694cb4ac44b7261a991d64a96cffb912611a8a6cec000485d3cf0720513c",
+  "text": "Can it? Then help me do it carefully enough that no one can bury it again.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5720,
+  "words": [
+    {
+      "text": "Can",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "it",
+      "startMs": 322,
+      "endMs": 499,
+      "durationMs": 177
+    },
+    {
+      "text": "Then",
+      "startMs": 1671,
+      "endMs": 1875,
+      "durationMs": 204
+    },
+    {
+      "text": "help",
+      "startMs": 1929,
+      "endMs": 2201,
+      "durationMs": 272
+    },
+    {
+      "text": "me",
+      "startMs": 2215,
+      "endMs": 2337,
+      "durationMs": 122
+    },
+    {
+      "text": "do",
+      "startMs": 2391,
+      "endMs": 2554,
+      "durationMs": 163
+    },
+    {
+      "text": "it",
+      "startMs": 2609,
+      "endMs": 2677,
+      "durationMs": 68
+    },
+    {
+      "text": "carefully",
+      "startMs": 2704,
+      "endMs": 3220,
+      "durationMs": 516
+    },
+    {
+      "text": "enough",
+      "startMs": 3288,
+      "endMs": 3600,
+      "durationMs": 312
+    },
+    {
+      "text": "that",
+      "startMs": 3791,
+      "endMs": 4008,
+      "durationMs": 217
+    },
+    {
+      "text": "no",
+      "startMs": 4035,
+      "endMs": 4252,
+      "durationMs": 217
+    },
+    {
+      "text": "one",
+      "startMs": 4321,
+      "endMs": 4579,
+      "durationMs": 258
+    },
+    {
+      "text": "can",
+      "startMs": 4674,
+      "endMs": 4864,
+      "durationMs": 190
+    },
+    {
+      "text": "bury",
+      "startMs": 4905,
+      "endMs": 5217,
+      "durationMs": 312
+    },
+    {
+      "text": "it",
+      "startMs": 5312,
+      "endMs": 5353,
+      "durationMs": 41
+    },
+    {
+      "text": "again",
+      "startMs": 5380,
+      "endMs": 5720,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 6840
+}

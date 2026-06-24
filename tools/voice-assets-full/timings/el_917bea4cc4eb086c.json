@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_917bea4cc4eb086c",
+  "fingerprint": "917bea4cc4eb086cac2b757800f54b4d2e065d50338308866031493d1b36d1ff",
+  "text": "Your hand is freezing. Keep holding mine until I can decide whether this is medical or reckless.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7052,
+  "words": [
+    {
+      "text": "Your",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "hand",
+      "startMs": 322,
+      "endMs": 743,
+      "durationMs": 421
+    },
+    {
+      "text": "is",
+      "startMs": 797,
+      "endMs": 919,
+      "durationMs": 122
+    },
+    {
+      "text": "freezing",
+      "startMs": 947,
+      "endMs": 1504,
+      "durationMs": 557
+    },
+    {
+      "text": "Keep",
+      "startMs": 2649,
+      "endMs": 2894,
+      "durationMs": 245
+    },
+    {
+      "text": "holding",
+      "startMs": 2935,
+      "endMs": 3356,
+      "durationMs": 421
+    },
+    {
+      "text": "mine",
+      "startMs": 3383,
+      "endMs": 3750,
+      "durationMs": 367
+    },
+    {
+      "text": "until",
+      "startMs": 3832,
+      "endMs": 4212,
+      "durationMs": 380
+    },
+    {
+      "text": "I",
+      "startMs": 4253,
+      "endMs": 4294,
+      "durationMs": 41
+    },
+    {
+      "text": "can",
+      "startMs": 4389,
+      "endMs": 4525,
+      "durationMs": 136
+    },
+    {
+      "text": "decide",
+      "startMs": 4538,
+      "endMs": 5054,
+      "durationMs": 516
+    },
+    {
+      "text": "whether",
+      "startMs": 5122,
+      "endMs": 5434,
+      "durationMs": 312
+    },
+    {
+      "text": "this",
+      "startMs": 5435,
+      "endMs": 5598,
+      "durationMs": 163
+    },
+    {
+      "text": "is",
+      "startMs": 5598,
+      "endMs": 5734,
+      "durationMs": 136
+    },
+    {
+      "text": "medical",
+      "startMs": 5747,
+      "endMs": 6277,
+      "durationMs": 530
+    },
+    {
+      "text": "or",
+      "startMs": 6359,
+      "endMs": 6536,
+      "durationMs": 177
+    },
+    {
+      "text": "reckless",
+      "startMs": 6576,
+      "endMs": 7052,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 8256
+}

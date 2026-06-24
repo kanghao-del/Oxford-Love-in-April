@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b2b57aa0e83fd4af",
+  "fingerprint": "b2b57aa0e83fd4af1314bb1af1858edc0ec76b1897107541d2f0f42d925636da",
+  "text": "a claim that someone has done something wrong, not yet proven",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3949,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "claim",
+      "startMs": 186,
+      "endMs": 566,
+      "durationMs": 380
+    },
+    {
+      "text": "that",
+      "startMs": 621,
+      "endMs": 784,
+      "durationMs": 163
+    },
+    {
+      "text": "someone",
+      "startMs": 838,
+      "endMs": 1218,
+      "durationMs": 380
+    },
+    {
+      "text": "has",
+      "startMs": 1259,
+      "endMs": 1422,
+      "durationMs": 163
+    },
+    {
+      "text": "done",
+      "startMs": 1449,
+      "endMs": 1734,
+      "durationMs": 285
+    },
+    {
+      "text": "something",
+      "startMs": 1830,
+      "endMs": 2224,
+      "durationMs": 394
+    },
+    {
+      "text": "wrong",
+      "startMs": 2278,
+      "endMs": 2563,
+      "durationMs": 285
+    },
+    {
+      "text": "not",
+      "startMs": 2862,
+      "endMs": 3229,
+      "durationMs": 367
+    },
+    {
+      "text": "yet",
+      "startMs": 3284,
+      "endMs": 3488,
+      "durationMs": 204
+    },
+    {
+      "text": "proven",
+      "startMs": 3528,
+      "endMs": 3949,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 5040
+}

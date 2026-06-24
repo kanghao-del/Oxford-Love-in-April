@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1e770a4ec6677396",
+  "fingerprint": "1e770a4ec66773962819386080f09f2947727bc302b3016fc8336f22d096b43a",
+  "text": "must be the",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 811,
+  "words": [
+    {
+      "text": "must",
+      "startMs": 104,
+      "endMs": 403,
+      "durationMs": 299
+    },
+    {
+      "text": "be",
+      "startMs": 485,
+      "endMs": 607,
+      "durationMs": 122
+    },
+    {
+      "text": "the",
+      "startMs": 689,
+      "endMs": 811,
+      "durationMs": 122
+    }
+  ],
+  "audioDurationMs": 1944
+}

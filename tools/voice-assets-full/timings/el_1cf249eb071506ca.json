@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1cf249eb071506ca",
+  "fingerprint": "1cf249eb071506ca1e3be5f609d1d26913543f662345f48f7ed9d495c190b56a",
+  "text": "That protects the article and respects the risk she is taking now.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4018,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "protects",
+      "startMs": 322,
+      "endMs": 798,
+      "durationMs": 476
+    },
+    {
+      "text": "the",
+      "startMs": 852,
+      "endMs": 934,
+      "durationMs": 82
+    },
+    {
+      "text": "article",
+      "startMs": 1015,
+      "endMs": 1531,
+      "durationMs": 516
+    },
+    {
+      "text": "and",
+      "startMs": 1572,
+      "endMs": 1762,
+      "durationMs": 190
+    },
+    {
+      "text": "respects",
+      "startMs": 1789,
+      "endMs": 2265,
+      "durationMs": 476
+    },
+    {
+      "text": "the",
+      "startMs": 2319,
+      "endMs": 2428,
+      "durationMs": 109
+    },
+    {
+      "text": "risk",
+      "startMs": 2441,
+      "endMs": 2849,
+      "durationMs": 408
+    },
+    {
+      "text": "she",
+      "startMs": 2944,
+      "endMs": 3134,
+      "durationMs": 190
+    },
+    {
+      "text": "is",
+      "startMs": 3229,
+      "endMs": 3297,
+      "durationMs": 68
+    },
+    {
+      "text": "taking",
+      "startMs": 3311,
+      "endMs": 3719,
+      "durationMs": 408
+    },
+    {
+      "text": "now",
+      "startMs": 3746,
+      "endMs": 4018,
+      "durationMs": 272
+    }
+  ],
+  "audioDurationMs": 5136
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c2950b545fcedc52",
+  "fingerprint": "c2950b545fcedc529cd8ce4aa4e50ec232c747295ce704b2c415c4a6a16b9139",
+  "text": "The letter says she leaked the unedited report after every formal route failed.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5077,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 172,
+      "durationMs": 68
+    },
+    {
+      "text": "letter",
+      "startMs": 199,
+      "endMs": 539,
+      "durationMs": 340
+    },
+    {
+      "text": "says",
+      "startMs": 553,
+      "endMs": 865,
+      "durationMs": 312
+    },
+    {
+      "text": "she",
+      "startMs": 1055,
+      "endMs": 1286,
+      "durationMs": 231
+    },
+    {
+      "text": "leaked",
+      "startMs": 1341,
+      "endMs": 1572,
+      "durationMs": 231
+    },
+    {
+      "text": "the",
+      "startMs": 1612,
+      "endMs": 1694,
+      "durationMs": 82
+    },
+    {
+      "text": "unedited",
+      "startMs": 1776,
+      "endMs": 2319,
+      "durationMs": 543
+    },
+    {
+      "text": "report",
+      "startMs": 2360,
+      "endMs": 2836,
+      "durationMs": 476
+    },
+    {
+      "text": "after",
+      "startMs": 3107,
+      "endMs": 3555,
+      "durationMs": 448
+    },
+    {
+      "text": "every",
+      "startMs": 3555,
+      "endMs": 3908,
+      "durationMs": 353
+    },
+    {
+      "text": "formal",
+      "startMs": 3963,
+      "endMs": 4330,
+      "durationMs": 367
+    },
+    {
+      "text": "route",
+      "startMs": 4330,
+      "endMs": 4602,
+      "durationMs": 272
+    },
+    {
+      "text": "failed",
+      "startMs": 4642,
+      "endMs": 5077,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 6144
+}

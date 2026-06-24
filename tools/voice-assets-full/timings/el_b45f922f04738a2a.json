@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_b45f922f04738a2a",
+  "fingerprint": "b45f922f04738a2a87db3d04ddc789faacb064a65e265c881efed6e788c35e62",
+  "text": "fair and reasonable, taking different needs into account",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3746,
+  "words": [
+    {
+      "text": "fair",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "and",
+      "startMs": 471,
+      "endMs": 566,
+      "durationMs": 95
+    },
+    {
+      "text": "reasonable",
+      "startMs": 621,
+      "endMs": 1300,
+      "durationMs": 679
+    },
+    {
+      "text": "taking",
+      "startMs": 1436,
+      "endMs": 2007,
+      "durationMs": 571
+    },
+    {
+      "text": "different",
+      "startMs": 2047,
+      "endMs": 2495,
+      "durationMs": 448
+    },
+    {
+      "text": "needs",
+      "startMs": 2523,
+      "endMs": 2849,
+      "durationMs": 326
+    },
+    {
+      "text": "into",
+      "startMs": 2876,
+      "endMs": 3229,
+      "durationMs": 353
+    },
+    {
+      "text": "account",
+      "startMs": 3284,
+      "endMs": 3746,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 4872
+}

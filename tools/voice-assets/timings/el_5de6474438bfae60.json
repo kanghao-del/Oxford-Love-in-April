@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5de6474438bfae60",
+  "fingerprint": "5de6474438bfae60312760e7790d915dd157a8787313ea51b19331d0de5fe305",
+  "text": "Share it with me.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 974,
+  "words": [
+    {
+      "text": "Share",
+      "startMs": 104,
+      "endMs": 362,
+      "durationMs": 258
+    },
+    {
+      "text": "it",
+      "startMs": 485,
+      "endMs": 567,
+      "durationMs": 82
+    },
+    {
+      "text": "with",
+      "startMs": 607,
+      "endMs": 770,
+      "durationMs": 163
+    },
+    {
+      "text": "me",
+      "startMs": 811,
+      "endMs": 974,
+      "durationMs": 163
+    }
+  ],
+  "audioDurationMs": 2136
+}

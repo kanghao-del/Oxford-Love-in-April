@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_7706b530e8487e58",
+  "fingerprint": "7706b530e8487e5859caa4e32eedcaa1cee3af4f68a888d21e736888b07ec58e",
+  "text": "Three hundred views. One correction request. Two marriage proposals, neither addressed to me.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 8003,
+  "words": [
+    {
+      "text": "Three",
+      "startMs": 104,
+      "endMs": 376,
+      "durationMs": 272
+    },
+    {
+      "text": "hundred",
+      "startMs": 471,
+      "endMs": 892,
+      "durationMs": 421
+    },
+    {
+      "text": "views",
+      "startMs": 920,
+      "endMs": 1382,
+      "durationMs": 462
+    },
+    {
+      "text": "One",
+      "startMs": 2554,
+      "endMs": 2799,
+      "durationMs": 245
+    },
+    {
+      "text": "correction",
+      "startMs": 2867,
+      "endMs": 3465,
+      "durationMs": 598
+    },
+    {
+      "text": "request",
+      "startMs": 3505,
+      "endMs": 4116,
+      "durationMs": 611
+    },
+    {
+      "text": "Two",
+      "startMs": 5190,
+      "endMs": 5367,
+      "durationMs": 177
+    },
+    {
+      "text": "marriage",
+      "startMs": 5448,
+      "endMs": 5801,
+      "durationMs": 353
+    },
+    {
+      "text": "proposals",
+      "startMs": 5856,
+      "endMs": 6522,
+      "durationMs": 666
+    },
+    {
+      "text": "neither",
+      "startMs": 6766,
+      "endMs": 7255,
+      "durationMs": 489
+    },
+    {
+      "text": "addressed",
+      "startMs": 7296,
+      "endMs": 7690,
+      "durationMs": 394
+    },
+    {
+      "text": "to",
+      "startMs": 7717,
+      "endMs": 7866,
+      "durationMs": 149
+    },
+    {
+      "text": "me",
+      "startMs": 7867,
+      "endMs": 8003,
+      "durationMs": 136
+    }
+  ],
+  "audioDurationMs": 9048
+}

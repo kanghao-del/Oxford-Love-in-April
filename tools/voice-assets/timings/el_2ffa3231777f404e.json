@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2ffa3231777f404e",
+  "fingerprint": "2ffa3231777f404eda14b17647a1d1da121673435dc158ada193890755675429",
+  "text": "Then your aunt has already outwitted Oxford.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2767,
+  "words": [
+    {
+      "text": "Then",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "your",
+      "startMs": 349,
+      "endMs": 471,
+      "durationMs": 122
+    },
+    {
+      "text": "aunt",
+      "startMs": 539,
+      "endMs": 784,
+      "durationMs": 245
+    },
+    {
+      "text": "has",
+      "startMs": 865,
+      "endMs": 1042,
+      "durationMs": 177
+    },
+    {
+      "text": "already",
+      "startMs": 1055,
+      "endMs": 1571,
+      "durationMs": 516
+    },
+    {
+      "text": "outwitted",
+      "startMs": 1653,
+      "endMs": 2196,
+      "durationMs": 543
+    },
+    {
+      "text": "Oxford",
+      "startMs": 2224,
+      "endMs": 2767,
+      "durationMs": 543
+    }
+  ],
+  "audioDurationMs": 3864
+}

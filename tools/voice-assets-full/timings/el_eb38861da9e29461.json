@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_eb38861da9e29461",
+  "fingerprint": "eb38861da9e294617d543086650d8efa517f64b33f9a32085352917ceffca260",
+  "text": "Tomorrow is your last day. I have been editing that fact out of every conversation.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6291,
+  "words": [
+    {
+      "text": "Tomorrow",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    },
+    {
+      "text": "is",
+      "startMs": 743,
+      "endMs": 933,
+      "durationMs": 190
+    },
+    {
+      "text": "your",
+      "startMs": 947,
+      "endMs": 1110,
+      "durationMs": 163
+    },
+    {
+      "text": "last",
+      "startMs": 1151,
+      "endMs": 1559,
+      "durationMs": 408
+    },
+    {
+      "text": "day",
+      "startMs": 1585,
+      "endMs": 1830,
+      "durationMs": 245
+    },
+    {
+      "text": "I",
+      "startMs": 3030,
+      "endMs": 3057,
+      "durationMs": 27
+    },
+    {
+      "text": "have",
+      "startMs": 3193,
+      "endMs": 3302,
+      "durationMs": 109
+    },
+    {
+      "text": "been",
+      "startMs": 3315,
+      "endMs": 3478,
+      "durationMs": 163
+    },
+    {
+      "text": "editing",
+      "startMs": 3546,
+      "endMs": 4008,
+      "durationMs": 462
+    },
+    {
+      "text": "that",
+      "startMs": 4103,
+      "endMs": 4307,
+      "durationMs": 204
+    },
+    {
+      "text": "fact",
+      "startMs": 4348,
+      "endMs": 4674,
+      "durationMs": 326
+    },
+    {
+      "text": "out",
+      "startMs": 4728,
+      "endMs": 4959,
+      "durationMs": 231
+    },
+    {
+      "text": "of",
+      "startMs": 5000,
+      "endMs": 5095,
+      "durationMs": 95
+    },
+    {
+      "text": "every",
+      "startMs": 5149,
+      "endMs": 5461,
+      "durationMs": 312
+    },
+    {
+      "text": "conversation",
+      "startMs": 5503,
+      "endMs": 6291,
+      "durationMs": 788
+    }
+  ],
+  "audioDurationMs": 7368
+}

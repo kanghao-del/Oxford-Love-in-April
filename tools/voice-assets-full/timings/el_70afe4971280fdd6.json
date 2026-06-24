@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_70afe4971280fdd6",
+  "fingerprint": "70afe4971280fdd64988a9c69d2e5c957635d5972e3b25d5879132c43f7a9674",
+  "text": "That links the pressure to the decision, but it still doesn’t prove what was said in the room.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4846,
+  "words": [
+    {
+      "text": "That",
+      "startMs": 104,
+      "endMs": 308,
+      "durationMs": 204
+    },
+    {
+      "text": "links",
+      "startMs": 349,
+      "endMs": 621,
+      "durationMs": 272
+    },
+    {
+      "text": "the",
+      "startMs": 661,
+      "endMs": 756,
+      "durationMs": 95
+    },
+    {
+      "text": "pressure",
+      "startMs": 757,
+      "endMs": 1151,
+      "durationMs": 394
+    },
+    {
+      "text": "to",
+      "startMs": 1178,
+      "endMs": 1300,
+      "durationMs": 122
+    },
+    {
+      "text": "the",
+      "startMs": 1300,
+      "endMs": 1409,
+      "durationMs": 109
+    },
+    {
+      "text": "decision",
+      "startMs": 1409,
+      "endMs": 1871,
+      "durationMs": 462
+    },
+    {
+      "text": "but",
+      "startMs": 2156,
+      "endMs": 2428,
+      "durationMs": 272
+    },
+    {
+      "text": "it",
+      "startMs": 2428,
+      "endMs": 2550,
+      "durationMs": 122
+    },
+    {
+      "text": "still",
+      "startMs": 2577,
+      "endMs": 2876,
+      "durationMs": 299
+    },
+    {
+      "text": "doesn’t",
+      "startMs": 2890,
+      "endMs": 3243,
+      "durationMs": 353
+    },
+    {
+      "text": "prove",
+      "startMs": 3284,
+      "endMs": 3569,
+      "durationMs": 285
+    },
+    {
+      "text": "what",
+      "startMs": 3596,
+      "endMs": 3827,
+      "durationMs": 231
+    },
+    {
+      "text": "was",
+      "startMs": 3868,
+      "endMs": 4017,
+      "durationMs": 149
+    },
+    {
+      "text": "said",
+      "startMs": 4031,
+      "endMs": 4303,
+      "durationMs": 272
+    },
+    {
+      "text": "in",
+      "startMs": 4316,
+      "endMs": 4411,
+      "durationMs": 95
+    },
+    {
+      "text": "the",
+      "startMs": 4411,
+      "endMs": 4520,
+      "durationMs": 109
+    },
+    {
+      "text": "room",
+      "startMs": 4534,
+      "endMs": 4846,
+      "durationMs": 312
+    }
+  ],
+  "audioDurationMs": 5928
+}

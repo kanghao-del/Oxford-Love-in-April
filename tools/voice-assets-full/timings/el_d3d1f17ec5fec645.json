@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_d3d1f17ec5fec645",
+  "fingerprint": "d3d1f17ec5fec64503ffba3a6496b3dd9b8184ba82145efb80d0d1a8651db789",
+  "text": "Maya will publish if we verify the donor’s intervention and give the college a right of reply.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5947,
+  "words": [
+    {
+      "text": "Maya",
+      "startMs": 104,
+      "endMs": 457,
+      "durationMs": 353
+    },
+    {
+      "text": "will",
+      "startMs": 498,
+      "endMs": 647,
+      "durationMs": 149
+    },
+    {
+      "text": "publish",
+      "startMs": 648,
+      "endMs": 1137,
+      "durationMs": 489
+    },
+    {
+      "text": "if",
+      "startMs": 1273,
+      "endMs": 1463,
+      "durationMs": 190
+    },
+    {
+      "text": "we",
+      "startMs": 1477,
+      "endMs": 1599,
+      "durationMs": 122
+    },
+    {
+      "text": "verify",
+      "startMs": 1640,
+      "endMs": 2116,
+      "durationMs": 476
+    },
+    {
+      "text": "the",
+      "startMs": 2224,
+      "endMs": 2306,
+      "durationMs": 82
+    },
+    {
+      "text": "donor’s",
+      "startMs": 2319,
+      "endMs": 2713,
+      "durationMs": 394
+    },
+    {
+      "text": "intervention",
+      "startMs": 2727,
+      "endMs": 3515,
+      "durationMs": 788
+    },
+    {
+      "text": "and",
+      "startMs": 3746,
+      "endMs": 4167,
+      "durationMs": 421
+    },
+    {
+      "text": "give",
+      "startMs": 4208,
+      "endMs": 4412,
+      "durationMs": 204
+    },
+    {
+      "text": "the",
+      "startMs": 4425,
+      "endMs": 4520,
+      "durationMs": 95
+    },
+    {
+      "text": "college",
+      "startMs": 4520,
+      "endMs": 4914,
+      "durationMs": 394
+    },
+    {
+      "text": "a",
+      "startMs": 4982,
+      "endMs": 5064,
+      "durationMs": 82
+    },
+    {
+      "text": "right",
+      "startMs": 5104,
+      "endMs": 5362,
+      "durationMs": 258
+    },
+    {
+      "text": "of",
+      "startMs": 5390,
+      "endMs": 5472,
+      "durationMs": 82
+    },
+    {
+      "text": "reply",
+      "startMs": 5485,
+      "endMs": 5947,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 7104
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_e9973513e76cfbff",
+  "fingerprint": "e9973513e76cfbff0d19443efa189c936ea45126995b78116d0c3fb29ca03a94",
+  "text": "She signed the minutes, then watched Marianne take the blame alone.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4140,
+  "words": [
+    {
+      "text": "She",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "signed",
+      "startMs": 335,
+      "endMs": 647,
+      "durationMs": 312
+    },
+    {
+      "text": "the",
+      "startMs": 702,
+      "endMs": 797,
+      "durationMs": 95
+    },
+    {
+      "text": "minutes",
+      "startMs": 811,
+      "endMs": 1191,
+      "durationMs": 380
+    },
+    {
+      "text": "then",
+      "startMs": 1721,
+      "endMs": 1952,
+      "durationMs": 231
+    },
+    {
+      "text": "watched",
+      "startMs": 1993,
+      "endMs": 2319,
+      "durationMs": 326
+    },
+    {
+      "text": "Marianne",
+      "startMs": 2401,
+      "endMs": 2931,
+      "durationMs": 530
+    },
+    {
+      "text": "take",
+      "startMs": 3012,
+      "endMs": 3284,
+      "durationMs": 272
+    },
+    {
+      "text": "the",
+      "startMs": 3297,
+      "endMs": 3392,
+      "durationMs": 95
+    },
+    {
+      "text": "blame",
+      "startMs": 3406,
+      "endMs": 3691,
+      "durationMs": 285
+    },
+    {
+      "text": "alone",
+      "startMs": 3746,
+      "endMs": 4140,
+      "durationMs": 394
+    }
+  ],
+  "audioDurationMs": 5160
+}

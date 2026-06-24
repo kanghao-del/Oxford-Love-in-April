@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6ad69b84b5705e2a",
+  "fingerprint": "6ad69b84b5705e2afba78da6dfad6020904218b434fad25e391b2be5f427ed91",
+  "text": "You keep finding doors after I decide the corridor has ended.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3909,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 267,
+      "durationMs": 163
+    },
+    {
+      "text": "keep",
+      "startMs": 295,
+      "endMs": 567,
+      "durationMs": 272
+    },
+    {
+      "text": "finding",
+      "startMs": 593,
+      "endMs": 1055,
+      "durationMs": 462
+    },
+    {
+      "text": "doors",
+      "startMs": 1096,
+      "endMs": 1449,
+      "durationMs": 353
+    },
+    {
+      "text": "after",
+      "startMs": 1504,
+      "endMs": 1912,
+      "durationMs": 408
+    },
+    {
+      "text": "I",
+      "startMs": 1952,
+      "endMs": 2034,
+      "durationMs": 82
+    },
+    {
+      "text": "decide",
+      "startMs": 2129,
+      "endMs": 2537,
+      "durationMs": 408
+    },
+    {
+      "text": "the",
+      "startMs": 2550,
+      "endMs": 2659,
+      "durationMs": 109
+    },
+    {
+      "text": "corridor",
+      "startMs": 2659,
+      "endMs": 3202,
+      "durationMs": 543
+    },
+    {
+      "text": "has",
+      "startMs": 3284,
+      "endMs": 3474,
+      "durationMs": 190
+    },
+    {
+      "text": "ended",
+      "startMs": 3488,
+      "endMs": 3909,
+      "durationMs": 421
+    }
+  ],
+  "audioDurationMs": 4968
+}

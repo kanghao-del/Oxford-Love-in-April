@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_45e05da810392603",
+  "fingerprint": "45e05da810392603e087ca77d418e2d15a2bd99a2e76c0a20f3dfbbe11344f7b",
+  "text": "nuance",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 756,
+  "words": [
+    {
+      "text": "nuance",
+      "startMs": 104,
+      "endMs": 756,
+      "durationMs": 652
+    }
+  ],
+  "audioDurationMs": 1944
+}

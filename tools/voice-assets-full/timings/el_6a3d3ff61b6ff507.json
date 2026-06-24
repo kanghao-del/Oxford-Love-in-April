@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_6a3d3ff61b6ff507",
+  "fingerprint": "6a3d3ff61b6ff5073990c408eb3979d141d9bff655cc8d5697f6c0151f993ebc",
+  "text": "By Michaelmas, your desk faced mine beneath a window full of rain, and every finished page was celebrated with a kiss.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7400,
+  "words": [
+    {
+      "text": "By",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "Michaelmas",
+      "startMs": 281,
+      "endMs": 797,
+      "durationMs": 516
+    },
+    {
+      "text": "your",
+      "startMs": 1096,
+      "endMs": 1381,
+      "durationMs": 285
+    },
+    {
+      "text": "desk",
+      "startMs": 1409,
+      "endMs": 1789,
+      "durationMs": 380
+    },
+    {
+      "text": "faced",
+      "startMs": 1803,
+      "endMs": 2075,
+      "durationMs": 272
+    },
+    {
+      "text": "mine",
+      "startMs": 2170,
+      "endMs": 2455,
+      "durationMs": 285
+    },
+    {
+      "text": "beneath",
+      "startMs": 2509,
+      "endMs": 2876,
+      "durationMs": 367
+    },
+    {
+      "text": "a",
+      "startMs": 2917,
+      "endMs": 2985,
+      "durationMs": 68
+    },
+    {
+      "text": "window",
+      "startMs": 2998,
+      "endMs": 3351,
+      "durationMs": 353
+    },
+    {
+      "text": "full",
+      "startMs": 3420,
+      "endMs": 3624,
+      "durationMs": 204
+    },
+    {
+      "text": "of",
+      "startMs": 3651,
+      "endMs": 3719,
+      "durationMs": 68
+    },
+    {
+      "text": "rain",
+      "startMs": 3759,
+      "endMs": 4126,
+      "durationMs": 367
+    },
+    {
+      "text": "and",
+      "startMs": 4343,
+      "endMs": 4669,
+      "durationMs": 326
+    },
+    {
+      "text": "every",
+      "startMs": 4724,
+      "endMs": 5050,
+      "durationMs": 326
+    },
+    {
+      "text": "finished",
+      "startMs": 5104,
+      "endMs": 5403,
+      "durationMs": 299
+    },
+    {
+      "text": "page",
+      "startMs": 5485,
+      "endMs": 5825,
+      "durationMs": 340
+    },
+    {
+      "text": "was",
+      "startMs": 5960,
+      "endMs": 6137,
+      "durationMs": 177
+    },
+    {
+      "text": "celebrated",
+      "startMs": 6151,
+      "endMs": 6871,
+      "durationMs": 720
+    },
+    {
+      "text": "with",
+      "startMs": 6898,
+      "endMs": 7020,
+      "durationMs": 122
+    },
+    {
+      "text": "a",
+      "startMs": 7061,
+      "endMs": 7115,
+      "durationMs": 54
+    },
+    {
+      "text": "kiss",
+      "startMs": 7115,
+      "endMs": 7400,
+      "durationMs": 285
+    }
+  ],
+  "audioDurationMs": 8544
+}

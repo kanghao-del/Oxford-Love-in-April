@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_44d2b6838142146d",
+  "fingerprint": "44d2b6838142146d8cb8953a18465e21817fc2b545265d80945858738e02b452",
+  "text": "Good. You take the batteries; I’ll take the blankets and pretend this is a normal fourth date.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6848,
+  "words": [
+    {
+      "text": "Good",
+      "startMs": 104,
+      "endMs": 376,
+      "durationMs": 272
+    },
+    {
+      "text": "You",
+      "startMs": 1495,
+      "endMs": 1658,
+      "durationMs": 163
+    },
+    {
+      "text": "take",
+      "startMs": 1671,
+      "endMs": 1929,
+      "durationMs": 258
+    },
+    {
+      "text": "the",
+      "startMs": 1943,
+      "endMs": 2052,
+      "durationMs": 109
+    },
+    {
+      "text": "batteries",
+      "startMs": 2065,
+      "endMs": 2622,
+      "durationMs": 557
+    },
+    {
+      "text": "I’ll",
+      "startMs": 3220,
+      "endMs": 3410,
+      "durationMs": 190
+    },
+    {
+      "text": "take",
+      "startMs": 3438,
+      "endMs": 3696,
+      "durationMs": 258
+    },
+    {
+      "text": "the",
+      "startMs": 3709,
+      "endMs": 3804,
+      "durationMs": 95
+    },
+    {
+      "text": "blankets",
+      "startMs": 3818,
+      "endMs": 4416,
+      "durationMs": 598
+    },
+    {
+      "text": "and",
+      "startMs": 4497,
+      "endMs": 4687,
+      "durationMs": 190
+    },
+    {
+      "text": "pretend",
+      "startMs": 4715,
+      "endMs": 5191,
+      "durationMs": 476
+    },
+    {
+      "text": "this",
+      "startMs": 5258,
+      "endMs": 5421,
+      "durationMs": 163
+    },
+    {
+      "text": "is",
+      "startMs": 5435,
+      "endMs": 5584,
+      "durationMs": 149
+    },
+    {
+      "text": "a",
+      "startMs": 5584,
+      "endMs": 5679,
+      "durationMs": 95
+    },
+    {
+      "text": "normal",
+      "startMs": 5693,
+      "endMs": 6101,
+      "durationMs": 408
+    },
+    {
+      "text": "fourth",
+      "startMs": 6114,
+      "endMs": 6426,
+      "durationMs": 312
+    },
+    {
+      "text": "date",
+      "startMs": 6522,
+      "endMs": 6848,
+      "durationMs": 326
+    }
+  ],
+  "audioDurationMs": 7944
+}

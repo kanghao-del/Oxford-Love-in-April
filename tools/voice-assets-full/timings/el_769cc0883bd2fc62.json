@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_769cc0883bd2fc62",
+  "fingerprint": "769cc0883bd2fc629fea5316f83f331a71d10bad608d0e91b570b9cc08ca47b6",
+  "text": "The rain is getting heavier. We should head back before the path disappears.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5503,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "rain",
+      "startMs": 227,
+      "endMs": 580,
+      "durationMs": 353
+    },
+    {
+      "text": "is",
+      "startMs": 634,
+      "endMs": 770,
+      "durationMs": 136
+    },
+    {
+      "text": "getting",
+      "startMs": 784,
+      "endMs": 1137,
+      "durationMs": 353
+    },
+    {
+      "text": "heavier",
+      "startMs": 1191,
+      "endMs": 1626,
+      "durationMs": 435
+    },
+    {
+      "text": "We",
+      "startMs": 2758,
+      "endMs": 2907,
+      "durationMs": 149
+    },
+    {
+      "text": "should",
+      "startMs": 2976,
+      "endMs": 3125,
+      "durationMs": 149
+    },
+    {
+      "text": "head",
+      "startMs": 3152,
+      "endMs": 3356,
+      "durationMs": 204
+    },
+    {
+      "text": "back",
+      "startMs": 3424,
+      "endMs": 3750,
+      "durationMs": 326
+    },
+    {
+      "text": "before",
+      "startMs": 3913,
+      "endMs": 4307,
+      "durationMs": 394
+    },
+    {
+      "text": "the",
+      "startMs": 4321,
+      "endMs": 4403,
+      "durationMs": 82
+    },
+    {
+      "text": "path",
+      "startMs": 4416,
+      "endMs": 4783,
+      "durationMs": 367
+    },
+    {
+      "text": "disappears",
+      "startMs": 4878,
+      "endMs": 5503,
+      "durationMs": 625
+    }
+  ],
+  "audioDurationMs": 6672
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ed6ee317c64ea2d5",
+  "fingerprint": "ed6ee317c64ea2d5ed7f8f479dde72134802ea72b1caa89788a23c5be266fd77",
+  "text": "Please don’t protect me with half an answer. I’ve had enough of being protected by silence.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6386,
+  "words": [
+    {
+      "text": "Please",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "don’t",
+      "startMs": 444,
+      "endMs": 743,
+      "durationMs": 299
+    },
+    {
+      "text": "protect",
+      "startMs": 784,
+      "endMs": 1219,
+      "durationMs": 435
+    },
+    {
+      "text": "me",
+      "startMs": 1286,
+      "endMs": 1408,
+      "durationMs": 122
+    },
+    {
+      "text": "with",
+      "startMs": 1477,
+      "endMs": 1613,
+      "durationMs": 136
+    },
+    {
+      "text": "half",
+      "startMs": 1653,
+      "endMs": 1979,
+      "durationMs": 326
+    },
+    {
+      "text": "an",
+      "startMs": 2034,
+      "endMs": 2102,
+      "durationMs": 68
+    },
+    {
+      "text": "answer",
+      "startMs": 2156,
+      "endMs": 2591,
+      "durationMs": 435
+    },
+    {
+      "text": "I’ve",
+      "startMs": 3682,
+      "endMs": 3872,
+      "durationMs": 190
+    },
+    {
+      "text": "had",
+      "startMs": 3899,
+      "endMs": 4116,
+      "durationMs": 217
+    },
+    {
+      "text": "enough",
+      "startMs": 4144,
+      "endMs": 4443,
+      "durationMs": 299
+    },
+    {
+      "text": "of",
+      "startMs": 4511,
+      "endMs": 4620,
+      "durationMs": 109
+    },
+    {
+      "text": "being",
+      "startMs": 4633,
+      "endMs": 4878,
+      "durationMs": 245
+    },
+    {
+      "text": "protected",
+      "startMs": 4918,
+      "endMs": 5543,
+      "durationMs": 625
+    },
+    {
+      "text": "by",
+      "startMs": 5598,
+      "endMs": 5747,
+      "durationMs": 149
+    },
+    {
+      "text": "silence",
+      "startMs": 5829,
+      "endMs": 6386,
+      "durationMs": 557
+    }
+  ],
+  "audioDurationMs": 7560
+}

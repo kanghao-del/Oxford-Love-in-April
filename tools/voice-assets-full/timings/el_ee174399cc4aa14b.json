@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ee174399cc4aa14b",
+  "fingerprint": "ee174399cc4aa14bba8bbf4172ef70e2b6c6a17f4ebc07715464d9cb3fc3a93a",
+  "text": "Marianne asked that the original remain closed for five years, but the transcript can be read today.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6382,
+  "words": [
+    {
+      "text": "Marianne",
+      "startMs": 104,
+      "endMs": 647,
+      "durationMs": 543
+    },
+    {
+      "text": "asked",
+      "startMs": 729,
+      "endMs": 1205,
+      "durationMs": 476
+    },
+    {
+      "text": "that",
+      "startMs": 1300,
+      "endMs": 1436,
+      "durationMs": 136
+    },
+    {
+      "text": "the",
+      "startMs": 1436,
+      "endMs": 1545,
+      "durationMs": 109
+    },
+    {
+      "text": "original",
+      "startMs": 1612,
+      "endMs": 2047,
+      "durationMs": 435
+    },
+    {
+      "text": "remain",
+      "startMs": 2047,
+      "endMs": 2427,
+      "durationMs": 380
+    },
+    {
+      "text": "closed",
+      "startMs": 2509,
+      "endMs": 2889,
+      "durationMs": 380
+    },
+    {
+      "text": "for",
+      "startMs": 2958,
+      "endMs": 3080,
+      "durationMs": 122
+    },
+    {
+      "text": "five",
+      "startMs": 3080,
+      "endMs": 3433,
+      "durationMs": 353
+    },
+    {
+      "text": "years",
+      "startMs": 3460,
+      "endMs": 3813,
+      "durationMs": 353
+    },
+    {
+      "text": "but",
+      "startMs": 4235,
+      "endMs": 4452,
+      "durationMs": 217
+    },
+    {
+      "text": "the",
+      "startMs": 4452,
+      "endMs": 4574,
+      "durationMs": 122
+    },
+    {
+      "text": "transcript",
+      "startMs": 4574,
+      "endMs": 5294,
+      "durationMs": 720
+    },
+    {
+      "text": "can",
+      "startMs": 5403,
+      "endMs": 5593,
+      "durationMs": 190
+    },
+    {
+      "text": "be",
+      "startMs": 5621,
+      "endMs": 5743,
+      "durationMs": 122
+    },
+    {
+      "text": "read",
+      "startMs": 5784,
+      "endMs": 6001,
+      "durationMs": 217
+    },
+    {
+      "text": "today",
+      "startMs": 6015,
+      "endMs": 6382,
+      "durationMs": 367
+    }
+  ],
+  "audioDurationMs": 7512
+}

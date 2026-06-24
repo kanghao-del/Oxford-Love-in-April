@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_28a66f731c18eed3",
+  "fingerprint": "28a66f731c18eed3087d856dc1dae76fffe50cfa9d592916915f0983b320188e",
+  "text": "The statement stands. No amendment, footnote, or embarrassed retraction.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6182,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "statement",
+      "startMs": 227,
+      "endMs": 811,
+      "durationMs": 584
+    },
+    {
+      "text": "stands",
+      "startMs": 838,
+      "endMs": 1422,
+      "durationMs": 584
+    },
+    {
+      "text": "No",
+      "startMs": 2595,
+      "endMs": 2826,
+      "durationMs": 231
+    },
+    {
+      "text": "amendment",
+      "startMs": 2908,
+      "endMs": 3465,
+      "durationMs": 557
+    },
+    {
+      "text": "footnote",
+      "startMs": 3641,
+      "endMs": 4348,
+      "durationMs": 707
+    },
+    {
+      "text": "or",
+      "startMs": 4674,
+      "endMs": 4851,
+      "durationMs": 177
+    },
+    {
+      "text": "embarrassed",
+      "startMs": 4946,
+      "endMs": 5462,
+      "durationMs": 516
+    },
+    {
+      "text": "retraction",
+      "startMs": 5530,
+      "endMs": 6182,
+      "durationMs": 652
+    }
+  ],
+  "audioDurationMs": 7248
+}

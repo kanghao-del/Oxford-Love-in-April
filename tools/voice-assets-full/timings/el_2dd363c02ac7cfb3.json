@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_2dd363c02ac7cfb3",
+  "fingerprint": "2dd363c02ac7cfb308ce28d3b02c09e14e2775fdfd1dee33acda8faf8c0e11cf",
+  "text": "It says, ‘Before the week is over, publish the letter Oxford chose to forget.’",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5009,
+  "words": [
+    {
+      "text": "It",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "says",
+      "startMs": 267,
+      "endMs": 620,
+      "durationMs": 353
+    },
+    {
+      "text": "Before",
+      "startMs": 933,
+      "endMs": 1327,
+      "durationMs": 394
+    },
+    {
+      "text": "the",
+      "startMs": 1354,
+      "endMs": 1436,
+      "durationMs": 82
+    },
+    {
+      "text": "week",
+      "startMs": 1449,
+      "endMs": 1761,
+      "durationMs": 312
+    },
+    {
+      "text": "is",
+      "startMs": 1776,
+      "endMs": 1885,
+      "durationMs": 109
+    },
+    {
+      "text": "over",
+      "startMs": 1898,
+      "endMs": 2292,
+      "durationMs": 394
+    },
+    {
+      "text": "publish",
+      "startMs": 2618,
+      "endMs": 3121,
+      "durationMs": 503
+    },
+    {
+      "text": "the",
+      "startMs": 3148,
+      "endMs": 3270,
+      "durationMs": 122
+    },
+    {
+      "text": "letter",
+      "startMs": 3284,
+      "endMs": 3583,
+      "durationMs": 299
+    },
+    {
+      "text": "Oxford",
+      "startMs": 3610,
+      "endMs": 4058,
+      "durationMs": 448
+    },
+    {
+      "text": "chose",
+      "startMs": 4085,
+      "endMs": 4465,
+      "durationMs": 380
+    },
+    {
+      "text": "to",
+      "startMs": 4493,
+      "endMs": 4629,
+      "durationMs": 136
+    },
+    {
+      "text": "forget",
+      "startMs": 4629,
+      "endMs": 5009,
+      "durationMs": 380
+    }
+  ],
+  "audioDurationMs": 6144
+}

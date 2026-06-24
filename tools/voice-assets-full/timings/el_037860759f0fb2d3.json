@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_037860759f0fb2d3",
+  "fingerprint": "037860759f0fb2d3c5cc21b4476e83611a2b8e8ca9fa9ab08a72aa5acc3e1640",
+  "text": "I keep waiting for this week to become less intense, and then you look at me.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 4438,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "keep",
+      "startMs": 267,
+      "endMs": 525,
+      "durationMs": 258
+    },
+    {
+      "text": "waiting",
+      "startMs": 566,
+      "endMs": 987,
+      "durationMs": 421
+    },
+    {
+      "text": "for",
+      "startMs": 1069,
+      "endMs": 1178,
+      "durationMs": 109
+    },
+    {
+      "text": "this",
+      "startMs": 1178,
+      "endMs": 1327,
+      "durationMs": 149
+    },
+    {
+      "text": "week",
+      "startMs": 1354,
+      "endMs": 1666,
+      "durationMs": 312
+    },
+    {
+      "text": "to",
+      "startMs": 1748,
+      "endMs": 1884,
+      "durationMs": 136
+    },
+    {
+      "text": "become",
+      "startMs": 1884,
+      "endMs": 2183,
+      "durationMs": 299
+    },
+    {
+      "text": "less",
+      "startMs": 2238,
+      "endMs": 2442,
+      "durationMs": 204
+    },
+    {
+      "text": "intense",
+      "startMs": 2455,
+      "endMs": 3026,
+      "durationMs": 571
+    },
+    {
+      "text": "and",
+      "startMs": 3352,
+      "endMs": 3569,
+      "durationMs": 217
+    },
+    {
+      "text": "then",
+      "startMs": 3583,
+      "endMs": 3760,
+      "durationMs": 177
+    },
+    {
+      "text": "you",
+      "startMs": 3786,
+      "endMs": 3922,
+      "durationMs": 136
+    },
+    {
+      "text": "look",
+      "startMs": 3936,
+      "endMs": 4113,
+      "durationMs": 177
+    },
+    {
+      "text": "at",
+      "startMs": 4153,
+      "endMs": 4275,
+      "durationMs": 122
+    },
+    {
+      "text": "me",
+      "startMs": 4289,
+      "endMs": 4438,
+      "durationMs": 149
+    }
+  ],
+  "audioDurationMs": 5496
+}

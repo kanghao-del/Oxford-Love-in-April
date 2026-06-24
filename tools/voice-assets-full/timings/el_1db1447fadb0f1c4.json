@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_1db1447fadb0f1c4",
+  "fingerprint": "1db1447fadb0f1c4fa7d86510f4ee2a21aee1c80e52729c67c47fdee0513dbae",
+  "text": "carefully considered and intentional",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2156,
+  "words": [
+    {
+      "text": "carefully",
+      "startMs": 104,
+      "endMs": 580,
+      "durationMs": 476
+    },
+    {
+      "text": "considered",
+      "startMs": 661,
+      "endMs": 1204,
+      "durationMs": 543
+    },
+    {
+      "text": "and",
+      "startMs": 1232,
+      "endMs": 1395,
+      "durationMs": 163
+    },
+    {
+      "text": "intentional",
+      "startMs": 1422,
+      "endMs": 2156,
+      "durationMs": 734
+    }
+  ],
+  "audioDurationMs": 3216
+}

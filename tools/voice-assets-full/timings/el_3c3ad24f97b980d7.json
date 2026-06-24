@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_3c3ad24f97b980d7",
+  "fingerprint": "3c3ad24f97b980d730fffe7c94bd6dde7c2945bbbb0a9b4148c28112d9cc09d0",
+  "text": "extremely careful about small details",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2754,
+  "words": [
+    {
+      "text": "extremely",
+      "startMs": 104,
+      "endMs": 770,
+      "durationMs": 666
+    },
+    {
+      "text": "careful",
+      "startMs": 838,
+      "endMs": 1300,
+      "durationMs": 462
+    },
+    {
+      "text": "about",
+      "startMs": 1354,
+      "endMs": 1666,
+      "durationMs": 312
+    },
+    {
+      "text": "small",
+      "startMs": 1721,
+      "endMs": 2101,
+      "durationMs": 380
+    },
+    {
+      "text": "details",
+      "startMs": 2102,
+      "endMs": 2754,
+      "durationMs": 652
+    }
+  ],
+  "audioDurationMs": 3888
+}

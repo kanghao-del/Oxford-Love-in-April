@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5ca91025b1e727e1",
+  "fingerprint": "5ca91025b1e727e10208d46495dcb9c65def73777e51489c01dc49fdb6c255d0",
+  "text": "You make her sound brave without making her sound simple. Thank you.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5122,
+  "words": [
+    {
+      "text": "You",
+      "startMs": 104,
+      "endMs": 253,
+      "durationMs": 149
+    },
+    {
+      "text": "make",
+      "startMs": 267,
+      "endMs": 498,
+      "durationMs": 231
+    },
+    {
+      "text": "her",
+      "startMs": 526,
+      "endMs": 648,
+      "durationMs": 122
+    },
+    {
+      "text": "sound",
+      "startMs": 675,
+      "endMs": 1001,
+      "durationMs": 326
+    },
+    {
+      "text": "brave",
+      "startMs": 1055,
+      "endMs": 1449,
+      "durationMs": 394
+    },
+    {
+      "text": "without",
+      "startMs": 1585,
+      "endMs": 2047,
+      "durationMs": 462
+    },
+    {
+      "text": "making",
+      "startMs": 2115,
+      "endMs": 2482,
+      "durationMs": 367
+    },
+    {
+      "text": "her",
+      "startMs": 2536,
+      "endMs": 2645,
+      "durationMs": 109
+    },
+    {
+      "text": "sound",
+      "startMs": 2686,
+      "endMs": 3012,
+      "durationMs": 326
+    },
+    {
+      "text": "simple",
+      "startMs": 3053,
+      "endMs": 3501,
+      "durationMs": 448
+    },
+    {
+      "text": "Thank",
+      "startMs": 4552,
+      "endMs": 4892,
+      "durationMs": 340
+    },
+    {
+      "text": "you",
+      "startMs": 4918,
+      "endMs": 5122,
+      "durationMs": 204
+    }
+  ],
+  "audioDurationMs": 6240
+}

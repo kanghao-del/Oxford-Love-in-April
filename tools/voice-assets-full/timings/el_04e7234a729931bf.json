@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_04e7234a729931bf",
+  "fingerprint": "04e7234a729931bf33e7d094a494a1250300504ca2b2285938e5d56cd5b1fa70",
+  "text": "Maya says my personal section is powerful. I hear every sentence as an accusation against my mother.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 7826,
+  "words": [
+    {
+      "text": "Maya",
+      "startMs": 104,
+      "endMs": 457,
+      "durationMs": 353
+    },
+    {
+      "text": "says",
+      "startMs": 512,
+      "endMs": 770,
+      "durationMs": 258
+    },
+    {
+      "text": "my",
+      "startMs": 811,
+      "endMs": 947,
+      "durationMs": 136
+    },
+    {
+      "text": "personal",
+      "startMs": 1028,
+      "endMs": 1571,
+      "durationMs": 543
+    },
+    {
+      "text": "section",
+      "startMs": 1572,
+      "endMs": 2061,
+      "durationMs": 489
+    },
+    {
+      "text": "is",
+      "startMs": 2156,
+      "endMs": 2333,
+      "durationMs": 177
+    },
+    {
+      "text": "powerful",
+      "startMs": 2346,
+      "endMs": 2985,
+      "durationMs": 639
+    },
+    {
+      "text": "I",
+      "startMs": 4049,
+      "endMs": 4076,
+      "durationMs": 27
+    },
+    {
+      "text": "hear",
+      "startMs": 4226,
+      "endMs": 4416,
+      "durationMs": 190
+    },
+    {
+      "text": "every",
+      "startMs": 4470,
+      "endMs": 4796,
+      "durationMs": 326
+    },
+    {
+      "text": "sentence",
+      "startMs": 4851,
+      "endMs": 5367,
+      "durationMs": 516
+    },
+    {
+      "text": "as",
+      "startMs": 5435,
+      "endMs": 5666,
+      "durationMs": 231
+    },
+    {
+      "text": "an",
+      "startMs": 5666,
+      "endMs": 5761,
+      "durationMs": 95
+    },
+    {
+      "text": "accusation",
+      "startMs": 5815,
+      "endMs": 6589,
+      "durationMs": 774
+    },
+    {
+      "text": "against",
+      "startMs": 6726,
+      "endMs": 7215,
+      "durationMs": 489
+    },
+    {
+      "text": "my",
+      "startMs": 7310,
+      "endMs": 7419,
+      "durationMs": 109
+    },
+    {
+      "text": "mother",
+      "startMs": 7486,
+      "endMs": 7826,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 8904
+}

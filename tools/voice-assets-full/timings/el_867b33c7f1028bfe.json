@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_867b33c7f1028bfe",
+  "fingerprint": "867b33c7f1028bfee0ddd4a897c5a6cb4b5d61c24eebf2c22fc655e22a7d8d28",
+  "text": "I keep meeting versions of her that she never brought home.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3433,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "keep",
+      "startMs": 267,
+      "endMs": 566,
+      "durationMs": 299
+    },
+    {
+      "text": "meeting",
+      "startMs": 580,
+      "endMs": 960,
+      "durationMs": 380
+    },
+    {
+      "text": "versions",
+      "startMs": 1028,
+      "endMs": 1585,
+      "durationMs": 557
+    },
+    {
+      "text": "of",
+      "startMs": 1599,
+      "endMs": 1708,
+      "durationMs": 109
+    },
+    {
+      "text": "her",
+      "startMs": 1748,
+      "endMs": 1925,
+      "durationMs": 177
+    },
+    {
+      "text": "that",
+      "startMs": 2034,
+      "endMs": 2224,
+      "durationMs": 190
+    },
+    {
+      "text": "she",
+      "startMs": 2265,
+      "endMs": 2414,
+      "durationMs": 149
+    },
+    {
+      "text": "never",
+      "startMs": 2468,
+      "endMs": 2753,
+      "durationMs": 285
+    },
+    {
+      "text": "brought",
+      "startMs": 2754,
+      "endMs": 3053,
+      "durationMs": 299
+    },
+    {
+      "text": "home",
+      "startMs": 3107,
+      "endMs": 3433,
+      "durationMs": 326
+    }
+  ],
+  "audioDurationMs": 4536
+}

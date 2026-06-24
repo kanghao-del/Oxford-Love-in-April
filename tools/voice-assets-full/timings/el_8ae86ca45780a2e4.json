@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_8ae86ca45780a2e4",
+  "fingerprint": "8ae86ca45780a2e4652003eb8681ce5faee8703628ef27162f6818d770dc2bb0",
+  "text": "Though he did once play through a hailstorm because a bride asked for one more song.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5064,
+  "words": [
+    {
+      "text": "Though",
+      "startMs": 104,
+      "endMs": 294,
+      "durationMs": 190
+    },
+    {
+      "text": "he",
+      "startMs": 349,
+      "endMs": 471,
+      "durationMs": 122
+    },
+    {
+      "text": "did",
+      "startMs": 526,
+      "endMs": 648,
+      "durationMs": 122
+    },
+    {
+      "text": "once",
+      "startMs": 689,
+      "endMs": 1001,
+      "durationMs": 312
+    },
+    {
+      "text": "play",
+      "startMs": 1069,
+      "endMs": 1314,
+      "durationMs": 245
+    },
+    {
+      "text": "through",
+      "startMs": 1422,
+      "endMs": 1639,
+      "durationMs": 217
+    },
+    {
+      "text": "a",
+      "startMs": 1653,
+      "endMs": 1667,
+      "durationMs": 14
+    },
+    {
+      "text": "hailstorm",
+      "startMs": 1680,
+      "endMs": 2346,
+      "durationMs": 666
+    },
+    {
+      "text": "because",
+      "startMs": 2536,
+      "endMs": 3079,
+      "durationMs": 543
+    },
+    {
+      "text": "a",
+      "startMs": 3080,
+      "endMs": 3175,
+      "durationMs": 95
+    },
+    {
+      "text": "bride",
+      "startMs": 3175,
+      "endMs": 3542,
+      "durationMs": 367
+    },
+    {
+      "text": "asked",
+      "startMs": 3583,
+      "endMs": 4031,
+      "durationMs": 448
+    },
+    {
+      "text": "for",
+      "startMs": 4085,
+      "endMs": 4234,
+      "durationMs": 149
+    },
+    {
+      "text": "one",
+      "startMs": 4248,
+      "endMs": 4493,
+      "durationMs": 245
+    },
+    {
+      "text": "more",
+      "startMs": 4534,
+      "endMs": 4751,
+      "durationMs": 217
+    },
+    {
+      "text": "song",
+      "startMs": 4765,
+      "endMs": 5064,
+      "durationMs": 299
+    }
+  ],
+  "audioDurationMs": 6168
+}

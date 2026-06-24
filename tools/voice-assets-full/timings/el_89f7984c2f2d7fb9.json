@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_89f7984c2f2d7fb9",
+  "fingerprint": "89f7984c2f2d7fb90956839413594ab23d85f2ea0d3c63c3f4b3c9b03fff1132",
+  "text": "The fifth was Dr Helen Shaw. She runs a climate charity in London now.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5964,
+  "words": [
+    {
+      "text": "The",
+      "startMs": 104,
+      "endMs": 186,
+      "durationMs": 82
+    },
+    {
+      "text": "fifth",
+      "startMs": 213,
+      "endMs": 539,
+      "durationMs": 326
+    },
+    {
+      "text": "was",
+      "startMs": 634,
+      "endMs": 783,
+      "durationMs": 149
+    },
+    {
+      "text": "Dr",
+      "startMs": 811,
+      "endMs": 1246,
+      "durationMs": 435
+    },
+    {
+      "text": "Helen",
+      "startMs": 1259,
+      "endMs": 1626,
+      "durationMs": 367
+    },
+    {
+      "text": "Shaw",
+      "startMs": 1694,
+      "endMs": 1952,
+      "durationMs": 258
+    },
+    {
+      "text": "She",
+      "startMs": 3166,
+      "endMs": 3343,
+      "durationMs": 177
+    },
+    {
+      "text": "runs",
+      "startMs": 3397,
+      "endMs": 3709,
+      "durationMs": 312
+    },
+    {
+      "text": "a",
+      "startMs": 3723,
+      "endMs": 3818,
+      "durationMs": 95
+    },
+    {
+      "text": "climate",
+      "startMs": 3832,
+      "endMs": 4294,
+      "durationMs": 462
+    },
+    {
+      "text": "charity",
+      "startMs": 4321,
+      "endMs": 4892,
+      "durationMs": 571
+    },
+    {
+      "text": "in",
+      "startMs": 5054,
+      "endMs": 5217,
+      "durationMs": 163
+    },
+    {
+      "text": "London",
+      "startMs": 5272,
+      "endMs": 5666,
+      "durationMs": 394
+    },
+    {
+      "text": "now",
+      "startMs": 5679,
+      "endMs": 5964,
+      "durationMs": 285
+    }
+  ],
+  "audioDurationMs": 7128
+}

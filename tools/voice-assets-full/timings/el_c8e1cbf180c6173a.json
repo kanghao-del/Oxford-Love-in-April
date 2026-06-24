@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_c8e1cbf180c6173a",
+  "fingerprint": "c8e1cbf180c6173a8051030a78da809c2dedc5fa1968119045bb7fd28aa9f6f9",
+  "text": "Exactly. Help without consent can become another thing done to someone.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5421,
+  "words": [
+    {
+      "text": "Exactly",
+      "startMs": 104,
+      "endMs": 756,
+      "durationMs": 652
+    },
+    {
+      "text": "Help",
+      "startMs": 1875,
+      "endMs": 2147,
+      "durationMs": 272
+    },
+    {
+      "text": "without",
+      "startMs": 2201,
+      "endMs": 2595,
+      "durationMs": 394
+    },
+    {
+      "text": "consent",
+      "startMs": 2649,
+      "endMs": 3179,
+      "durationMs": 530
+    },
+    {
+      "text": "can",
+      "startMs": 3329,
+      "endMs": 3533,
+      "durationMs": 204
+    },
+    {
+      "text": "become",
+      "startMs": 3560,
+      "endMs": 3832,
+      "durationMs": 272
+    },
+    {
+      "text": "another",
+      "startMs": 3886,
+      "endMs": 4239,
+      "durationMs": 353
+    },
+    {
+      "text": "thing",
+      "startMs": 4253,
+      "endMs": 4470,
+      "durationMs": 217
+    },
+    {
+      "text": "done",
+      "startMs": 4524,
+      "endMs": 4755,
+      "durationMs": 231
+    },
+    {
+      "text": "to",
+      "startMs": 4823,
+      "endMs": 4972,
+      "durationMs": 149
+    },
+    {
+      "text": "someone",
+      "startMs": 4973,
+      "endMs": 5421,
+      "durationMs": 448
+    }
+  ],
+  "audioDurationMs": 6480
+}

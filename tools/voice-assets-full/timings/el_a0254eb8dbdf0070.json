@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_a0254eb8dbdf0070",
+  "fingerprint": "a0254eb8dbdf0070ee233d966ca0e78d1d32582d057cbd5c37100eb4ca04f77d",
+  "text": "honest and direct, even about difficult subjects",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3365,
+  "words": [
+    {
+      "text": "honest",
+      "startMs": 104,
+      "endMs": 430,
+      "durationMs": 326
+    },
+    {
+      "text": "and",
+      "startMs": 512,
+      "endMs": 648,
+      "durationMs": 136
+    },
+    {
+      "text": "direct",
+      "startMs": 675,
+      "endMs": 1164,
+      "durationMs": 489
+    },
+    {
+      "text": "even",
+      "startMs": 1463,
+      "endMs": 1884,
+      "durationMs": 421
+    },
+    {
+      "text": "about",
+      "startMs": 1898,
+      "endMs": 2224,
+      "durationMs": 326
+    },
+    {
+      "text": "difficult",
+      "startMs": 2238,
+      "endMs": 2741,
+      "durationMs": 503
+    },
+    {
+      "text": "subjects",
+      "startMs": 2767,
+      "endMs": 3365,
+      "durationMs": 598
+    }
+  ],
+  "audioDurationMs": 4536
+}

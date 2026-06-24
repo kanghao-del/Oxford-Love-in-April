@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_46f51af58d5908f6",
+  "fingerprint": "46f51af58d5908f6e80ac812fbfaff665ccf9ba3ac45d6a9f168b38c8d2d0d53",
+  "text": "I dance with excessive confidence and limited evidence. You have been warned.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5747,
+  "words": [
+    {
+      "text": "I",
+      "startMs": 104,
+      "endMs": 131,
+      "durationMs": 27
+    },
+    {
+      "text": "dance",
+      "startMs": 267,
+      "endMs": 634,
+      "durationMs": 367
+    },
+    {
+      "text": "with",
+      "startMs": 689,
+      "endMs": 838,
+      "durationMs": 149
+    },
+    {
+      "text": "excessive",
+      "startMs": 879,
+      "endMs": 1382,
+      "durationMs": 503
+    },
+    {
+      "text": "confidence",
+      "startMs": 1436,
+      "endMs": 2047,
+      "durationMs": 611
+    },
+    {
+      "text": "and",
+      "startMs": 2129,
+      "endMs": 2360,
+      "durationMs": 231
+    },
+    {
+      "text": "limited",
+      "startMs": 2401,
+      "endMs": 2863,
+      "durationMs": 462
+    },
+    {
+      "text": "evidence",
+      "startMs": 2903,
+      "endMs": 3406,
+      "durationMs": 503
+    },
+    {
+      "text": "You",
+      "startMs": 4606,
+      "endMs": 4755,
+      "durationMs": 149
+    },
+    {
+      "text": "have",
+      "startMs": 4783,
+      "endMs": 4960,
+      "durationMs": 177
+    },
+    {
+      "text": "been",
+      "startMs": 5000,
+      "endMs": 5217,
+      "durationMs": 217
+    },
+    {
+      "text": "warned",
+      "startMs": 5258,
+      "endMs": 5747,
+      "durationMs": 489
+    }
+  ],
+  "audioDurationMs": 6888
+}

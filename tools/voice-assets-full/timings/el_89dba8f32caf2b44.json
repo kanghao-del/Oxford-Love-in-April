@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_89dba8f32caf2b44",
+  "fingerprint": "89dba8f32caf2b44ede11e0ceca7725dc5ceb77bbab54d89e7f22fe79ade4cb6",
+  "text": "land draining into a river; a major turning point",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3773,
+  "words": [
+    {
+      "text": "land",
+      "startMs": 104,
+      "endMs": 457,
+      "durationMs": 353
+    },
+    {
+      "text": "draining",
+      "startMs": 512,
+      "endMs": 974,
+      "durationMs": 462
+    },
+    {
+      "text": "into",
+      "startMs": 1055,
+      "endMs": 1395,
+      "durationMs": 340
+    },
+    {
+      "text": "a",
+      "startMs": 1463,
+      "endMs": 1490,
+      "durationMs": 27
+    },
+    {
+      "text": "river",
+      "startMs": 1517,
+      "endMs": 1870,
+      "durationMs": 353
+    },
+    {
+      "text": "a",
+      "startMs": 2197,
+      "endMs": 2401,
+      "durationMs": 204
+    },
+    {
+      "text": "major",
+      "startMs": 2468,
+      "endMs": 2876,
+      "durationMs": 408
+    },
+    {
+      "text": "turning",
+      "startMs": 2876,
+      "endMs": 3284,
+      "durationMs": 408
+    },
+    {
+      "text": "point",
+      "startMs": 3338,
+      "endMs": 3773,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 4872
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_85a7c08c49698a3f",
+  "fingerprint": "85a7c08c49698a3f7ce59e1d8d92a89d028b7f3a68c3443fc0eccbd2ed0feb1e",
+  "text": "But I won’t pretend this is abstract. Marianne Vale was my mother.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5313,
+  "words": [
+    {
+      "text": "But",
+      "startMs": 104,
+      "endMs": 199,
+      "durationMs": 95
+    },
+    {
+      "text": "I",
+      "startMs": 213,
+      "endMs": 308,
+      "durationMs": 95
+    },
+    {
+      "text": "won’t",
+      "startMs": 390,
+      "endMs": 662,
+      "durationMs": 272
+    },
+    {
+      "text": "pretend",
+      "startMs": 729,
+      "endMs": 1191,
+      "durationMs": 462
+    },
+    {
+      "text": "this",
+      "startMs": 1259,
+      "endMs": 1436,
+      "durationMs": 177
+    },
+    {
+      "text": "is",
+      "startMs": 1449,
+      "endMs": 1585,
+      "durationMs": 136
+    },
+    {
+      "text": "abstract",
+      "startMs": 1599,
+      "endMs": 2360,
+      "durationMs": 761
+    },
+    {
+      "text": "Marianne",
+      "startMs": 3492,
+      "endMs": 4049,
+      "durationMs": 557
+    },
+    {
+      "text": "Vale",
+      "startMs": 4130,
+      "endMs": 4456,
+      "durationMs": 326
+    },
+    {
+      "text": "was",
+      "startMs": 4565,
+      "endMs": 4728,
+      "durationMs": 163
+    },
+    {
+      "text": "my",
+      "startMs": 4755,
+      "endMs": 4891,
+      "durationMs": 136
+    },
+    {
+      "text": "mother",
+      "startMs": 4973,
+      "endMs": 5313,
+      "durationMs": 340
+    }
+  ],
+  "audioDurationMs": 6408
+}

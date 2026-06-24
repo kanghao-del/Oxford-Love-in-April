@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_787824a66f360c38",
+  "fingerprint": "787824a66f360c38534c9c79445a947512106028b02e26b119358e221e40a9a3",
+  "text": "shared by two or more people",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2115,
+  "words": [
+    {
+      "text": "shared",
+      "startMs": 104,
+      "endMs": 498,
+      "durationMs": 394
+    },
+    {
+      "text": "by",
+      "startMs": 553,
+      "endMs": 702,
+      "durationMs": 149
+    },
+    {
+      "text": "two",
+      "startMs": 797,
+      "endMs": 1096,
+      "durationMs": 299
+    },
+    {
+      "text": "or",
+      "startMs": 1218,
+      "endMs": 1340,
+      "durationMs": 122
+    },
+    {
+      "text": "more",
+      "startMs": 1395,
+      "endMs": 1640,
+      "durationMs": 245
+    },
+    {
+      "text": "people",
+      "startMs": 1653,
+      "endMs": 2115,
+      "durationMs": 462
+    }
+  ],
+  "audioDurationMs": 3192
+}

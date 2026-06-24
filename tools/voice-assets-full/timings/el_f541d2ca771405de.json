@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_f541d2ca771405de",
+  "fingerprint": "f541d2ca771405deda5cb425515ce80a9854a2ea0c29cc89dc6d5e137fc199ca",
+  "text": "a planned route or list of activities for a journey",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 3148,
+  "words": [
+    {
+      "text": "a",
+      "startMs": 104,
+      "endMs": 118,
+      "durationMs": 14
+    },
+    {
+      "text": "planned",
+      "startMs": 186,
+      "endMs": 580,
+      "durationMs": 394
+    },
+    {
+      "text": "route",
+      "startMs": 634,
+      "endMs": 946,
+      "durationMs": 312
+    },
+    {
+      "text": "or",
+      "startMs": 1096,
+      "endMs": 1259,
+      "durationMs": 163
+    },
+    {
+      "text": "list",
+      "startMs": 1354,
+      "endMs": 1571,
+      "durationMs": 217
+    },
+    {
+      "text": "of",
+      "startMs": 1640,
+      "endMs": 1722,
+      "durationMs": 82
+    },
+    {
+      "text": "activities",
+      "startMs": 1762,
+      "endMs": 2455,
+      "durationMs": 693
+    },
+    {
+      "text": "for",
+      "startMs": 2496,
+      "endMs": 2632,
+      "durationMs": 136
+    },
+    {
+      "text": "a",
+      "startMs": 2672,
+      "endMs": 2713,
+      "durationMs": 41
+    },
+    {
+      "text": "journey",
+      "startMs": 2713,
+      "endMs": 3148,
+      "durationMs": 435
+    }
+  ],
+  "audioDurationMs": 4176
+}

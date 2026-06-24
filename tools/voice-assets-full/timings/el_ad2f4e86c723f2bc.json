@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_ad2f4e86c723f2bc",
+  "fingerprint": "ad2f4e86c723f2bc0aa928a854f75745d2829b6c4cb5b39f32e4b628568788ab",
+  "text": "This is her handwriting. The same sharp M, the same way every final line climbs uphill.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 6943,
+  "words": [
+    {
+      "text": "This",
+      "startMs": 104,
+      "endMs": 349,
+      "durationMs": 245
+    },
+    {
+      "text": "is",
+      "startMs": 362,
+      "endMs": 539,
+      "durationMs": 177
+    },
+    {
+      "text": "her",
+      "startMs": 553,
+      "endMs": 702,
+      "durationMs": 149
+    },
+    {
+      "text": "handwriting",
+      "startMs": 716,
+      "endMs": 1558,
+      "durationMs": 842
+    },
+    {
+      "text": "The",
+      "startMs": 2677,
+      "endMs": 2759,
+      "durationMs": 82
+    },
+    {
+      "text": "same",
+      "startMs": 2785,
+      "endMs": 3057,
+      "durationMs": 272
+    },
+    {
+      "text": "sharp",
+      "startMs": 3125,
+      "endMs": 3437,
+      "durationMs": 312
+    },
+    {
+      "text": "M",
+      "startMs": 3519,
+      "endMs": 3736,
+      "durationMs": 217
+    },
+    {
+      "text": "the",
+      "startMs": 4035,
+      "endMs": 4198,
+      "durationMs": 163
+    },
+    {
+      "text": "same",
+      "startMs": 4212,
+      "endMs": 4511,
+      "durationMs": 299
+    },
+    {
+      "text": "way",
+      "startMs": 4565,
+      "endMs": 4742,
+      "durationMs": 177
+    },
+    {
+      "text": "every",
+      "startMs": 4891,
+      "endMs": 5176,
+      "durationMs": 285
+    },
+    {
+      "text": "final",
+      "startMs": 5231,
+      "endMs": 5625,
+      "durationMs": 394
+    },
+    {
+      "text": "line",
+      "startMs": 5625,
+      "endMs": 5937,
+      "durationMs": 312
+    },
+    {
+      "text": "climbs",
+      "startMs": 6005,
+      "endMs": 6453,
+      "durationMs": 448
+    },
+    {
+      "text": "uphill",
+      "startMs": 6467,
+      "endMs": 6943,
+      "durationMs": 476
+    }
+  ],
+  "audioDurationMs": 8064
+}

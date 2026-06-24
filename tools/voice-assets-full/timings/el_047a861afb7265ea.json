@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_047a861afb7265ea",
+  "fingerprint": "047a861afb7265ea411ce7666bff387b59dcc61be4cd2c5f80317654c99cd6b5",
+  "text": "She said she is proud of the reporting and furious that I used a photograph she hates.",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 5254,
+  "words": [
+    {
+      "text": "She",
+      "startMs": 104,
+      "endMs": 281,
+      "durationMs": 177
+    },
+    {
+      "text": "said",
+      "startMs": 349,
+      "endMs": 594,
+      "durationMs": 245
+    },
+    {
+      "text": "she",
+      "startMs": 661,
+      "endMs": 824,
+      "durationMs": 163
+    },
+    {
+      "text": "is",
+      "startMs": 906,
+      "endMs": 974,
+      "durationMs": 68
+    },
+    {
+      "text": "proud",
+      "startMs": 988,
+      "endMs": 1396,
+      "durationMs": 408
+    },
+    {
+      "text": "of",
+      "startMs": 1409,
+      "endMs": 1477,
+      "durationMs": 68
+    },
+    {
+      "text": "the",
+      "startMs": 1490,
+      "endMs": 1599,
+      "durationMs": 109
+    },
+    {
+      "text": "reporting",
+      "startMs": 1612,
+      "endMs": 2169,
+      "durationMs": 557
+    },
+    {
+      "text": "and",
+      "startMs": 2238,
+      "endMs": 2320,
+      "durationMs": 82
+    },
+    {
+      "text": "furious",
+      "startMs": 2373,
+      "endMs": 2930,
+      "durationMs": 557
+    },
+    {
+      "text": "that",
+      "startMs": 3161,
+      "endMs": 3338,
+      "durationMs": 177
+    },
+    {
+      "text": "I",
+      "startMs": 3365,
+      "endMs": 3460,
+      "durationMs": 95
+    },
+    {
+      "text": "used",
+      "startMs": 3542,
+      "endMs": 3814,
+      "durationMs": 272
+    },
+    {
+      "text": "a",
+      "startMs": 3882,
+      "endMs": 3950,
+      "durationMs": 68
+    },
+    {
+      "text": "photograph",
+      "startMs": 3949,
+      "endMs": 4588,
+      "durationMs": 639
+    },
+    {
+      "text": "she",
+      "startMs": 4670,
+      "endMs": 4847,
+      "durationMs": 177
+    },
+    {
+      "text": "hates",
+      "startMs": 4901,
+      "endMs": 5254,
+      "durationMs": 353
+    }
+  ],
+  "audioDurationMs": 6408
+}

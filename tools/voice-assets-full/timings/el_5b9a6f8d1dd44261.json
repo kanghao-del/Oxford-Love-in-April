@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_5b9a6f8d1dd44261",
+  "fingerprint": "5b9a6f8d1dd44261deb8b934880dd6f6b5bb468d020bd7825f57b030eab386a1",
+  "text": "accountability",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 1096,
+  "words": [
+    {
+      "text": "accountability",
+      "startMs": 104,
+      "endMs": 1096,
+      "durationMs": 992
+    }
+  ],
+  "audioDurationMs": 2256
+}

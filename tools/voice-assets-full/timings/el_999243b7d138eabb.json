@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "utteranceId": "el_999243b7d138eabb",
+  "fingerprint": "999243b7d138eabb4efc4cde7cd70e69b7f327d9ca6f7c84bfa65ce1f7c643b7",
+  "text": "careful and detailed examination",
+  "voice": "en-GB-LibbyNeural",
+  "rate": "-8%",
+  "pitch": "-4Hz",
+  "audioFormat": "audio-24khz-48kbitrate-mono-mp3",
+  "mode": "edge-word-boundary",
+  "durationMs": 2414,
+  "words": [
+    {
+      "text": "careful",
+      "startMs": 104,
+      "endMs": 620,
+      "durationMs": 516
+    },
+    {
+      "text": "and",
+      "startMs": 675,
+      "endMs": 879,
+      "durationMs": 204
+    },
+    {
+      "text": "detailed",
+      "startMs": 920,
+      "endMs": 1518,
+      "durationMs": 598
+    },
+    {
+      "text": "examination",
+      "startMs": 1558,
+      "endMs": 2414,
+      "durationMs": 856
+    }
+  ],
+  "audioDurationMs": 3528
+}
